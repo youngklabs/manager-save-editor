@@ -101,7 +101,7 @@ def page(lang, section, content, extra_head=''):
         f'<link rel="icon" href="../assets/icon.png">'
         f'<link rel="stylesheet" href="../site.css">'
         f'<link rel="stylesheet" href="../pages.css">'
-        f'<link rel="stylesheet" href="../night.css?v=5">'
+        f'<link rel="stylesheet" href="../night.css?v=6">'
         f'{extra_head}'
         f'<script src="../pages.js?v=night2" defer></script></head><body>'
         f'<header class="header"><a class="brand" href="index.html">'
@@ -287,6 +287,9 @@ for lang, t in T.items():
     )
     badges_html = ''.join(f'<span>{escape(b)}</span>' for b in hero_badges)
 
+    play_svg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.4.4-.6 1-.6 1.7v16c0 .7.2 1.3.6 1.7l.1.1 9-9v-.2l-9-9-.1.1zm12 12.1-3-3v-.2l3-3 .1.1 3.5 2c1 .6 1 1.5 0 2.1l-3.5 2-.1-.1zm-1.1 1.1-1.9-1.9-8.1 8.1c.4.4 1.1.5 1.9.1l8.1-4.6v-1.7zm0-7V6.8L6.4 2.2c-.8-.4-1.5-.3-1.9.1l8.1 8.1 1.9-1.9z"/></svg>'
+    hero_dl_label = 'Google Play 다운로드 (출시 준비 중)' if is_ko else 'Google Play (Coming soon)'
+
     home = f'''<main>
  <section class="hero night-hero">
   <div class="hero-inner">
@@ -294,8 +297,9 @@ for lang, t in T.items():
     <p class="kicker">FOOTBALL MANAGER MOBILE 2027</p>
     <h1>{hero_title}</h1>
     <p class="lead">{hero_lead}</p>
-    <div class="actions">
-     <a class="button primary" href="#features">{"주요 기능 살펴보기" if is_ko else "Explore features"}</a>
+    <div class="actions hero-actions">
+     <a class="button primary play-btn" href="#download">{play_svg}<span>{hero_dl_label}</span></a>
+     <a class="button ghost" href="#features">{"주요 기능 살펴보기" if is_ko else "Explore features"}</a>
      <a class="button ghost" href="guide.html">{t["guide"]}</a>
     </div>
     <div class="hero-badges">{badges_html}</div>
@@ -348,14 +352,14 @@ for lang, t in T.items():
   <div class="faq-list">{faq_html}</div>
  </section>
 
- <section class="download-section">
+ <section class="download-section" id="download">
   <div class="section download-inner">
    <div>
     <h2>{"Google Play에서 만나보세요" if is_ko else "Coming to Google Play"}</h2>
     <p>{"출시 후 다운로드 링크와 QR 코드를 이곳에서 확인할 수 있습니다." if is_ko else "The download link and QR code will appear here once the app is available."}</p>
     <div class="download-actions">
-     <span class="button ghost disabled" aria-disabled="true">{t["download"]}</span>
-     <a class="button primary" href="guide.html">{"상세 사용법 보기" if is_ko else "Read the guide"}</a>
+     <span class="button primary play-btn disabled" aria-disabled="true">{play_svg}<span>{t["download"]}</span></span>
+     <a class="button ghost" href="guide.html">{"상세 사용법 보기" if is_ko else "Read the guide"}</a>
      <a class="button ghost" href="updates.html">{"업데이트 정보 보기" if is_ko else "View updates"}</a>
     </div>
    </div>

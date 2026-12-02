@@ -184,3 +184,10 @@ footer { overflow-wrap: anywhere; }
 
 .screen-stack { display:flex; flex-direction:column; gap:20px; margin-top:22px; }
 .screen-stack .real-screen { margin-top:0 !important; }
+
+.hero-actions { display:flex; flex-wrap:wrap; gap:10px; }
+.play-btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; }
+.play-btn svg { flex-shrink:0; }
+@media (max-width: 650px) {
+  .hero-actions .play-btn { width:100%; }
+}
