@@ -57,3 +57,60 @@ if (scoutNav) {
   applyMobileGroup(activeMobGroup);
   selectReport(location.hash);
 }
+
+const releaseChipsNav = document.querySelector(".release-chips");
+if (releaseChipsNav) {
+  const chips = [...releaseChipsNav.querySelectorAll(".release-chip[data-release]")];
+  const releases = [...document.querySelectorAll("details.release[id]")];
+
+  function syncReleaseChips(activeId) {
+    for (const chip of chips) {
+      if (chip.dataset.release === activeId) {
+        chip.setAttribute("aria-current", "true");
+      } else {
+        chip.removeAttribute("aria-current");
+      }
+    }
+  }
+
+  function openOnlyRelease(id, scroll = false) {
+    const target = releases.find(r => r.id === id) || releases[0];
+    if (!target) return;
+    for (const r of releases) {
+      r.open = (r === target);
+    }
+    syncReleaseChips(target.id);
+    if (scroll) {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  releaseChipsNav.addEventListener("click", event => {
+    const chip = event.target.closest(".release-chip[data-release]");
+    if (!chip) return;
+    event.preventDefault();
+    const id = chip.dataset.release;
+    history.replaceState(null, "", "#" + id);
+    openOnlyRelease(id, true);
+  });
+
+  for (const r of releases) {
+    r.addEventListener("toggle", () => {
+      if (r.open) syncReleaseChips(r.id);
+    });
+  }
+
+  if (location.hash) {
+    const hashId = location.hash.slice(1);
+    if (releases.some(r => r.id === hashId)) {
+      openOnlyRelease(hashId, false);
+    }
+  }
+
+  window.addEventListener("hashchange", () => {
+    const hashId = location.hash.slice(1);
+    if (releases.some(r => r.id === hashId)) {
+      openOnlyRelease(hashId, true);
+    }
+  });
+}

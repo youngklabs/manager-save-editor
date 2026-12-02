@@ -173,9 +173,9 @@ def page(lang, section, content, extra_head=''):
         f'<link rel="icon" href="../assets/icon.png">'
         f'<link rel="stylesheet" href="../site.css">'
         f'<link rel="stylesheet" href="../pages.css">'
-        f'<link rel="stylesheet" href="../night.css?v=6">'
+        f'<link rel="stylesheet" href="../night.css?v=7">'
         f'{extra_head}'
-        f'<script src="../pages.js?v=night2" defer></script></head><body>'
+        f'<script src="../pages.js?v=night3" defer></script></head><body>'
         f'<header class="header"><a class="brand" href="index.html">'
         f'<img src="../assets/icon.png" alt=""><span>MSE <small>MANAGER SAVE EDITOR</small></span></a>'
         f'<nav id="nav" aria-label="Navigation">{nav}</nav>'
@@ -474,16 +474,52 @@ for lang, t in T.items():
     )
     (d / 'guide.html').write_text(page(lang, 1, guide, extra_head=guide_head), encoding='utf-8')
 
-    def rel_html(r):
+    latest_badge = '최신' if is_ko else 'Latest'
+    chips_label = '버전 바로가기' if is_ko else 'Jump to version'
+
+    def rel_id(v):
+        return 'v' + v
+
+    def chip_html(i, r):
+        rid = rel_id(r['v'])
+        badge = f'<span class="release-badge">{latest_badge}</span>' if i == 0 else ''
+        cur = ' aria-current="true"' if i == 0 else ''
+        return (
+            f'<a class="release-chip" href="#{escape(rid)}" data-release="{escape(rid)}"{cur}>'
+            f'<strong>{escape(r["v"])}</strong><time>{escape(r["date"])}</time>{badge}</a>'
+        )
+
+    def rel_html(i, r):
+        rid = rel_id(r['v'])
+        is_open = ' open' if i == 0 else ''
+        badge = f'<span class="release-badge">{latest_badge}</span>' if i == 0 else ''
         g = ''.join(
             '<h3>' + escape(h) + '</h3><ul>'
             + ''.join('<li>' + ('<strong>' + escape(a) + '</strong> ' if a else '') + escape(b) + '</li>' for a, b in items)
             + '</ul>'
             for h, items in r['groups']
         )
-        return f'<article class="release"><header><h2>{r["v"]}</h2><time>{r["date"]}</time></header><p>{escape(r["intro"])}</p>{g}</article>'
+        return (
+            f'<details class="release" id="{escape(rid)}"{is_open}>'
+            f'<summary class="release-head"><div class="release-head-main">'
+            f'<h2>{escape(r["v"])}</h2><time>{escape(r["date"])}</time>{badge}'
+            f'</div><span class="release-chevron" aria-hidden="true"></span></summary>'
+            f'<div class="release-body"><p>{escape(r["intro"])}</p>{g}</div>'
+            f'</details>'
+        )
 
-    updates = f'<main class="updates-wrap"><h1>{t["updates"]}</h1><p class="updates-lead">{t["updates_sub"]}</p>{"".join(rel_html(r) for r in REL[lang])}</main>'
+    chips_nav = (
+        f'<nav class="release-chips" aria-label="{escape(chips_label)}">'
+        + ''.join(chip_html(i, r) for i, r in enumerate(REL[lang]))
+        + '</nav>'
+    )
+    updates = (
+        f'<main class="updates-wrap"><h1>{t["updates"]}</h1>'
+        f'<p class="updates-lead">{t["updates_sub"]}</p>'
+        f'{chips_nav}'
+        f'{"".join(rel_html(i, r) for i, r in enumerate(REL[lang]))}'
+        f'</main>'
+    )
     (d / 'updates.html').write_text(page(lang, 2, updates), encoding='utf-8')
 
 print('build_pages.py DONE (ko & en: index, guide, updates)')
