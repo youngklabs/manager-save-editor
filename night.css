@@ -128,6 +128,9 @@ footer { overflow-wrap: anywhere; }
 .hero-badges span { padding:6px 12px; border-radius:999px; font-size:12px; font-weight:700; color:var(--lime); background:#132a38; border:1px solid #2b4a5e; }
 
 .why-section { padding-block:clamp(44px,6vw,76px); border-bottom:1px solid var(--line); }
+.section-heading { display:block !important; margin-bottom:28px !important; }
+.section-heading h2 { margin:0 0 10px; }
+.section-heading > p { max-width:680px !important; margin:0 !important; font-size:16px; line-height:1.65; color:var(--muted); word-break:keep-all; }
 .why-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
 .why-card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:0; overflow:hidden; min-width:0; display:flex; flex-direction:column; }
 .why-thumb { display:block; position:relative; width:100%; aspect-ratio:2280/1080; border-bottom:1px solid var(--line); background:#0a141e; overflow:hidden; }

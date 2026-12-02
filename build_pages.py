@@ -101,7 +101,7 @@ def page(lang, section, content, extra_head=''):
         f'<link rel="icon" href="../assets/icon.png">'
         f'<link rel="stylesheet" href="../site.css">'
         f'<link rel="stylesheet" href="../pages.css">'
-        f'<link rel="stylesheet" href="../night.css?v=4">'
+        f'<link rel="stylesheet" href="../night.css?v=5">'
         f'{extra_head}'
         f'<script src="../pages.js?v=night2" defer></script></head><body>'
         f'<header class="header"><a class="brand" href="index.html">'
