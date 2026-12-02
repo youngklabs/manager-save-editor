@@ -32,6 +32,44 @@ T = {
 
 REL = {
     'ko': [{
+        'v': '1.1.0',
+        'date': '2026-12-03',
+        'intro': '1.0.1 이후 바뀐 내용입니다.',
+        'groups': [
+            ('새 기능', [
+                ('제안 메뉴 신설 및 협상 전망', '진행 중인 이적·임대 제안과 합의된 미래 이적을 한곳에서 보고 편집할 수 있는 제안 메뉴를 추가했습니다. 판매 구단의 최소 수락 가능액, 제안 구단의 최대 제안 가능액, 선수 관심도를 함께 표시하며, 선수 계약 탭의 받은 제의에서도 제안 상세로 바로 이동할 수 있습니다.'),
+                ('구단 전술 탭', '5칸 피치에서 선수를 끌어다 놓아 자유롭게 배치하고, 포메이션 자동 계산·팀 지시·세트피스(지침·전담 선수·자동 선택)·전술 템플릿 13종·주장단을 편집할 수 있습니다. 대표팀에도 전술 탭을 열었습니다.'),
+                ('구단 역학 · 운영진 탭', '선수단 계층·사회 집단·분위기·사기·선수 간 연계·멘토링 짝을 조회·편집하는 역학 탭과, 구단별 운영진 감독 평가·운영진 요청(추가·수정·삭제)을 관리하는 운영진 탭을 추가했습니다.'),
+                ('대회 규칙 · 상금 · 시즌 탭 및 다중수정', '대회 상세에 규칙(경기·형식 / 징계 / 이적·등록창 / 용병·선수단 / 비자·계약·재정), 상금, 시즌 탭을 추가했습니다. 대회 목록에서 VAR 사용 여부·교체 규정·승점·명성 등을 다중수정할 수 있습니다.'),
+                ('국가 규칙 탭 및 대표팀 관리 확장', '국가 상세에 수도·권역·EU 여부 등을 추가하고, 국가 공통 규칙을 편집할 수 있는 규칙 탭을 신설했습니다(대회 규칙과 연동). 국가대표팀은 성인·U21·U19 간 이동과 스탭 11칸 배정을 지원합니다.'),
+                ('실명화 기능 추가', '설정 › 실명화에서 가명 처리된 구단·대회·수상·경기장·일부 인물을 실제 이름으로 일괄 변경하고 원복할 수 있습니다. Shizuku 연동 시 changes.txt 적용·원복도 지원합니다.'),
+                ('선수 · 스탭 · 구단 편집 확장', '선수·스탭 역할 추가·삭제·변환 및 직무 필터, 선수 상태 빠른 정리(최상의 몸상태·최상의 환경)·부상 남은 일수 편집·전 대회 경고 추가·불만 35종 추가/43종 해소·관계 유형 키워드, 구단 선수단·스탭 빠른 수정(+1년 계약 연장 등), 구단 6색·유니폼 6벌(2D 무늬·등판·등번호·아이콘 색상) 상세 편집, 코치 선호플레이, 구단 목록 필터 확장·다중수정을 추가했습니다.'),
+                ('앱 내 업데이트 안내', '새 버전이 배포되면 시작 화면(저장하지 않은 변경이 없을 때)에서 바로 업데이트 안내를 띄웁니다.'),
+            ]),
+            ('사용성 · 화면 개선', [
+                ('메뉴 정리 및 경기장 팝업', '기타 메뉴를 없애고, 구단 정보에서 홈 경기장 팝업을 바로 열어 도시 정보까지 편집할 수 있게 바꿨습니다.'),
+                ('구단 교환 개편', '구단 교환을 대회 › 구단 탭으로 옮겨 해당 대회 구단 기준으로 간편하게 교환할 수 있습니다. 2군·B팀 교환을 허용하고, 새 시즌 전환 전 적용 안내와 자매 구단 자동 해지 조건 안내를 추가했습니다.'),
+                ('로고 · 국기 · 얼굴 표시 확대', '목록과 경력·순위·상세 소속 옆에 구단 로고(대표팀은 국기)를 표시하고, 구단·국가·대회 선수단·전술·역학에도 작은 선수 얼굴을 표시합니다. 최근 연 파일 목록에서도 대표팀만 맡은 세이브는 국기로 구분됩니다.'),
+                ('표 열 설정(⚙) 및 로딩 화면 개편', '선수·구단·제안·국가·대회 목록의 열 설정과 다중수정 화면을 통일했습니다. 로딩 화면은 실제 불러오기 단계와 게임 규칙 팁(79종)을 함께 보여 줍니다.'),
+                ('확대 · 입력 및 영어 UI 다듬기', '키보드가 올라와도 핀치 확대가 유지되고, 확대 중에도 전술 드래그와 입력칸 커서 이동이 자연스럽게 동작합니다. 영어판 미번역 문구와 FMM27 공식 영문 용어·단복수 표기를 정리했습니다.'),
+            ]),
+            ('속도 개선', [
+                ('세이브 불러오기 단축', '인물·능력치·구단·가치·전술·환생 큐 읽기 방식을 개선해 불러오기 시간을 크게 줄였습니다(22MB 세이브 PC 측정 기준 핵심 데이터 추출 18.1초 → 1.5초). 실제 체감은 세이브 크기와 기기에 따라 다를 수 있습니다.'),
+                ('목록 필터 · 다중수정 최적화', '목록 필터 캐시를 구단·스탭·국가·대회 등으로 넓히고, 대량 수정 시 불필요한 화면 갱신을 줄였습니다.'),
+            ]),
+            ('인명 한글화', [
+                ('이름·성 변경 방식 추가', '기존 "통칭을 한글로 생성·변경" 방식 외에 "이름과 성을 한글로 변경" 방식을 추가하고, 2단계 팝업에서 방식별 예시와 이력을 보며 적용·원복할 수 있게 개편했습니다.'),
+                ('영어권 표기 규칙 개선', '위키데이터 기반으로 영어권 이름·성 변환 규칙을 보강하고 잘린 다단어 항목 등 오변환을 정리했습니다.'),
+            ]),
+            ('오류 수정', [
+                ('구단 색상 바탕/글자 반전 수정', '구단 홈 색상의 배경색과 글자색이 반대로 표시·편집되던 문제를 고쳤습니다.'),
+                ('구매 가능금액 과대 예측 수정', '사용자 구단의 구매 가능금액과 제안 상세 최소 수락 가능액이 실제보다 높게 계산되던 문제를 바로잡았습니다.'),
+                ('미래 이적 표시 오류 수정', '합의된 미래 이적이 즉시 합류로 보이던 문제를 확정(미래) 및 합류 예정일 표시로 고쳤습니다.'),
+                ('규칙 중복 및 화면 넘침 수정', '일부 리그에서 타 대회 임대 제한이 섞여 보이던 문제, 일부 규칙의 불필요한 숫자 표시, 긴 제목·금액 줄 넘침을 고쳤습니다.'),
+                ('기타 버그 수정', '한글화 직후 이적 팝업에 이전 영어 이름이 남던 캐시 문제, 심판 화면의 잘못된 역할 추가 활성화, 모국어 딱지 겹침, 부상·불만 되돌리기 오류, 실명화 시 2군 이름 중복 충돌을 고쳤습니다.'),
+            ]),
+        ],
+    }, {
         'v': '1.0.1',
         'date': '2026-11-21',
         'intro': '첫 릴리스(0.1.0) 이후 바뀐 내용입니다.',
@@ -59,6 +97,40 @@ REL = {
         ],
     }],
     'en': [{
+        'v': '1.1.0',
+        'date': '2026-12-03',
+        'intro': 'What changed since 1.0.1.',
+        'groups': [
+            ('New', [
+                ('Offers menu & negotiation outlook', 'Added an Offers menu to view and edit active transfer/loan offers and agreed future transfers in one place. Shows the selling club’s minimum acceptable fee, the bidding club’s maximum offer, and player interest. You can also jump straight to offer details from Received Offers on a player’s contract tab.'),
+                ('Club tactics tab', 'Freely drag and drop players across a 5-column pitch with automatic formation calculation, team instructions, set pieces (instructions, takers, auto-select), 13 tactical templates, and captains. Tactics tab is now also available for national teams.'),
+                ('Club dynamics & board tabs', 'Added a Dynamics tab to view and edit squad hierarchy, social groups, atmosphere, morale, player partnerships, and mentoring pairs, plus a Board tab for board manager rating and board requests (add, edit, delete).'),
+                ('Competition rules, prizes, season & bulk edit', 'Added Rules (Match & Format / Discipline / Transfer & Registration Windows / Foreign & Squad / Permits, Contracts & Finance), Prizes, and Season tabs to competitions. Bulk edit VAR, substitution rules, points, and reputation from the competition list.'),
+                ('Nation rules & expanded national team management', 'Added capital, region, and EU status to nation info, plus a Nation Rules tab synced with competition rules. National teams now support switching between senior, U21, and U19 teams and assigning up to 11 staff slots.'),
+                ('Real names', 'Added Settings › Real names to apply and revert real names for clubs, competitions, awards, stadiums, and select people. Also supports applying and reverting changes.txt via Shizuku.'),
+                ('Expanded player, staff & club editing', 'Added role add/remove/convert and job filters for players and staff; quick status actions (Peak Condition / Peak Environment), injury days remaining, Add Booking across all competitions, 35 unhappiness additions / 43 resolutions, and relationship keywords; one-tap +1 year contract extension and status actions for club squads and staff; detailed editing of 6 club colors and 6 kits (2D pattern, back style, shirt number, icon colors); coach preferred moves; and expanded club filters and bulk editing.'),
+                ('In-app update prompt', 'Prompts for updates on the start screen (when there are no unsaved changes) as soon as a new release is available.'),
+            ]),
+            ('UI & Usability', [
+                ('Streamlined navigation & stadium popup', 'Removed the Misc menu and added a direct stadium popup from club info, including city editing.'),
+                ('Reworked club swap', 'Moved Club Swap to Competition › Clubs so you can swap teams directly from a competition. B-teams and reserve teams are now allowed, with warnings for applying before the new season and for affiliate auto-cancellation conditions.'),
+                ('More logos, flags & faces', 'Added club logos (and flags for national teams) next to club links across lists, career history, standings, and details, plus small player faces in club, nation, and competition squads, tactics, and dynamics. Recent saves managing only a national team now show the nation’s flag.'),
+                ('Unified column settings & reworked loading screen', 'Unified column settings (⚙) and bulk-edit sheets across lists. The loading screen now shows actual loading stages alongside 79 game-rule tips.'),
+                ('Zoom, input & English polish', 'Pinch zoom now stays active when the keyboard opens, and both tactics dragging and text cursor dragging work smoothly while zoomed. Filled in missing English strings and aligned attribute/position labels and singular/plural text with FMM27’s official English terminology.'),
+            ]),
+            ('Performance', [
+                ('Much faster save loading', 'Reworked core data extraction (people, stats, clubs, values, tactics, regen queue) for substantially faster loading (18.1 s → 1.5 s for core export on a 22 MB save in PC benchmarks). Actual speed varies by save size and device.'),
+                ('Filter caching & bulk-edit speed', 'Expanded list filter caching across clubs, staff, nations, and competitions, and reduced redundant redraws during large bulk edits.'),
+            ]),
+            ('Fixes', [
+                ('Inverted club home colors', 'Fixed club home background and foreground colors being swapped in display and editing.'),
+                ('Overestimated purchase price', 'Fixed user club purchase price and offer minimum acceptable fee being overestimated compared to actual negotiations.'),
+                ('Future transfer display', 'Fixed agreed future transfers appearing as immediate moves; they now show as Agreed (Future) with the scheduled join date.'),
+                ('Duplicate loan rules & layout overflows', 'Fixed other competitions’ loan rules mixing into leagues such as England, hid unused sentinel numbers in certain rules, and fixed long title and currency overflows.'),
+                ('Other fixes', 'Fixed stale English names in the transfer picker right after name updates, disabled unsupported role additions on referees, fixed native language badge overlap, injury/unhappiness undo range errors, and reserve-team name conflicts during Real names.'),
+            ]),
+        ],
+    }, {
         'v': '1.0.1',
         'date': '2026-11-21',
         'intro': 'What changed since the first release (0.1.0).',
