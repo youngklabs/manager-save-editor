@@ -99,4 +99,23 @@ footer p,footer>small { color:var(--muted); }
   .scout-reports .feature-story + .feature-story { margin-top:36px; padding-top:36px; border-top:1px solid var(--line); border-radius:0; }
 }
 
-.release{background:var(--panel);border-color:var(--line);color:var(--ink)}.release p,.release time{color:var(--muted)}
+.release{background:var(--panel);border-color:var(--line);color:var(--ink);min-width:0;overflow-wrap:anywhere;word-break:keep-all}.release p,.release time{color:var(--muted)}.release li,.release h2,.release h3,.release strong{overflow-wrap:anywhere;word-break:keep-all}.release ul{padding-left:20px;min-width:0}
+
+/* Global mobile & desktop horizontal-overflow safeguards */
+html, body { overflow-x: clip; max-width: 100%; }
+main, section, article, footer { min-width: 0; }
+.updates-wrap { max-width: 960px; width: 100%; overflow-wrap: anywhere; }
+.updates-wrap h1, .updates-lead { word-break: keep-all; overflow-wrap: anywhere; }
+.header { max-width: 100%; }
+footer { overflow-wrap: anywhere; }
+@media (max-width: 650px) {
+  .updates-wrap { padding: 36px 16px 68px; }
+  .updates-wrap h1 { font-size: clamp(28px, 8vw, 38px); }
+  .release { margin-top: 24px; padding: 20px 16px; border-radius: 12px; }
+  .release h2 { font-size: 24px; }
+  .release h3 { font-size: 16px; margin-top: 22px; }
+  .release li, .release p { font-size: 14.5px; line-height: 1.72; }
+  .release ul { padding-left: 18px; }
+  .header { gap: 12px; padding: 0 14px; }
+  .brand { font-size: 18px; }
+}
