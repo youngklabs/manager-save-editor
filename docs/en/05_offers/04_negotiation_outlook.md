@@ -7,4 +7,4 @@
 Read engine-derived predictions for the selling club's **minimum acceptable fee**, the buying club's **maximum affordable offer**, **player interest**, and **competing bidders**.
 
 ## 2. Screen Overview
-![Offer Detail Negotiation Outlook](../../images/05_offers/04_offer_detail_outlook.png)
+![Offer Detail Negotiation Outlook](../../images/05_offers/01_offer_detail.png)

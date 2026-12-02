@@ -7,7 +7,7 @@
 FMM27 게임 엔진의 내부 협상 계산 로직을 바탕으로, 현재 진행 중인 제안에서 **판매 구단이 수락할 최소 이적료**, **구매 구단이 지출할 수 있는 최대 제안액**, **선수의 이적 관심도**, 그리고 **경쟁 입찰 구단(Competing bidders)**을 미리 확인합니다.
 
 ## 2. 화면 구성 안내
-![Offer Detail Negotiation Outlook](../../images/05_offers/04_offer_detail_outlook.png)
+![Offer Detail Negotiation Outlook](../../images/05_offers/01_offer_detail.png)
 
 | 항목(영어 UI) | 의미 및 활용법 |
 |---|---|

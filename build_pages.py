@@ -1,6 +1,7 @@
 from pathlib import Path
 from html import escape
 import json
+import math
 
 root = Path(__file__).resolve().parent
 
@@ -100,7 +101,7 @@ def page(lang, section, content, extra_head=''):
         f'<link rel="icon" href="../assets/icon.png">'
         f'<link rel="stylesheet" href="../site.css">'
         f'<link rel="stylesheet" href="../pages.css">'
-        f'<link rel="stylesheet" href="../night.css?v=2">'
+        f'<link rel="stylesheet" href="../night.css?v=3">'
         f'{extra_head}'
         f'<script src="../pages.js?v=night2" defer></script></head><body>'
         f'<header class="header"><a class="brand" href="index.html">'
@@ -123,24 +124,25 @@ def page(lang, section, content, extra_head=''):
 
 GROUPS = [
     ('scouting', '스카우팅', 'Scouting', [1, 2, 3, 4, 5]),
-    ('player', '선수 편집', 'Player editing', [6, 7, 8, 9, 10]),
-    ('club', '구단·전술', 'Clubs & tactics', [11, 12, 13, 14]),
-    ('world', '세계·규칙', 'World & rules', [15, 16, 17]),
-    ('addons', '그래픽·부가기능', 'Graphics & add-ons', [18, 19, 20]),
+    ('player', '선수 편집', 'Player editing', [6, 7, 8, 9, 10, 11, 12, 13]),
+    ('club', '구단 · 전술', 'Clubs & tactics', [14, 15, 16, 17, 18, 19, 20]),
+    ('staff', '스탭 · 대표팀', 'Staff & national teams', [21, 22, 23]),
+    ('world', '국가 · 대회 · 규칙', 'Nations & rules', [24, 25, 26]),
+    ('addons', '그래픽 · 부가기능', 'Graphics & add-ons', [27, 28, 29]),
 ]
 
 WHY_CARDS = {
     'ko': [
-        ('01', '엔진 기반 스카우팅', ['환생 원본 선수 추적', '최소 수락액 · 협상 전망', '포지션 · 성장 레이팅 비교']),
-        ('02', '선수 · 전술 · 구단 제어', ['능력치 · 히든 · 엔진 성장', '5칸 전술 자유 드래그 배치', '재정 · 제휴 · 다중 수정']),
-        ('03', '세계 · 리그 규칙 편집', ['구단 리그 스왑 (2군 포함)', '외국인 · 임대 · 비자 · 상금', '내 감독 직책 자유 전환']),
-        ('04', '실명화 · 한글화 · 그래픽', ['구단 · 대회 · 경기장 실명화', '인명 한글화 (2가지 방식)', '얼굴 · 로고 · 유니폼 FMF 편집']),
+        ('01', '엔진 기반 스카우팅', 'docs/images/05_offers/01_offer_detail.png', ['환생 원본 선수 추적', '최소 수락액 · 협상 전망', '포지션 · 성장 레이팅 비교']),
+        ('02', '선수 · 전술 · 구단 제어', 'docs/images/04_clubs/03_club_tactics.png', ['능력치 · 히든 · 엔진 성장', '5칸 전술 자유 드래그 배치', '재정 · 제휴 · 다중 수정']),
+        ('03', '세계 · 리그 규칙 편집', 'docs/images/07_competitions/04_comp_rules_squad.png', ['구단 리그 스왑 (2군 포함)', '외국인 · 임대 · 비자 · 상금', '내 감독 직책 자유 전환']),
+        ('04', '실명화 · 한글화 · 그래픽', 'docs/images/09_extras/01_realname_modal.png', ['구단 · 대회 · 경기장 실명화', '인명 한글화 (2가지 방식)', '얼굴 · 로고 · 유니폼 FMF 편집']),
     ],
     'en': [
-        ('01', 'Engine-level scouting', ['Trace regen original players', 'Min acceptable fee & offer outlook', 'Current vs. growth role ratings']),
-        ('02', 'Player, tactics & club control', ['Attributes, hidden stats & growth', '5-column free-drag pitch tactics', 'Finances, affiliates & bulk edit']),
-        ('03', 'World & league rules', ['Swap clubs across leagues (incl. B-teams)', 'Foreign, loan, permit & prize rules', 'Free manager job & NT switching']),
-        ('04', 'Real names, Koreanize & graphics', ['One-click real club/comp/stadium names', 'Korean name localization (2 modes)', 'Edit faces, logos & kits in .fmf packs']),
+        ('01', 'Engine-level scouting', 'docs/images/05_offers/01_offer_detail.png', ['Trace regen original players', 'Min acceptable fee & offer outlook', 'Current vs. growth role ratings']),
+        ('02', 'Player, tactics & club control', 'docs/images/04_clubs/03_club_tactics.png', ['Attributes, hidden stats & growth', '5-column free-drag pitch tactics', 'Finances, affiliates & bulk edit']),
+        ('03', 'World & league rules', 'docs/images/07_competitions/04_comp_rules_squad.png', ['Swap clubs across leagues (incl. B-teams)', 'Foreign, loan, permit & prize rules', 'Free manager job & NT switching']),
+        ('04', 'Real names, Koreanize & graphics', 'docs/images/09_extras/01_realname_modal.png', ['One-click real club/comp/stadium names', 'Korean name localization (2 modes)', 'Edit faces, logos & kits in .fmf packs']),
     ],
 }
 
@@ -174,6 +176,27 @@ FAQS = {
     ],
 }
 
+def render_marks(marks):
+    if not marks:
+        return ''
+    paths = []
+    for cx, cy, rx, ry in marks:
+        for pass_no in range(2):
+            points = []
+            for j in range(73):
+                angle = j / 72 * math.tau
+                wobble = 1 + 0.018 * math.sin(angle * 5 + pass_no) + 0.012 * math.cos(angle * 3)
+                x = cx + rx * wobble * math.cos(angle) + pass_no * 3
+                y = cy + ry * wobble * math.sin(angle) + pass_no * 2
+                points.append(f'{x:.1f},{y:.1f}')
+            paths.append(
+                f'<path d="M {" L ".join(points)}" fill="none" stroke="#ff4545" '
+                f'stroke-width="{5 if pass_no == 0 else 2.5}" opacity="{0.95 if pass_no == 0 else 0.65}" '
+                f'stroke-linecap="round" stroke-linejoin="round"/>'
+            )
+    return '<svg class="pencil-mark" viewBox="0 0 2280 1080" aria-hidden="true">' + ''.join(paths) + '</svg>'
+
+
 stories_all = json.loads((root / 'features.json').read_text(encoding='utf-8'))
 
 for lang, t in T.items():
@@ -188,27 +211,37 @@ for lang, t in T.items():
         for n in nums:
             idx_to_group[n] = gkey
 
+    def screens_html(screens):
+        figs = []
+        for img_path, caption, marks in screens:
+            figs.append(
+                f'<figure class="real-screen">'
+                f'<a href="../{escape(img_path)}" class="screenshot-link">'
+                f'<img src="../{escape(img_path)}" alt="{escape(caption)}" loading="lazy" width="2280" height="1080">'
+                f'{render_marks(marks)}'
+                f'</a>'
+                f'<figcaption>{escape(caption)}<span>{"눌러서 크게 보기" if is_ko else "Tap to enlarge"}</span></figcaption>'
+                f'</figure>'
+            )
+        return f'<div class="screen-stack">{"".join(figs)}</div>'
+
     features_html = ''.join(
         f'<article class="discovery feature-story" id="feature-{i + 1}" data-group="{idx_to_group[i + 1]}">'
         f'<div class="discovery-copy">'
-        f'<p class="discovery-kicker">{escape(name)}</p>'
-        f'<h3>{escape(headline)}</h3>'
-        f'<p>{escape(description)}</p>'
-        f'<a href="guide.html#{escape(anchor)}">{"관련 상세 사용법 →" if is_ko else "Read detailed guide →"}</a>'
+        f'<p class="discovery-kicker">{escape(item["name"])}</p>'
+        f'<h3>{escape(item["headline"])}</h3>'
+        f'<p>{escape(item["desc"])}</p>'
+        f'<a href="guide.html#{escape(item["anchor"])}">{"관련 상세 사용법 →" if is_ko else "Read detailed guide →"}</a>'
         f'</div>'
-        f'<figure class="real-screen">'
-        f'<a href="../{escape(img_path)}" class="screenshot-link">'
-        f'<img src="../{escape(img_path)}" alt="{escape(caption)}" loading="lazy" width="2280" height="1080">'
-        f'</a>'
-        f'<figcaption>{escape(caption)}<span>{"눌러서 크게 보기" if is_ko else "Tap to enlarge"}</span></figcaption>'
-        f'</figure></article>'
-        for i, (headline, name, description, img_path, caption, anchor) in enumerate(stories)
+        f'{screens_html(item["screens"])}'
+        f'</article>'
+        for i, item in enumerate(stories)
     )
 
     feature_nav = ''.join(
         f'<div class="feature-group"><h3>{ko_t if is_ko else en_t}</h3>'
         + ''.join(
-            f'<a href="#feature-{n}" data-group="{gkey}">{escape(stories[n - 1][1])}</a>'
+            f'<a href="#feature-{n}" data-group="{gkey}">{escape(stories[n - 1]["name"])}</a>'
             for n in nums if n <= len(stories)
         )
         + '</div>'
@@ -222,9 +255,13 @@ for lang, t in T.items():
     )
 
     why_html = ''.join(
-        f'<article class="why-card"><span class="why-num">{num}</span><h3>{escape(title)}</h3>'
-        f'<ul>{"".join(f"<li>{escape(pt)}</li>" for pt in pts)}</ul></article>'
-        for num, title, pts in WHY_CARDS[lang]
+        f'<article class="why-card">'
+        f'<a class="why-thumb screenshot-link" href="../{escape(img_path)}">'
+        f'<img src="../{escape(img_path)}" alt="{escape(title)}" loading="lazy" width="2280" height="1080">'
+        f'</a>'
+        f'<div class="why-body"><span class="why-num">{num}</span><h3>{escape(title)}</h3>'
+        f'<ul>{"".join(f"<li>{escape(pt)}</li>" for pt in pts)}</ul></div></article>'
+        for num, title, img_path, pts in WHY_CARDS[lang]
     )
 
     how_html = ''.join(
@@ -258,7 +295,7 @@ for lang, t in T.items():
     <h1>{hero_title}</h1>
     <p class="lead">{hero_lead}</p>
     <div class="actions">
-     <a class="button primary" href="#features">{"주요 기능 살펴보기" if is_ko else "Explore 20 features"}</a>
+     <a class="button primary" href="#features">{"주요 기능 살펴보기" if is_ko else "Explore features"}</a>
      <a class="button ghost" href="guide.html">{t["guide"]}</a>
     </div>
     <div class="hero-badges">{badges_html}</div>
@@ -282,7 +319,7 @@ for lang, t in T.items():
 
  <section class="section scout-section" id="features">
   <div class="section-heading">
-   <h2>{"주요 기능 (20가지)" if is_ko else "20 Key Features"}</h2>
+   <h2>{"주요 기능" if is_ko else "Key Features"}</h2>
    <p>{"항목을 선택하면 실제 화면과 상세 사용법을 바로 확인할 수 있습니다." if is_ko else "Pick any feature to preview the real screen and jump straight to its detailed guide."}</p>
   </div>
   <div class="scout-mob-tabs" role="tablist" aria-label="{"기능 분류" if is_ko else "Feature categories"}">{mob_tabs}</div>
@@ -318,7 +355,7 @@ for lang, t in T.items():
     <p>{"출시 후 다운로드 링크와 QR 코드를 이곳에서 확인할 수 있습니다." if is_ko else "The download link and QR code will appear here once the app is available."}</p>
     <div class="download-actions">
      <span class="button ghost disabled" aria-disabled="true">{t["download"]}</span>
-     <a class="button primary" href="guide.html">{"상세 사용법(62개) 보기" if is_ko else "Read 62-page guide"}</a>
+     <a class="button primary" href="guide.html">{"상세 사용법 보기" if is_ko else "Read the guide"}</a>
      <a class="button ghost" href="updates.html">{"업데이트 정보 보기" if is_ko else "View updates"}</a>
     </div>
    </div>
