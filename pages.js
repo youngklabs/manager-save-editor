@@ -61,6 +61,7 @@ if (scoutNav) {
 const releaseChipsNav = document.querySelector(".release-chips");
 if (releaseChipsNav) {
   const chips = [...releaseChipsNav.querySelectorAll(".release-chip[data-release]")];
+  const select = releaseChipsNav.querySelector(".release-select");
   const releases = [...document.querySelectorAll("details.release[id]")];
 
   function syncReleaseChips(activeId) {
@@ -70,6 +71,11 @@ if (releaseChipsNav) {
       } else {
         chip.removeAttribute("aria-current");
       }
+    }
+    if (select) {
+      const hasOption = [...select.options].some(opt => opt.value === activeId);
+      select.value = hasOption ? activeId : "";
+      select.classList.toggle("is-active", hasOption);
     }
   }
 
@@ -93,6 +99,15 @@ if (releaseChipsNav) {
     history.replaceState(null, "", "#" + id);
     openOnlyRelease(id, true);
   });
+
+  if (select) {
+    select.addEventListener("change", () => {
+      const id = select.value;
+      if (!id) return;
+      history.replaceState(null, "", "#" + id);
+      openOnlyRelease(id, true);
+    });
+  }
 
   for (const r of releases) {
     r.addEventListener("toggle", () => {

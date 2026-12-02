@@ -173,9 +173,9 @@ def page(lang, section, content, extra_head=''):
         f'<link rel="icon" href="../assets/icon.png">'
         f'<link rel="stylesheet" href="../site.css">'
         f'<link rel="stylesheet" href="../pages.css">'
-        f'<link rel="stylesheet" href="../night.css?v=7">'
+        f'<link rel="stylesheet" href="../night.css?v=8">'
         f'{extra_head}'
-        f'<script src="../pages.js?v=night3" defer></script></head><body>'
+        f'<script src="../pages.js?v=night4" defer></script></head><body>'
         f'<header class="header"><a class="brand" href="index.html">'
         f'<img src="../assets/icon.png" alt=""><span>MSE <small>MANAGER SAVE EDITOR</small></span></a>'
         f'<nav id="nav" aria-label="Navigation">{nav}</nav>'
@@ -474,8 +474,10 @@ for lang, t in T.items():
     )
     (d / 'guide.html').write_text(page(lang, 1, guide, extra_head=guide_head), encoding='utf-8')
 
+    MAX_RELEASE_CHIPS = 5
     latest_badge = '최신' if is_ko else 'Latest'
     chips_label = '버전 바로가기' if is_ko else 'Jump to version'
+    older_label = '이전 버전 선택' if is_ko else 'Older versions'
 
     def rel_id(v):
         return 'v' + v
@@ -508,16 +510,32 @@ for lang, t in T.items():
             f'</details>'
         )
 
+    rels = REL[lang]
+    recent_rels = rels[:MAX_RELEASE_CHIPS]
+    older_rels = rels[MAX_RELEASE_CHIPS:]
+    older_select = ''
+    if older_rels:
+        opts = ''.join(
+            f'<option value="{escape(rel_id(r["v"]))}">{escape(r["v"])} ({escape(r["date"])})</option>'
+            for r in older_rels
+        )
+        older_select = (
+            f'<select class="release-select" aria-label="{escape(older_label)}">'
+            f'<option value="">{escape(older_label)} ({len(older_rels)})</option>'
+            f'{opts}</select>'
+        )
+
     chips_nav = (
         f'<nav class="release-chips" aria-label="{escape(chips_label)}">'
-        + ''.join(chip_html(i, r) for i, r in enumerate(REL[lang]))
+        + ''.join(chip_html(i, r) for i, r in enumerate(recent_rels))
+        + older_select
         + '</nav>'
     )
     updates = (
         f'<main class="updates-wrap"><h1>{t["updates"]}</h1>'
         f'<p class="updates-lead">{t["updates_sub"]}</p>'
         f'{chips_nav}'
-        f'{"".join(rel_html(i, r) for i, r in enumerate(REL[lang]))}'
+        f'{"".join(rel_html(i, r) for i, r in enumerate(rels))}'
         f'</main>'
     )
     (d / 'updates.html').write_text(page(lang, 2, updates), encoding='utf-8')
