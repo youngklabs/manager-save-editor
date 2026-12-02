@@ -130,8 +130,8 @@ footer { overflow-wrap: anywhere; }
 .why-section { padding-block:clamp(44px,6vw,76px); border-bottom:1px solid var(--line); }
 .why-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
 .why-card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:0; overflow:hidden; min-width:0; display:flex; flex-direction:column; }
-.why-thumb { display:block; position:relative; border-bottom:1px solid var(--line); background:#0a141e; overflow:hidden; }
-.why-thumb img { display:block; width:100%; aspect-ratio:2280/1080; object-fit:cover; transition:transform .25s ease; }
+.why-thumb { display:block; position:relative; width:100%; aspect-ratio:2280/1080; border-bottom:1px solid var(--line); background:#0a141e; overflow:hidden; }
+.why-thumb img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .25s ease; }
 .why-thumb:hover img { transform:scale(1.02); }
 .why-body { padding:22px 24px 24px; }
 .privacy-header nav { font-size:14px !important; font-weight:700; }
@@ -171,7 +171,9 @@ footer { overflow-wrap: anywhere; }
 }
 @media (max-width: 650px) {
   .why-grid, .how-steps { grid-template-columns:minmax(0,1fr); }
-  .why-card, .how-step { padding:20px 18px; }
+  .why-card { padding:0; }
+  .why-body { padding:18px 16px 20px; }
+  .how-step { padding:20px 18px; }
   .faq-item { padding:14px 16px; }
   .faq-item summary { font-size:14.5px; }
   .download-actions .button { width:100%; justify-content:center; }
