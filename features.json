@@ -1,238 +1,326 @@
 {
   "ko": [
     [
-      "능력치부터 히든까지, 원하는 선수로.",
-      "능력치 · 히든 편집",
-      "기술·정신·신체 능력치부터 CA·PA와 숨겨진 성격 능력치까지. 원하는 항목을 직접 수정하며 내가 상상한 선수로 만들어 보세요.",
-      "03_player.png",
-      "능력치와 히든 입력 화면",
-      "player"
-    ],
-    [
       "이 선수, 얼마면 데려올 수 있을까?",
       "구매 가능금액",
-      "시장가치와 영입에 필요한 금액은 다릅니다. 판매 구단의 이적료 수락 기준을 바탕으로 계산한 구매 가능금액을 확인하고 영입 예산을 계획하세요. 개인계약 성사 여부는 별도입니다.",
-      "04_contract.png",
-      "계약 탭 오른쪽의 시장가치와 구매 가능금액",
-      "search"
+      "시장가치와 실제 영입에 필요한 금액은 다릅니다. 판매 구단의 이적료 수락 기준을 바탕으로 계산한 구매 가능금액을 확인하고 영입 예산을 계획하세요.",
+      "assets/screens/04_contract.png",
+      "계약 탭의 시장가치와 구매 가능금액",
+      "02_players/10_contract_and_wage.md"
     ],
     [
-      "우리 팀에는 어떤 역할이 어울릴까?",
-      "선수 레이팅",
-      "포지션과 역할별 점수로 선수의 강점을 확인하세요. 같은 선수도 역할에 따라 달라지는 레이팅을 살펴보고 활용할 자리를 찾아보세요.",
-      "05_rating.png",
+      "진행 중인 협상, 최소 수락액부터 경쟁 구단까지.",
+      "이적 제안 · 협상 전망",
+      "세이브 내 모든 이적·임대 제안을 한눈에 보고 새로 추가하거나 일괄 편집하세요. 판매 구단의 최소 수락 가능액, 구매 구단의 최대 제안액, 경쟁 입찰자까지 미리 확인할 수 있습니다.",
+      "docs/images/05_offers/04_offer_detail_outlook.png",
+      "제안 상세의 협상 전망(최소 수락액·최대 제안액)",
+      "05_offers/04_negotiation_outlook.md"
+    ],
+    [
+      "지금의 실력과 성장 후 포텐셜을 한눈에.",
+      "선수 · 성장 레이팅",
+      "포지션과 역할별 현재 레이팅과 최대 성장 시 예상 레이팅을 나란히 비교하세요. 즉시 전력감과 미래 유망주를 객관적으로 구분할 수 있습니다.",
+      "assets/screens/05_rating.png",
       "포지션 지도와 역할별 레이팅",
-      "player"
+      "02_players/15_relations_rating_regen.md"
     ],
     [
-      "지금의 실력, 앞으로의 가능성.",
-      "성장 레이팅 비교",
-      "현재 레이팅과 성장 레이팅을 나란히 비교하세요. 즉시 전력감과 시간을 들여 키울 유망주를 구분하고 영입의 기준을 넓혀보세요.",
-      "10_club_detail.png",
-      "선수단 표 오른쪽의 레이팅·성장 레이팅 비교",
-      "player"
+      "은퇴한 그 선수, 다시 만날 수 있을까?",
+      "환생 원본 찾기",
+      "내장된 게임 순정 DB와 세계별 기록을 바탕으로 새로 등장한 환생 선수가 어떤 은퇴 선수의 환생인지 추적합니다. 능력치나 이름을 편집해도 환생 원본 정보가 유지됩니다.",
+      "assets/screens/19_regen.png",
+      "선수 상세 헤더의 환생 원본 표시",
+      "02_players/15_relations_rating_regen.md"
+    ],
+    [
+      "원하는 조건만 쏙쏙, 나만의 영입명단까지.",
+      "8대분류 필터 · 영입명단",
+      "능력치·개인정보·계약·경력·포지션·상태·레이팅·관계 8대분류 조건을 AND/OR로 자유롭게 조합하세요. 표 열(⚙)을 마음대로 바꾸고 외부 .lst 영입명단도 불러올 수 있습니다.",
+      "docs/images/02_players/02_filter_add_modal.png",
+      "8대분류 세부 필터 선택 팝업",
+      "02_players/02_filter_and_or.md"
+    ],
+    [
+      "능력치부터 히든까지, 원하는 선수로.",
+      "능력치 · 히든 편집",
+      "CA·PA부터 기술·정신·신체·골키퍼 능력치와 숨겨진 성격·히든 능력치까지 직접 편집하세요. 필드/골키퍼 보기를 전환하며 인게임 표시값을 실시간으로 확인할 수 있습니다.",
+      "assets/screens/03_player.png",
+      "선수 능력치와 CA·PA 입력 화면",
+      "02_players/06_ability_ca_pa.md"
     ],
     [
       "잠재력의 끝에서는 어떤 선수가 될까?",
-      "선수 성장",
-      "게임 엔진에서 확인한 성장 계산을 바탕으로 단계별 성장과 풀 포텐셜을 적용해 보세요. 주력·근력·스태미나는 모델 기반 근사 계산을 사용합니다.",
-      "16_growth.png",
-      "선수 능력 탭의 ENGINE GROWTH 버튼",
-      "player"
+      "엔진 기반 성장",
+      "단순히 숫자만 올리지 않고 게임 엔진의 성장 분배 규칙과 포지션 가중치에 맞춰 목표 CA까지 자연스럽게 성장시킵니다.",
+      "docs/images/02_players/07_engine_growth_scrolled.png",
+      "능력 탭의 ENGINE GROWTH와 개별 능력치",
+      "02_players/07_engine_growth.md"
+    ],
+    [
+      "부상·불만(43종)·징계까지 깔끔하게.",
+      "상태 · 부상 · 불만 · 징계",
+      "컨디션과 사기를 원클릭으로 회복하고, 80여 종의 부상과 43종 불만, 전 대회 대상 경고·출장 정지까지 자유롭게 해소하거나 추가할 수 있습니다.",
+      "docs/images/02_players/13_status_discipline_scrolled.png",
+      "상태 탭의 부상·불만·정지/경고·빠른 회복",
+      "02_players/13_injury_unhappy_discipline.md"
     ],
     [
       "아직 보내기 아쉽다면, 한 시즌 더.",
       "은퇴 발표 · 취소",
-      "은퇴 일정을 확인하고 은퇴를 취소하거나 발표를 설정하세요. 선수의 마지막 이야기를 직접 바꿔볼 수 있습니다.",
-      "06_status.png",
-      "상태 탭 오른쪽 Retirement 영역",
-      "player"
+      "은퇴 일정을 확인하고 은퇴를 취소하거나 새 은퇴 발표일을 설정해 레전드 선수의 마지막 시즌을 직접 설계해 보세요.",
+      "assets/screens/06_status.png",
+      "상태 탭의 은퇴 일정 관리 영역",
+      "02_players/12_status_and_recovery.md"
     ],
     [
       "한 명씩 말고, 선수단을 한 번에!",
       "선수 다중 수정",
-      "현재 검색 결과나 관심선수 명단을 대상으로 여러 항목을 함께 수정하세요. 숫자 증감과 하한·상한을 지정하고 적용 전 선수별 결과를 미리 확인할 수 있습니다.",
-      "02_bulk.png",
-      "대상·빠른 버튼·항목 추가·미리보기가 모인 다중 수정 창",
-      "search"
+      "필터 결과나 영입명단 전체를 대상으로 CA·PA·능력치·나이·회복·계약을 일괄 수정하세요. 숫자 증감과 하한·상한을 정하고 적용 전 미리보기로 안전하게 확인할 수 있습니다.",
+      "assets/screens/02_bulk.png",
+      "대상·빠른 회복·항목 설정이 모인 다중 수정 창",
+      "02_players/04_bulk_edit.md"
     ],
     [
-      "부상과 컨디션도 한 번에 정리.",
-      "회복 · 상태 관리",
-      "부상을 해소하고 컨디션과 사기를 회복하세요. 한 선수의 상태를 직접 확인하거나 다중 수정의 회복 버튼으로 여러 선수를 함께 관리할 수 있습니다.",
-      "17_injury.png",
-      "컨디션·사기와 INJURY 영역",
-      "player"
+      "손가락으로 5칸 피치 위 전술을 자유롭게.",
+      "5칸 전술 드래그 · 세트피스",
+      "선발 11명을 가로 5칸 피치 위 원하는 자리에 드래그해 배치하고 역할을 지정하세요. 포메이션 표기가 실시간 계산되며 세트피스 전담과 주장단까지 함께 관리합니다.",
+      "docs/images/04_clubs/03_club_tactics.png",
+      "구단 Tactics 탭의 5칸 자유 배치 피치",
+      "04_clubs/07_tactics_drag.md"
     ],
     [
       "꿈꾸던 선수를 우리 팀으로.",
-      "선수 영입 · 이적",
-      "영입·이적·방출로 원하는 선수단을 구성하세요. 구단 이적 탭에서 선수를 고르고 소속을 바꾸며 새로운 조합을 만들어보세요.",
-      "12_transfers.png",
-      "구단 Transfers 탭의 선수 선택 화면",
-      "transfers"
+      "선수 영입 · 이적 · 임대",
+      "즉시 이적·임대·예약 이적·방출로 원하는 스쿼드를 완성하세요. 구단 선수단 탭에서 원클릭 계약 연장, 전원 컨디션 회복, 1군·2군 관리도 한 번에 처리할 수 있습니다.",
+      "assets/screens/12_transfers.png",
+      "구단 Transfers 탭의 이적·임대 관리 화면",
+      "04_clubs/06_squad_and_staff.md"
+    ],
+    [
+      "이적 예산부터 경기장·운영진 신임까지.",
+      "재정 · 경기장 · 운영진 신임",
+      "구단 잔고·이적 예산·주급 예산을 조정하고, 홈 경기장 팝업에서 수용 인원을 편집하세요. 운영진 신임도와 라커룸 역학·멘토링까지 세밀하게 관리할 수 있습니다.",
+      "docs/images/04_clubs/02_stadium_popup.png",
+      "구단 화면에서 바로 여는 경기장 팝업",
+      "04_clubs/03_stadium_popup.md"
     ],
     [
       "우리 팀만의 제휴 네트워크.",
-      "제휴구단 설정",
-      "제휴구단을 추가하고 관계가 유지되는 기간을 설정하세요. 라이벌 관계도 함께 관리하며 구단 사이의 연결을 바꿀 수 있습니다.",
-      "11_affiliates.png",
-      "제휴구단·기간·라이벌 구단을 관리하는 Relations 탭",
-      "clubs"
+      "제휴구단 · 관계 설정",
+      "상위(모구단)·하위(위성구단)·자매 방향을 지정해 제휴구단을 추가하거나 해제하고, 라이벌 구단과 구단 선호 인물까지 함께 관리하세요.",
+      "assets/screens/11_affiliates.png",
+      "제휴구단·라이벌을 관리하는 Relations 탭",
+      "04_clubs/05_affiliates_relations.md"
     ],
     [
       "우리 팀이 다른 리그에서 뛴다면?",
       "구단 리그 스왑",
-      "다른 리그의 두 구단을 맞바꾸거나 여러 구단의 리그를 순환 이동하세요. 현재 시즌을 마치고 다음 시즌부터 새로운 리그에서 도전할 수 있습니다.",
-      "09_swap.png",
-      "Swap·Rotation을 선택하는 구단 교환 창",
-      "clubs"
+      "대회 › 구단 탭에서 다른 리그의 두 구단을 2단계로 간편하게 맞바꾸세요. 2군·B팀 교환까지 지원해 원하는 리그에서 새로운 도전을 시작할 수 있습니다.",
+      "docs/images/07_competitions/01_club_swap_modal.png",
+      "대회 › 구단에서 여는 구단 교환 팝업",
+      "07_competitions/02_club_swap.md"
     ],
     [
-      "은퇴한 그 선수, 다시 만날 수 있을까?",
-      "환생 선수 찾기",
-      "새로운 선수들 사이에서 과거 선수의 흔적을 찾아보세요. 환생 정보와 원본 선수 추정 결과를 확인하며 다음 세대의 주인공을 찾아볼 수 있습니다.",
-      "19_regen.png",
-      "선수 이름 옆 환생 원본: James Milner",
-      "regens"
+      "외국인 제한·비자·임대·리그 상금까지 직접 설계.",
+      "대회 규칙(5탭) · 상금",
+      "경기·방식(승점·교체·VAR), 징계, 이적·등록 기간, 외국인·스쿼드, 비자·임대·FFP 5개 규칙 탭과 순위별 상금을 편집하세요. 국가 규칙과도 양방향 동기화됩니다.",
+      "docs/images/07_competitions/04_comp_rules_squad.png",
+      "대회 Rules 5개 하위 탭 편집 화면",
+      "07_competitions/04_rules_match_discipline_transfer.md"
     ],
     [
-      "마음에 든 선수는 별표로 모아두세요.",
-      "관심선수 명단",
-      "선수 옆 별표로 영입 후보를 모아두세요. 명단 안에서도 검색·필터·정렬하고, 표시할 열을 바꿔 나만의 선수 비교표를 만들 수 있습니다.",
-      "01_players.png",
-      "상단 My shortlist와 Import shortlist 버튼",
-      "search"
+      "무직·구단·대표팀·겸직, 커리어를 자유롭게.",
+      "내 감독 직책 변경",
+      "세이브 진행 중에도 내 감독을 다른 구단이나 국가대표팀으로 옮기거나, 구단+대표팀 겸직 및 사임(무직)까지 세이브 구조를 깨지 않고 안전하게 전환합니다.",
+      "docs/images/01_overview/03_manager_job_change.png",
+      "내 감독 Contract 탭의 직책 관리 화면",
+      "01_overview/03_manager_job_change.md"
     ],
     [
-      "얼굴부터 유니폼까지, 내 취향대로.",
-      "그래픽 패치",
-      "원하는 선수 페이스팩과 구단·대회 로고, 유니폼을 등록·교체·삭제하세요. 게임 그래픽 파일 접근에는 Shizuku 연결이 필요합니다.",
-      "18_face.png",
-      "선수 개인정보의 얼굴 이미지와 Edit 버튼",
-      "graphics"
+      "가명 구단·대회·경기장을 한 번에 실명으로.",
+      "원클릭 실명화",
+      "라이선스 가명으로 들어 있는 구단·경기장·인물·대회·수상 이름을 공식 실명 사전으로 일괄 교체합니다. 미리보기, 수동 수정 보호, 원복 기능까지 지원합니다.",
+      "docs/images/09_extras/01_realname_modal.png",
+      "대상 선택과 미리보기를 지원하는 실명화 팝업",
+      "09_extras/01_realname.md"
     ],
     [
-      "낯선 이름도 한글로 편하게.",
-      "인물 이름 한글화",
-      "선수·스탭·감독 등의 통칭을 한 번에 한글로 바꾸세요. 적용 이력이 남아 있다면 원래 통칭으로 되돌릴 수도 있습니다.",
-      "15_localized_english.png",
-      "영어 UI에서 확인한 한글 인물 이름 — 한글화 적용 상태",
-      "settings"
+      "낯선 외국 이름도 한글로 편하게.",
+      "인명 한글화 (2가지 방식)",
+      "통칭을 한글로 생성하는 방식과 이름·성 자체를 한글로 바꾸는 방식 중 원하는 방법을 선택하세요. 세이브별 변경 이력이 남아 언제든 원래 이름으로 되돌릴 수 있습니다.",
+      "docs/images/09_extras/02_koreanize_step1.png",
+      "통칭 vs 이름·성 방식을 고르는 인명 한글화 팝업",
+      "09_extras/02_koreanize.md"
+    ],
+    [
+      "얼굴부터 로고·유니폼까지, 내 취향대로.",
+      "FMF 그래픽 패치",
+      "Shizuku를 연동하면 게임의 faces·logos·kits .fmf 팩을 읽어 선수 얼굴, 구단·대회 로고, 유니폼을 기기의 PNG로 교체하거나 삭제(스킨 캐시 정리 포함)할 수 있습니다.",
+      "docs/images/04_clubs/04_club_kits.png",
+      "유니폼 그래픽 교체·삭제 화면",
+      "08_settings/02_fmf_graphics_edit.md"
     ]
   ],
   "en": [
     [
-      "Edit the player you imagined.",
-      "Attributes & hidden values",
-      "Edit technical, mental and physical attributes, CA, PA and hidden personality values. Shape the details that make each player unique.",
-      "03_player.png",
-      "Attribute and hidden-value inputs",
-      "player"
-    ],
-    [
-      "What would it take to sign them?",
+      "What would it actually take to sign them?",
       "Purchase price",
-      "Explore the purchase amount calculated from the selling club’s fee acceptance criteria. Plan beyond the displayed market value. Personal contract agreement is a separate step.",
-      "04_contract.png",
+      "Displayed market value is only half the story. Check the calculated purchase price based on the selling club’s fee acceptance criteria and plan your budget accurately.",
+      "assets/screens/04_contract.png",
       "Market value and purchase price on the Contract tab",
-      "search"
+      "02_players/10_contract_and_wage.md"
     ],
     [
-      "Find the role that fits.",
-      "Player ratings",
-      "Explore position and role ratings to discover a player’s strengths and where to use them.",
-      "05_rating.png",
+      "See minimum acceptable fees and rival bidders.",
+      "Transfer offers & outlook",
+      "Browse, add, or bulk-edit active transfer and loan offers worldwide. Inspect the selling club’s minimum acceptable fee, buying club’s max offer, player interest, and competing bidders.",
+      "docs/images/05_offers/04_offer_detail_outlook.png",
+      "Negotiation outlook inside Offer Detail",
+      "05_offers/04_negotiation_outlook.md"
+    ],
+    [
+      "Today’s ability vs. tomorrow’s ceiling.",
+      "Player & growth ratings",
+      "Compare current and projected growth ratings side by side across every position and tactical role to separate ready-made starters from long-term wonderkids.",
+      "assets/screens/05_rating.png",
       "Position map and role ratings",
-      "player"
+      "02_players/15_relations_rating_regen.md"
     ],
     [
-      "Today’s talent. Tomorrow’s potential.",
-      "Growth ratings",
-      "Compare current and growth ratings side by side to distinguish immediate impact from long-term potential.",
-      "10_club_detail.png",
-      "Current and growth rating columns in the squad table",
-      "player"
+      "Trace every regen back to the legend.",
+      "Regen origin tracker",
+      "Using the bundled stock game DB and per-world slot tracking, see which retired player each regen originated from—even after you edit names, birth years, or attributes.",
+      "assets/screens/19_regen.png",
+      "Regen origin displayed in the player header",
+      "02_players/15_relations_rating_regen.md"
     ],
     [
-      "See their potential take shape.",
-      "Player growth",
-      "Apply step-by-step growth or full potential using growth calculations studied from the game engine. Pace, strength and stamina use model-based approximations.",
-      "16_growth.png",
-      "ENGINE GROWTH buttons on the player Attributes tab",
-      "player"
+      "Pinpoint exact targets with AND/OR filters.",
+      "8-category filters & shortlists",
+      "Combine conditions across 8 categories with AND/OR boxes, customize visible table columns (⚙), bookmark players into My shortlist, or import external .lst shortlists.",
+      "docs/images/02_players/02_filter_add_modal.png",
+      "Add filter modal with 8 categories",
+      "02_players/02_filter_and_or.md"
     ],
     [
-      "One more season?",
-      "Retirement announcements & cancellation",
-      "Review retirement schedules, cancel retirement or set an announcement to change the final chapter of a player’s career.",
-      "06_status.png",
-      "Retirement area on the Status tab",
-      "player"
+      "Shape every attribute, including hidden stats.",
+      "Attributes & hidden values",
+      "Edit CA, PA, technical, mental, physical, goalkeeper, and hidden personality values. Switch between Outfield and Goalkeeper views with live in-game stat calculation.",
+      "assets/screens/03_player.png",
+      "Player attributes and CA/PA editor",
+      "02_players/06_ability_ca_pa.md"
     ],
     [
-      "Your whole squad. One edit.",
+      "Develop wonderkids the authentic game way.",
+      "Engine-based growth",
+      "Grow players toward a target CA using growth distribution rules and positional weights derived from the game engine instead of inflating numbers blindly.",
+      "docs/images/02_players/07_engine_growth_scrolled.png",
+      "ENGINE GROWTH and individual attributes",
+      "02_players/07_engine_growth.md"
+    ],
+    [
+      "Heal injuries, clear complaints & manage bans.",
+      "Status, complaints & discipline",
+      "Restore peak condition and morale in one tap, heal or add 80+ injuries, manage 43 complaint flags, and add or clear bookings and suspensions across all competitions.",
+      "docs/images/02_players/13_status_discipline_scrolled.png",
+      "Injuries, complaints, suspensions and Quick Reset",
+      "02_players/13_injury_unhappy_discipline.md"
+    ],
+    [
+      "One more season for a club legend?",
+      "Retirement announcements",
+      "Review retirement schedules, cancel an upcoming retirement, or set a custom retirement date to reshape the final chapter of a player’s career.",
+      "assets/screens/06_status.png",
+      "Retirement panel on the Status tab",
+      "02_players/12_status_and_recovery.md"
+    ],
+    [
+      "Edit an entire squad in one go.",
       "Bulk player editing",
-      "Edit multiple fields across search results or a shortlist. Adjust values, set lower and upper limits, and preview each player’s changes before applying.",
-      "02_bulk.png",
-      "Bulk edit targets, quick buttons and preview",
-      "search"
+      "Mass-edit CA, PA, attributes, age, recovery, or contracts across your filtered results or shortlist—with fixed values, +/- offsets, safe min/max bounds, and preview.",
+      "assets/screens/02_bulk.png",
+      "Bulk edit targets, quick actions and item sheets",
+      "02_players/04_bulk_edit.md"
     ],
     [
-      "Back to their best.",
-      "Recovery & condition",
-      "Clear injuries and restore condition and morale. Review one player or use recovery quick buttons for several players.",
-      "17_injury.png",
-      "Condition, morale and INJURY fields",
-      "player"
+      "Drag your starting XI across a 5-column pitch.",
+      "5-column tactics & set pieces",
+      "Freely drag players into any of 5 horizontal lanes per line, swap occupied slots, watch formation labels auto-update, and assign set-piece takers and captains.",
+      "docs/images/04_clubs/03_club_tactics.png",
+      "Club Tactics 5-column free-drag pitch",
+      "04_clubs/07_tactics_drag.md"
     ],
     [
-      "Bring your dream squad together.",
-      "Player transfers",
-      "Recruit, transfer or release players. Select players from the club transfer tab and reshape your squad.",
-      "12_transfers.png",
-      "Player selection on the Transfers tab",
-      "transfers"
+      "Build your dream squad without waiting.",
+      "Transfers, loans & squad tools",
+      "Move, loan, or release players directly, extend contracts across your squad, restore condition and morale for the whole team, and switch cleanly between 1st and B-teams.",
+      "assets/screens/12_transfers.png",
+      "Club Transfers tab",
+      "04_clubs/06_squad_and_staff.md"
     ],
     [
-      "Build your club’s network.",
-      "Affiliated clubs",
-      "Add affiliated clubs, set relationship dates, and manage rival clubs.",
-      "11_affiliates.png",
-      "Affiliated and rival clubs on the Relations tab",
-      "clubs"
+      "Control budgets, stadiums and board trust.",
+      "Finances, stadium & board",
+      "Adjust club balance, transfer and wage budgets, open the Stadium Popup to expand capacity, and manage board confidence and dressing-room dynamics.",
+      "docs/images/04_clubs/02_stadium_popup.png",
+      "Stadium Popup inside Club Detail",
+      "04_clubs/03_stadium_popup.md"
     ],
     [
-      "A different league. A new challenge.",
-      "Club league swaps",
-      "Swap league places between two clubs or rotate several clubs. The new league takes effect next season after the current season ends.",
-      "09_swap.png",
-      "Swap and Rotation modes",
-      "clubs"
+      "Create your own club affiliate network.",
+      "Affiliated clubs & rivals",
+      "Add or remove parent, feeder, and sister club affiliations with explicit direction, and manage club rivals and favoured personnel.",
+      "assets/screens/11_affiliates.png",
+      "Affiliated clubs and rivals on the Relations tab",
+      "04_clubs/05_affiliates_relations.md"
     ],
     [
-      "Could you meet that player again?",
-      "Find regenerated players",
-      "Explore regeneration information and estimated original-player matches to discover the next generation.",
-      "19_regen.png",
-      "Regen origin: James Milner, beside the player name",
-      "regens"
+      "Move any club into a different league.",
+      "Club league swap",
+      "Swap clubs between leagues or divisions directly from Competitions › Clubs—including reserve and B-teams—using a guided two-step selector.",
+      "docs/images/07_competitions/01_club_swap_modal.png",
+      "Two-step Club Swap modal",
+      "07_competitions/02_club_swap.md"
     ],
     [
-      "Keep the players you love in view.",
-      "Shortlists",
-      "Star players to build a shortlist. Search, filter, sort and customize columns to compare your candidates.",
-      "01_players.png",
-      "My shortlist and Import shortlist buttons",
-      "search"
+      "Rewrite league rules, work permits and prizes.",
+      "Competition rules & prize money",
+      "Edit all 5 competition rule sub-tabs (match format & VAR, discipline, transfer windows, foreign/squad limits, loans/permits/FFP) plus prize money—synced two-way with Nation rules.",
+      "docs/images/07_competitions/04_comp_rules_squad.png",
+      "Competition Rules 5 sub-tabs",
+      "07_competitions/04_rules_match_discipline_transfer.md"
     ],
     [
-      "Make your football world look yours.",
-      "Graphics patches",
-      "Register, replace or delete player faces, club and competition logos, and kits. Access to game graphics requires Shizuku.",
-      "18_face.png",
-      "Player face and Edit button on the Personal tab",
-      "graphics"
+      "Switch club, national team, dual role or resign.",
+      "Manager job change",
+      "Move your own manager cleanly between unemployed, club, national team, or dual club+country roles while keeping save headers and inbox links consistent.",
+      "docs/images/01_overview/03_manager_job_change.png",
+      "Manager Contract job change controls",
+      "01_overview/03_manager_job_change.md"
+    ],
+    [
+      "Fix fictional club, stadium & competition names.",
+      "One-click real names",
+      "Replace license-restricted club, stadium, person, competition, and award names with official real names—complete with preview, custom-edit protection, and restore.",
+      "docs/images/09_extras/01_realname_modal.png",
+      "Real names modal with category toggles",
+      "09_extras/01_realname.md"
+    ],
+    [
+      "Localize foreign names into Korean Hangul.",
+      "Korean name localization",
+      "Available when app language is set to Korean: choose between common-name localization or full first/last-name conversion, with full per-save restore history.",
+      "docs/images/09_extras/02_koreanize_step1.png",
+      "Two-mode Korean name localization modal",
+      "09_extras/02_koreanize.md"
+    ],
+    [
+      "Swap player faces, club logos & kits in-app.",
+      "FMF graphics editor",
+      "Link Shizuku to read your game’s faces, logos, and kits .fmf packs, replace images with any PNG on your device, or delete them with automatic skin cache cleanup.",
+      "docs/images/04_clubs/04_club_kits.png",
+      "Club kit graphics replacement and deletion",
+      "08_settings/02_fmf_graphics_edit.md"
     ]
   ]
 }
