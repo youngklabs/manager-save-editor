@@ -9,8 +9,8 @@ T = {
     'ko': {
         'nav': ['MSE 소개', '주요 사용법', '업데이트 정보', '개인정보처리방침'],
         'guide': '사용법 보기',
-        'download': 'Google Play 출시 준비 중',
-        'qr': '다운로드 QR 준비 중',
+        'download': 'Google Play에서 다운로드',
+        'qr': 'QR 스캔으로 설치',
         'wiki_title': '주요 사용법',
         'updates': '업데이트 정보',
         'updates_sub': '새 버전이 배포될 때마다 변경사항을 이곳에 기록합니다.',
@@ -20,8 +20,8 @@ T = {
     'en': {
         'nav': ['About MSE', 'User guide', 'Updates', 'Privacy policy'],
         'guide': 'View the guide',
-        'download': 'Coming soon to Google Play',
-        'qr': 'Download QR coming soon',
+        'download': 'Get it on Google Play',
+        'qr': 'Scan to install',
         'wiki_title': 'User guide',
         'updates': 'Updates',
         'updates_sub': 'Changes for each new release will be recorded here.',
@@ -29,6 +29,8 @@ T = {
         'contact': 'Contact',
     },
 }
+
+PLAY_URL = 'https://play.google.com/store/apps/details?id=com.mse.app'
 
 REL = {
     'ko': [{
@@ -173,7 +175,7 @@ def page(lang, section, content, extra_head=''):
         f'<link rel="icon" href="../assets/icon.png">'
         f'<link rel="stylesheet" href="../site.css">'
         f'<link rel="stylesheet" href="../pages.css">'
-        f'<link rel="stylesheet" href="../night.css?v=8">'
+        f'<link rel="stylesheet" href="../night.css?v=9">'
         f'{extra_head}'
         f'<script src="../pages.js?v=night4" defer></script></head><body>'
         f'<header class="header"><a class="brand" href="index.html">'
@@ -360,7 +362,7 @@ for lang, t in T.items():
     badges_html = ''.join(f'<span>{escape(b)}</span>' for b in hero_badges)
 
     play_svg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.4.4-.6 1-.6 1.7v16c0 .7.2 1.3.6 1.7l.1.1 9-9v-.2l-9-9-.1.1zm12 12.1-3-3v-.2l3-3 .1.1 3.5 2c1 .6 1 1.5 0 2.1l-3.5 2-.1-.1zm-1.1 1.1-1.9-1.9-8.1 8.1c.4.4 1.1.5 1.9.1l8.1-4.6v-1.7zm0-7V6.8L6.4 2.2c-.8-.4-1.5-.3-1.9.1l8.1 8.1 1.9-1.9z"/></svg>'
-    hero_dl_label = 'Google Play 다운로드 (출시 준비 중)' if is_ko else 'Google Play (Coming soon)'
+    hero_dl_label = t['download']
 
     home = f'''<main>
  <section class="hero night-hero">
@@ -370,7 +372,7 @@ for lang, t in T.items():
     <h1>{hero_title}</h1>
     <p class="lead">{hero_lead}</p>
     <div class="actions hero-actions">
-     <a class="button primary play-btn" href="#download">{play_svg}<span>{hero_dl_label}</span></a>
+     <a class="button primary play-btn" href="{PLAY_URL}" target="_blank" rel="noopener">{play_svg}<span>{hero_dl_label}</span></a>
      <a class="button ghost" href="#features">{"주요 기능 살펴보기" if is_ko else "Explore features"}</a>
      <a class="button ghost" href="guide.html">{t["guide"]}</a>
     </div>
@@ -427,15 +429,18 @@ for lang, t in T.items():
  <section class="download-section" id="download">
   <div class="section download-inner">
    <div>
-    <h2>{"Google Play에서 만나보세요" if is_ko else "Coming to Google Play"}</h2>
-    <p>{"출시 후 다운로드 링크와 QR 코드를 이곳에서 확인할 수 있습니다." if is_ko else "The download link and QR code will appear here once the app is available."}</p>
+    <h2>{"Google Play에서 다운로드" if is_ko else "Get it on Google Play"}</h2>
+    <p>{"Android에서 바로 설치하거나, PC에서는 QR 코드를 스마트폰으로 스캔해 Google Play로 이동할 수 있습니다." if is_ko else "Install directly on Android, or scan the QR code with your phone to open Google Play."}</p>
     <div class="download-actions">
-     <span class="button primary play-btn disabled" aria-disabled="true">{play_svg}<span>{t["download"]}</span></span>
+     <a class="button primary play-btn" href="{PLAY_URL}" target="_blank" rel="noopener">{play_svg}<span>{t["download"]}</span></a>
      <a class="button ghost" href="guide.html">{"상세 사용법 보기" if is_ko else "Read the guide"}</a>
      <a class="button ghost" href="updates.html">{"업데이트 정보 보기" if is_ko else "View updates"}</a>
     </div>
    </div>
-   <div class="qr-placeholder">{t["qr"]}</div>
+   <a class="qr-card" href="{PLAY_URL}" target="_blank" rel="noopener" aria-label="{t["download"]}">
+    <img src="../assets/play-qr.png" width="160" height="160" loading="lazy" alt="{"Google Play 다운로드 QR 코드" if is_ko else "Google Play download QR code"}">
+    <span>{t["qr"]}</span>
+   </a>
   </div>
  </section>
 </main>'''

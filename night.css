@@ -65,6 +65,10 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--lime); outline-of
 .download-inner { padding-block:46px; }
 .download-inner p { color:var(--muted); }
 .qr-placeholder { color:var(--muted); background:var(--panel); border-color:#657b8b; }
+.qr-card { flex-shrink:0; display:flex; flex-direction:column; align-items:center; gap:8px; padding:12px 12px 10px; background:#ffffff; border:2px solid rgba(164,224,96,.35); border-radius:16px; text-decoration:none; box-shadow:0 12px 28px rgba(0,0,0,.28); transition:transform .15s, border-color .15s; }
+.qr-card:hover { transform:translateY(-2px); border-color:var(--lime); }
+.qr-card img { display:block; width:160px; height:160px; image-rendering:pixelated; border-radius:8px; }
+.qr-card span { font-size:12px; font-weight:800; color:#0d1824; letter-spacing:-.01em; }
 footer { background:#0a141e; color:var(--ink); border-top:1px solid var(--line); }
 footer p,footer>small { color:var(--muted); }
 .wiki-nav,.wiki-article,.empty-state,.wrap .card { background:var(--panel); border-color:var(--line); color:var(--ink); }
