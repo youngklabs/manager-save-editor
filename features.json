@@ -136,7 +136,7 @@
       "desc": "구단의 주장·부주장과 세트피스 전담 선수 순서를 얼굴 아바타와 함께 한눈에 확인하고 손쉽게 교체할 수 있습니다.",
       "anchor": "04_clubs/08_set_pieces_captains.md",
       "screens": [
-        ["docs/images/04_clubs/08_club_tactics_setpieces.png", "세트피스 전담 및 주장단 지정 화면", []]
+        ["docs/images/04_clubs/08_club_tactics_setpieces_takers.png", "세트피스 구역별 지침 · 전담 선수 지정 화면", []]
       ]
     },
     {
@@ -168,13 +168,16 @@
       ]
     },
     {
-      "headline": "운영진 신임도부터 라커룸 역학·멘토링까지.",
-      "name": "운영진 신임 · 구단 역학",
-      "desc": "경질 위기를 관리하는 운영진 신임도 평가와 팀 결속력·계층·사회 집단·멘토링 관계를 각 전용 탭에서 확인하고 편집합니다.",
-      "anchor": "04_clubs/10_board_confidence.md",
+      "headline": "선수 간 연계·멘토링·계층·사회 집단·운영진까지.",
+      "name": "구단 역학 · 운영진 신임",
+      "desc": "선수 간 연계(관계선) 점수 직접 조절 및 일괄 '좋음 이상' 상향, 멘토링 짝 추가·진척도 편집, 선수단 계층(팀 리더·영향력 있는 선수)과 사회 집단(핵심/2차 그룹) 일괄 이동, 운영진 감독 평가·요청까지 한 번에 편집합니다.",
+      "anchor": "04_clubs/09_dynamics_mentoring.md",
       "screens": [
-        ["docs/images/04_clubs/10_club_board.png", "구단 Board 탭: 운영진 신임도 관리", []],
-        ["docs/images/04_clubs/04_club_dynamics.png", "구단 Dynamics 탭: 팀 역학·계층·멘토링", []]
+        ["docs/images/04_clubs/04_club_dynamics_relations.png", "구단 역학 › 관계: 선수 간 연계 점수 조절 · 연계 추가 · 보이는 연계 모두 좋음 이상", []],
+        ["docs/images/04_clubs/04_club_dynamics_mentoring.png", "구단 역학 › 멘토링: 멘토·후배 짝 추가 및 진척도(0~100) 직접 편집", []],
+        ["docs/images/04_clubs/04_club_dynamics_hierarchy.png", "구단 역학 › 계층: 팀 리더 · 영향력 있는 선수 · 기타 이동 (여러 명 선택 지원)", []],
+        ["docs/images/04_clubs/04_club_dynamics_groups.png", "구단 역학 › 사회 집단: 핵심 그룹 · 2차 그룹 이동 (여러 명 선택 지원)", []],
+        ["docs/images/04_clubs/10_club_board.png", "구단 운영진 탭: 감독 평가(-20~20) 및 운영진 요청 관리", []]
       ]
     },
     {
@@ -409,7 +412,7 @@
       "desc": "Set your club’s captain, vice-captain, and penalty, free-kick, and corner takers with inline player avatars.",
       "anchor": "04_clubs/08_set_pieces_captains.md",
       "screens": [
-        ["docs/images/04_clubs/08_club_tactics_setpieces.png", "Set pieces and captains editor", []]
+        ["docs/images/04_clubs/08_club_tactics_setpieces_takers.png", "Set-piece zones and taker priority editor", []]
       ]
     },
     {
@@ -441,13 +444,16 @@
       ]
     },
     {
-      "headline": "Manage board confidence and dressing-room dynamics.",
-      "name": "Board confidence & dynamics",
-      "desc": "Review and edit board confidence ratings alongside team cohesion, hierarchy, social groups, and mentoring links.",
-      "anchor": "04_clubs/10_board_confidence.md",
+      "headline": "Full control over partnerships, mentoring, hierarchy & board.",
+      "name": "Club dynamics & board",
+      "desc": "Edit player-to-player partnerships (with one-tap boost to Good+), create and tune mentoring pairs and progress, move players across squad hierarchy and social groups (multi-select supported), and manage board ratings and requests.",
+      "anchor": "04_clubs/09_dynamics_mentoring.md",
       "screens": [
-        ["docs/images/04_clubs/10_club_board.png", "Club Board confidence tab", []],
-        ["docs/images/04_clubs/04_club_dynamics.png", "Club Dynamics: hierarchy & mentoring", []]
+        ["docs/images/04_clubs/04_club_dynamics_relations.png", "Club Dynamics › Relations: edit player partnership scores, add links & boost all to Good+", []],
+        ["docs/images/04_clubs/04_club_dynamics_mentoring.png", "Club Dynamics › Mentoring: add mentor/mentee pairs and edit progress (0–100)", []],
+        ["docs/images/04_clubs/04_club_dynamics_hierarchy.png", "Club Dynamics › Hierarchy: move Team Leaders, Influential players & others (multi-select)", []],
+        ["docs/images/04_clubs/04_club_dynamics_groups.png", "Club Dynamics › Social groups: move players between Core & Secondary groups", []],
+        ["docs/images/04_clubs/10_club_board.png", "Club Board tab: manager rating (-20 to 20) & board requests", []]
       ]
     },
     {
