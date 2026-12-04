@@ -1,38 +1,43 @@
-# MSE에서 세이브 불러오기
+# 2단계: 에디터에서 세이브 열기 · 시작 화면
 
-> **접근 경로**: MSE 시작 화면 › **Open save file (세이브 파일 열기)** 또는 **RECENT FILES (최근 파일)**  
+> **접근 경로**: 앱 실행 시 시작 화면 › **Open save file** 또는 **Recent files**  
 > **지원 버전**: FMM26 / FMM27
 
-## 1. 이 기능으로 할 수 있는 것
-FMM27에서 내보낸 `.fms` 세이브 파일을 Android 문서 선택기(SAF)로 열어 선수·스탭·구단·제안·국가·대회 전체 데이터를 메모리로 불러옵니다. 한 번 연 파일은 **RECENT FILES (최근 파일)** 목록에 자동 등록되어 다음부터는 한 번의 탭으로 다시 열 수 있습니다.
+## 1. 시작 화면
+![시작 화면](../../images/00_getting_started/01_start_screen.png)
 
-## 2. 화면 구성 안내
-![MSE Start Screen](../../images/00_getting_started/01_start_screen.png)
+| 영역 | 내용 |
+|---|---|
+| 왼쪽 안내 | 4단계 사용법 · 경로 `Documents / Football Manager 27 Mobile / games / save folder / *.fms` · "Saving overwrites the original file you opened…" · **Back up before you open it.** |
+| 왼쪽 아래 | **Settings**(세이브를 열기 전에도 언어·테마 등 변경) · **Link graphics / Graphics linked ●**(그래픽 연동 상태) |
+| 오른쪽 위 | **Open save file** 버튼 |
+| 오른쪽 목록 | **Recent files** — 최근에 연 세이브(구단 로고 · 게임 날짜 · 경로 · `just now` 같은 시각) |
 
-| 영역 | 영어 UI 표기 | 설명 |
-|---|---|---|
-| 좌측 안내 | **1~4 단계 안내 / 백업 경고** | 내보내기 → 열기 → 수정·저장 → 가져오기 전체 흐름 |
-| 좌측 하단 | **Settings (설정)** | 세이브를 열기 전에도 언어·테마·통화 변경 가능 |
-| 좌측 하단 | **Graphics linked (그래픽 자료 연동)** | Shizuku 기반 얼굴·로고·유니폼 연동 상태 불빛 표시 |
-| 우측 상단 | **Open save file (세이브 파일 열기)** | Android 파일 선택기(SAF)를 열어 `.fms` 파일 선택 |
-| 우측 목록 | **RECENT FILES (최근 파일)** | 최근에 연 세이브의 구단 로고·게임 날짜·파일 경로 표시 |
+## 2. 따라 하기
+### Step 1. (선택) 설정 먼저 맞추기
+왼쪽 아래 **Settings**를 눌러 언어·테마·통화를 바꿀 수 있습니다([설정](../08_settings/01_display_and_units.md)). 세이브를 열기 전에도 설정 창이 뜹니다.
 
-## 3. 단계별 따라하기
-### Step 1. 시작 화면에서 설정 확인 (선택)
-처음 실행했다면 좌측 하단 **Settings (설정)**를 눌러 언어(`Language`), 테마(`Theme`), 통화(`Currency`)를 원하는 대로 맞출 수 있습니다.
+![시작 화면의 설정](../../images/00_getting_started/01_start_settings_modal.png)
 
-![Start Screen Settings Modal](../../images/00_getting_started/01_start_settings_modal.png)
+### Step 2. Open save file → `.fms` 고르기
+Android **파일 선택기**가 열립니다. `Documents › Football Manager 27 Mobile › games › <내보낸 폴더>`에서 **`fmm_save_1.fms`**를 고릅니다. 폴더가 안 보이면 왼쪽 위 ≡ 메뉴에서 기기 내장 저장소를 고르세요.
 
-### Step 2. Open save file 눌러 `.fms` 선택
-우측 상단 초록색 **Open save file (세이브 파일 열기)** 버튼을 누르면 Android 파일 선택기가 열립니다. `Documents / Football Manager 27 Mobile / games / [내보낸 폴더]`로 이동해 `.fms` 파일을 선택합니다.
+![파일 선택기](../../images/00_getting_started/02_saf_file_picker.png)
 
-![SAF File Picker](../../images/00_getting_started/02_saf_file_picker.png)
+> **백업 확인**: 열기 전에 이 파일을 다른 폴더에 한 부 복사해 두세요. 저장하면 이 파일에 **직접 덮어쓰기** 때문입니다([4단계](04_save_and_backup.md)).
 
-### Step 3. 세이브 로딩 완료 대기
-파일 크기에 따라 수 초 동안 로딩 화면이 표시되며, 인물·구단·대회·전술·환생 원본 색인까지 자동으로 불러온 뒤 **Overview (개요)** 화면으로 진입합니다.
+### Step 3. 로딩
+파일 크기에 따라 수 초~수십 초 로딩 화면이 보입니다. 인물·구단·대회·전술·환생 원본 색인까지 읽은 뒤 **Overview**로 들어갑니다.
 
-![Loading Save](../../images/00_getting_started/02_loading_save.png)
+![로딩](../../images/00_getting_started/02_loading_save.png)
 
-## 4. 주의사항
-- 파일 선택기에서 폴더가 보이지 않으면 좌측 상단 메뉴(≡)에서 기기 내장 저장소를 직접 선택한 뒤 `Documents` 폴더로 진입하세요.
-- 불러오기 중 앱을 강제 종료하지 마세요. 정상적으로 읽지 못하는 손상된 파일이나 미지원 포맷은 안전을 위해 저장이 자동 차단됩니다.
+## 3. Recent files
+한 번 연 파일은 목록에 남아 **한 번의 탭으로 다시 열 수** 있습니다. 파일이 이동·삭제됐거나 권한이 사라졌으면 다시 **Open save file**로 고르세요.
+
+## 4. 로딩 직후 확인
+[Overview](../01_overview/01_save_summary.md)에서 **Game date**와 **My club**이 방금 내보낸 시점과 맞는지, **LOADED DATA**의 숫자가 정상인지 봅니다.
+
+## 5. 열리지 않을 때
+- 손상됐거나 **지원하지 않는 형식**이면 안전을 위해 읽기를 중단하고 저장을 막습니다. 게임 버전 문자열만으로 지원 여부를 단정하지는 않습니다.
+- 로딩 도중 앱을 강제로 종료하지 마세요.
+- 자세한 증상별 해결은 [FAQ](../10_faq/01_common_errors.md).

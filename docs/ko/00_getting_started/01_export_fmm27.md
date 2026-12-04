@@ -1,38 +1,49 @@
-# FMM27에서 세이브 내보내기
+# 1단계: 게임(FMM27)에서 세이브 내보내기
 
-> **접근 경로**: FMM27 게임 내 메뉴 › **Options (옵션)** › **Save / Load (저장/불러오기)** › **Export Save (세이브 내보내기)**  
-> **지원 버전**: FMM26 / FMM27  |  **권장 준비**: 내보내기 전 게임 내 일반 저장 완료
+> **접근 경로**: FMM27 게임 안 › 세이브 선택 › **Export Save (내보내기)**  
+> **지원 버전**: FMM26 / FMM27
 
-## 1. 이 기능으로 할 수 있는 것
-Football Manager 27 Mobile(FMM27)의 세이브는 기본적으로 게임 내부 저장소에 격리되어 있어 외부 앱이 직접 읽을 수 없습니다. 게임의 **Export Save (세이브 내보내기)** 기능을 사용해 기기의 공유 문서 폴더(`Documents/Sports Interactive/Football Manager 27 Mobile/normal/games/`)로 `.fms` 파일을 추출해야 Manager Save Editor(MSE)에서 열 수 있습니다.
+## 1. 왜 내보내야 하나
+게임의 세이브는 게임 전용 저장소 안에 있어 다른 앱이 읽을 수 없습니다. 게임의 **Export Save**를 쓰면 `.fms` 파일이 기기의 공용 문서 폴더에 만들어지고, 에디터는 그 파일을 열어 편집합니다. 전체 흐름은 다음 4단계입니다.
 
-## 2. 화면 구성 안내
-| 단계 | 게임 화면 버튼(영어 UI) | 설명 |
+| 단계 | 어디서 | 무엇을 |
 |---|---|---|
-| ① | **Options** (상단 톱니바퀴/메뉴) | 게임 설정 및 저장 관리 메뉴 진입 |
-| ② | **Export Save** | 현재 진행 중인 세이브를 기기 공용 폴더로 추출 |
-| ③ | 폴더 이름 입력창 | 내보낼 세이브가 저장될 하위 폴더명 지정 |
+| ① | 게임 | **Export Save** |
+| ② | 에디터 | 내보낸 `.fms` 열기 (**먼저 백업!**) |
+| ③ | 에디터 | 수정 후 **Save** (열어 온 원본 파일에 직접 저장) |
+| ④ | 게임 | **Import Save**로 가져와 새 슬롯 불러오기 |
 
-## 3. 단계별 따라하기
-### Step 1. FMM27 옵션 메뉴 열기
-게임 진행 화면에서 우측 상단 메뉴를 열어 **Options (옵션)** 화면으로 이동합니다.
+## 2. 따라 하기
+### Step 1. 게임 옵션 메뉴 열기
+게임을 진행하다가 저장해 두고 옵션 메뉴로 나갑니다. 저장하지 않은 진행분은 내보내지지 않으니 **먼저 게임 저장**을 하세요.
 
-![FMM27 Options Menu](../../images/00_getting_started/00_fmm27_options_menu.png)
+![FMM27 옵션 메뉴](../../images/00_getting_started/00_fmm27_options_menu.png)
 
-### Step 2. 저장된 게임 목록 확인
-기존 저장 슬롯을 확인하거나 현재 진행 중인 세이브를 먼저 저장해 최신 상태로 맞춥니다.
+### Step 2. 저장된 게임에서 세이브 고르기
+**Saved Games**(저장된 게임)에서 내보낼 슬롯을 고릅니다. 슬롯은 **가장 최근에 플레이한 순서**로 정렬되고, 슬롯 안의 파일 목록은 저장 시각순입니다. 슬롯 날짜와 시간을 보고 맞는 것을 고르세요.
 
-![FMM27 Saved Games](../../images/00_getting_started/00_fmm27_saved_games.png)
+![FMM27 저장된 게임](../../images/00_getting_started/00_fmm27_saved_games.png)
 
-### Step 3. Export Save 실행 및 폴더명 지정
-**Export Save (세이브 내보내기)**를 눌러 내보낼 폴더 이름(예: `my_save_edit`)을 입력하고 확인을 누릅니다.
+### Step 3. Export → 이름 입력 → 확인
+**Export**를 누르고 내보낼 이름(예: `my_edit`)을 입력한 뒤 확인합니다. 이름은 폴더 이름이 됩니다.
 
 ![FMM27 Export Save](../../images/00_getting_started/00_fmm27_export_save.png)
 
-## 4. 저장 위치 및 파일 구조
-- 기본 경로: `내장 메모리 / Documents / Sports Interactive / Football Manager 27 Mobile / normal / games / [지정한 폴더명] / *.fms`
-- 기기나 버전에 따라 `normal/` 단계 없이 `Documents / Football Manager 27 Mobile / games / ...`에 생성될 수 있습니다.
+## 3. 어디에 만들어지나
+```
+내장 저장소 / Documents / Football Manager 27 Mobile / games / <입력한 이름> / fmm_save_1.fms
+```
+- 기기·버전에 따라 `Documents / Sports Interactive / Football Manager 27 Mobile / normal / games / <이름>`처럼 단계가 더 있을 수 있습니다. 에디터의 파일 선택기에서 `games` 폴더를 찾으면 됩니다.
+- 파일 이름은 보통 **`fmm_save_1.fms`**(직접 저장한 세이브)입니다. 게임이 자동으로 만드는 `fmm_save_auto.fms`와 `export_career_N` 폴더는 건드리지 마세요.
+- **파일 이름을 바꾸지 마세요.** 게임이 가져올 때 이름이 같아야 인식합니다.
 
-## 5. 실전 활용 팁 & 주의사항
-- **원본 백업 필수**: MSE에서 **Save (저장)**를 누르면 열어 온 `.fms` 파일에 직접 덮어씁니다. 내보낸 `.fms` 파일을 다른 폴더에 한 부 복사해 두면 문제가 생겨도 언제든 복구할 수 있습니다.
-- 내보내기가 끝난 뒤에는 FMM27 앱을 백그라운드로 내리거나 완전히 종료해 두는 것이 안전합니다.
+## 4. 예시
+| 하고 싶은 일 | 방법 |
+|---|---|
+| 새 시즌 직전 상태를 편집 | 그 시점에 게임 저장 → Export |
+| 같은 세이브를 여러 번 시험 | 내보낸 폴더를 PC나 다른 폴더에 **복사해 백업**한 뒤 편집 |
+
+## 5. 주의사항
+- 내보낸 뒤에는 게임을 완전히 종료하거나 백그라운드에 두고 에디터 작업을 하세요(그래픽 연동 시 종료 권장).
+- 에디터가 목록에서 폴더를 못 찾으면 [FAQ](../10_faq/01_common_errors.md)를 보세요.
+- 게임에서 **다른 세이브를 불러오거나 Export한 뒤 곧바로 가져오지 마세요**: 편집 → 가져오기 흐름은 [5단계](05_import_fmm27.md)를 따르세요.
