@@ -1,19 +1,44 @@
-# 구단 역학 (Dynamics) · 계층 · 멘토링
+# 구단 Dynamics 탭: 멘토링 · 사회 집단 · 계층 · 관계(연계)
 
-> **접근 경로**: 구단 상세 › **Dynamics (역학)** 탭  
-> **지원 버전**: FMM26 / FMM27
+> **접근 경로**: **Club (구단)** › 구단 선택 › **Dynamics** 탭  
+> **지원 버전**: FMM27 (**내 구단만**. 다른 구단은 안내문)
 
-## 1. 이 기능으로 할 수 있는 것
-구단 내 선수단 분위기, 팀 결속력, 라커룸 계층 구조(팀 리더·영향력 있는 선수), 사회 집단(Social groups), 그리고 선배-후배 간 멘토링(Mentoring) 관계를 확인하고 관리합니다.
+하위 탭 4개: **Mentoring / Social groups / Hierarchy / Relations**. 선수 사기·팀 분위기는 이 탭에서 표시·편집하지 않습니다(선수 Status 탭에서 편집).
 
-## 2. 화면 구성 안내
-![Club Dynamics Tab](../../images/04_clubs/04_club_dynamics.png)
+> 세이브에 내 구단의 역학 구역이 없으면(구단을 옮긴 직후 등) Social groups · Hierarchy · Relations는 "아직 게임 내 역학 관계가 생성되지 않았습니다."만 보이고 Mentoring만 선수단 명단으로 그대로 쓸 수 있습니다. 또 게임이 화면 진입 때 이 값을 **다시 계산**하므로 편집이 유지되는지는 게임에서 확인해야 합니다.
 
-| 영역 | 설명 |
+## 1. Social groups (사회 집단)
+![사회 집단](../../images/04_clubs/pc_club_dynamics_group.png)
+
+네 칸에 선수 버튼이 들어 있습니다: **CORE GROUP(핵심) · SECONDARY GROUP(2차) · OTHER(기타) · NONE(해당 없음)**.
+- 선수 버튼을 누르면 옮길 곳을 고릅니다. **Select several**을 켜면 여러 명을 체크한 뒤 `Move n here`로 한 번에 옮깁니다.
+
+## 2. Hierarchy (계층)
+![계층](../../images/04_clubs/pc_club_dynamics_rank.png)
+
+세 줄: **TEAM LEADERS(팀 리더) · INFLUENTIAL PLAYERS(영향력 있는 선수) · OTHER(기타)**. 조작은 사회 집단과 같습니다.
+
+## 3. Relations (연계)
+![연계](../../images/04_clubs/pc_club_dynamics_link.png)
+
+- 왼쪽 **PLAYER**: 선수 목록(연계 많은 순, 좋음/나쁨 수 표시). All로 전체.
+- 오른쪽 **LINKS (n)**: 연계 한 줄 = 두 선수 · 막대 · `[−] 점수 [+]` · 등급(`Very good · Good …`) · ✕(삭제). 점수 **−100~100**.
+- **Add link**(연계 추가), **Make shown links good or better**(보이는 연계 모두 `Good` 이상으로), **Undo**.
+
+## 4. Mentoring (멘토링)
+![멘토링](../../images/04_clubs/pc_club_dynamics_mentor.png)
+
+- **MENTORING PARTNERSHIPS (n)**: 멘토 · 후배(**23세 이하**) · 진척(0~100) · 기간(주). 없으면 `No mentoring partnerships.`과 **Add mentoring**.
+- 멘토나 후배를 바꾸면 **진척이 0부터** 다시 시작됩니다. 기존 짝의 진척 · 주 수를 고치거나 삭제하고, 되돌리기가 있습니다.
+- 새로 만든 짝 레코드는 게임이 만든 레코드와 바이트 단위로 같은 구조입니다(PC 대조).
+
+## 5. 활용 예시
+| 하고 싶은 일 | 방법 |
 |---|---|
-| **팀 결속력 / 라커룸 분위기** | 현재 선수단 단합 상태 확인 |
-| **계층 (Hierarchy) & 사회 집단** | 각 그룹에 속한 선수 목록(작은 얼굴 아바타 표시) |
-| **멘토링 (Mentoring)** | 진행 중인 멘토–멘티 연결 확인 |
+| **주전급 선수를 핵심 그룹으로** | Social groups에서 선수 선택 → Core group으로 이동 |
+| 라커룸 분위기 갈등 선수 간 연계 개선 | Relations › 연계 점수 `+`, 또는 `Make shown links good or better` |
+| **유망주에게 베테랑 멘토** | Mentoring › Add mentoring › 멘토·후배 선택 |
+| 팀 리더 지정 | Hierarchy › Team leaders로 이동 |
 
-## 3. 활용 팁
-- 선수 이름을 누르면 해당 선수 상세 화면으로 바로 이동해 성격(프로의식·결단력 등)이나 관계를 점검할 수 있습니다.
+## 6. 확인 수준
+PC 검증입니다(구조는 REA 기반). 게임이 편집 내용을 그대로 유지하는지는 확인하지 않았습니다.

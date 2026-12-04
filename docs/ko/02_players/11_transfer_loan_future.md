@@ -1,28 +1,74 @@
-# 즉시 이적 · 임대 · 예약 이적 · 받은 제의
+# 이적 · 임대 · 미래 계약 · 받은 제의 (Contract 탭의 우측과 임대 카드)
 
-> **접근 경로**: 선수 상세 › **Contract (계약)** 탭 (소속 구단·임대·받은 제의 영역)  
-> **지원 버전**: FMM26 / FMM27
+> **접근 경로**: 선수 상세 › **Contract** 탭 › **ON LOAN**, **OFFERS RECEIVED**  
+> **지원 버전**: FMM26 / FMM27 (받은 제의 연동은 FMM27 제안 표가 있는 세이브)
 
-## 1. 이 기능으로 할 수 있는 것
-선수를 다른 구단으로 즉시 이적시키거나, 자유계약(FA) 방출, 임대 보내기/복귀, 미래 날짜의 예약 이적 설정, 그리고 현재 선수가 받은 이적 제의(**OFFERS RECEIVED**)를 바로 확인·연결할 수 있습니다.
+## 1. 먼저 알아 둘 것 — 이 탭에는 "이적 보내기" 버튼이 없습니다
+선수 Contract 탭에서는 **현재 상태를 보고 이적 명단 상태를 바꾸는 것**까지만 합니다. 실제로 선수를 다른 팀으로 보내는 일은 아래 세 곳에서 합니다.
 
-## 2. 화면 구성 안내
-![Player Contract and Offers Received](../../images/02_players/05_player_contract.png)
+| 하고 싶은 일 | 어디서 | 문서 |
+|---|---|---|
+| **지금 즉시** 다른 구단으로 이적 / 임대 보내기 / 자유계약 방출 / 영입 | **구단 상세 › Transfer(이적) 탭** | [구단 이적 탭](../04_clubs/06_squad_and_staff.md) |
+| **미래 시점**(시즌 종료·계약 만료·다음 이적시장)에 이적 / **협상 단계 진행** / 구단·선수 합의 연출 | **Offers › Add offer** | [제안 추가](../05_offers/02_add_offer.md) |
+| 이미 걸려 있는 제안의 조건 수정 | Offers 목록 | [제안·계약 편집](../05_offers/03_offer_and_contract_edit.md) |
 
-| 영역 | 기능 |
+> 선수 쪽 탭에서 보이는 `OFFERS RECEIVED`와 `ON LOAN`은 **그 결과를 확인하는 창**입니다.
+
+## 2. OFFERS RECEIVED (받은 제의)
+이 선수에게 걸린 **진행 중 제안 + 미래 계약**을 한 목록으로 보여 주는 읽기 전용 카드입니다.
+
+![받은 제의가 있는 선수](../../images/02_players/pc_contract_offer.png)
+
+| 요소 | 설명 |
 |---|---|
-| **CLUB · PERIOD › Club / Transfer status / Loan status** | 현재 소속 구단 확인 및 이적/임대 명단 상태 변경 |
-| **ON LOAN** | 현재 임대 중인 경우 원소속팀·임대 기간·조건 확인 및 편집 |
-| **OFFERS RECEIVED** | 이 선수에게 들어온 진행 중 제안을 바로 확인하고 클릭 시 **Offers** 상세로 이동 |
+| **초록 `↗` 아이콘** | 누르면 **Offers 메뉴의 그 제안 상세**로 이동 |
+| 구분 | Transfer(이적) / Loan(임대) |
+| 구단 | 제안 구단 로고 + 약칭. 누르면 구단 화면 |
+| 금액 | 이적료. 0이면 `—` |
+| 단계 | 구단협의 · 선수협의 · 확정대기 · 확정(영어 UI: Club talks · Player talks · Awaiting · Agreed) |
 
-## 3. 단계별 따라하기
-### Step 1. 이적/임대 명단 상태 변경
-**Transfer status**(`Listed`, `Not needed` 등)나 **Loan status**(`Available for loan`) 드롭다운을 바꿔 AI 구단의 제안 빈도를 조절할 수 있습니다.
+- **`Agreed (future)`** — 확정이지만 **합류가 미래**인 제안입니다. 합류 방식이 "시즌 종료 시 / 계약 만료 시 / 다음 이적시장 개방일"이거나, 방식은 "즉시"지만 합류일이 게임 날짜보다 뒤인 경우(임대 후 완전 이적 등)입니다. 위 그림은 계약이 2026-12-31에 끝나는 선수에게 다른 구단의 확정(미래) 제안이 걸려 있는 모습입니다(표가 좁아 `Agreed (future)`가 잘려 보임).
+- 편집으로 파기 처리 중이면 `To be discarded`(파기 예정)로 표시됩니다.
+- 0건이면 `OFFERS RECEIVED (0)` 아래 `None`.
+- 제안 표를 읽지 못한 세이브(FMM26 등)는 예전 요약(받은 제의 + 미래 계약)을 같은 줄 모양으로 보여 주며 `↗` 아이콘은 없고 단계는 `진행 중`으로 나옵니다.
 
-### Step 2. 받은 제의(OFFERS RECEIVED) 바로가기
-우측 **OFFERS RECEIVED** 카드에 진행 중인 제안이 있다면 클릭해 즉시 협상 조건(이적료·주급·최소 수락액)을 확인·수정할 수 있습니다. 새 이적 제안을 직접 만들고 싶다면 좌측 메뉴 **Offers › + Add offer**를 이용하세요.
+> **미래 계약이란?** 선수가 현재 구단과 계약이 남아 있는데도 **다른 구단과 이미 합의해 둔 이적**입니다(계약 만료 후 합류하는 자유 이적 등). 에디터에서는 "확정 + 미래 합류"인 제안 한 건으로 다루며, [제안 추가](../05_offers/02_add_offer.md)에서 합류 시점을 "계약 만료 시"로 만들 수 있고 [제안 레시피](../05_offers/06_offer_recipes.md)에 예시가 있습니다.
 
-### Step 3. 계약 및 시장가치 연동 확인
-하단 **MARKET VALUE** 영역에서 시장가치와 예상 구매가격(`Purchase price`)을 함께 확인해 적정 이적료를 가늠할 수 있습니다.
+## 3. ON LOAN (임대 중)
+선수가 **임대로 나가 있는 경우**에만 값이 있습니다(없으면 `None`).
 
-![Contract Lower Section](../../images/02_players/11_contract_moves_scrolled.png)
+![임대 중인 선수](../../images/02_players/pc_contract_loan_lower.png)
+
+| 항목 | 설명 |
+|---|---|
+| **Parent club** | 원 소속 구단 |
+| **Borrowing club** | 임대 받는 구단 |
+| **Loan start / Loan end** | 임대 시작·종료일 |
+| **Wage share (borrowing club)** | 임대 받는 구단의 급여 부담 비율(예: 100%) |
+| **Can be recalled** | 원 소속 구단이 중간에 복귀시킬 수 있는지 |
+| **Buy-out** | 임대 바이아웃(완전 이적 조항). 없으면 `None` |
+| **Open parent club** | 원 소속 구단 화면으로 이동 |
+| **Return from loan** | **임대 복귀** — 선수를 원 소속 구단으로 돌려놓음. 누르면 `저장 대기` 표시가 뜨고, 같은 자리에 **Undo loan(임대 되돌리기)** 가 나옵니다. |
+
+- 임대 중인 선수의 **CLUB · PERIOD › Club**은 **임대 받는 구단**이 아니라 원 소속/임대 정보와 함께 읽어야 합니다(위 그림: Parent club 요크 시티 FC, Borrowing club 그림즈비 타운 FC).
+- 임대 세부 조건(기간·부담 비율) 편집은 완성되지 않았습니다. 새 임대를 만들거나 조건을 바꾸려면 구단 Transfer 탭 또는 Offers를 사용하세요.
+
+**예시**
+| 하고 싶은 일 | 방법 |
+|---|---|
+| **임대 나간 유망주를 지금 복귀** | 그 선수 Contract › ON LOAN › **Return from loan** → Save |
+| **복귀를 취소** | **Undo loan** (저장 전에만) |
+
+## 4. 이적 · 임대 상태 (CLUB · PERIOD)
+- **Transfer status**: `None / Transfer listed / Transfer requested`
+- **Loan status**: `None / Loan listed`
+- 이 값은 "이 선수를 팔(임대 보낼) 의사가 있다"는 **표시**입니다. 다른 구단이 제안을 낼 확률과 선수 태도에 영향을 주지만, **제안을 자동으로 만들지는 않습니다.** 제안을 직접 만들려면 Offers › Add offer.
+
+## 5. 정리: 어떤 경우에 무엇을 쓰나
+| 상황 | 방법 |
+|---|---|
+| 내 선수를 **지금 당장** 팔기 | 구단 Transfer › 선수 이적 → 다른 구단으로 이적 |
+| 임대로 **내보내기** | 구단 Transfer › 임대 보내기(임대 시작·종료일) |
+| 계약이 끝나는 선수를 **미리 다른 팀에 보내기** | Offers › Add offer → 합류 시점 "계약 만료 시" |
+| 상대 구단에게 **이적료 협상** 연출 | Offers › 구단 협의 중 단계로 추가 ([제안 레시피](../05_offers/06_offer_recipes.md)) |
+| 방출(FA) | 구단 Transfer › 자유계약 방출 |

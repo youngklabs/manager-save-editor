@@ -1,6 +1,6 @@
 # Manager Save Editor (MSE) for FMM27 상세 사용설명서
 
-> Football Manager 27 Mobile(`.fms`) 세이브 에디터의 **모든 기능을 기능 단위(62개 문서)로 세분화**하여 실제 영어 앱·게임 스크린샷(92장)과 함께 상세히 안내합니다. 한국어 설명서에는 실제 영어 화면의 버튼·항목명을 함께 표기했습니다.
+> Football Manager 27 Mobile(`.fms`) 세이브 에디터의 **모든 기능을 기능 단위(65개 문서)로 세분화**하여 실제 영어 앱·게임 스크린샷(138장)과 함께 상세히 안내합니다. 한국어 설명서에는 실제 영어 화면의 버튼·항목명을 함께 표기했습니다.
 
 ## 0. 시작하기 (Getting Started)
 - [FMM27에서 세이브 내보내기](00_getting_started/01_export_fmm27.md)
@@ -55,10 +55,12 @@
 - [색상 · 유니폼 그래픽 및 국가대표팀 명단·전술](04_clubs/11_kits_and_nt_squad.md)
 
 ## 5. 제안 (Offers)
-- [이적 제안 목록 및 검색 · 필터](05_offers/01_offers_list_and_filter.md)
-- [새 이적 제안 추가 및 일괄 편집](05_offers/02_add_and_bulk_offer.md)
-- [제안 조건 및 선수 개인 계약 협상 수정](05_offers/03_offer_and_contract_edit.md)
-- [협상 전망 · 최소 수락액 · 최대 제안액 해석법](05_offers/04_negotiation_outlook.md)
+- [제안 목록 · 검색 · 필터](05_offers/01_offers_list_and_filter.md)
+- [새 제안 추가하기 (+ Add offer)](05_offers/02_add_offer.md)
+- [제안 상세 · 조건 및 선수 계약 협상 수정](05_offers/03_offer_and_contract_edit.md)
+- [협상 전망 · 최소 수락액 · 최대 제안액 읽는 법](05_offers/04_negotiation_outlook.md)
+- [제안 다중수정 (Bulk edit)](05_offers/05_bulk_offer_edit.md)
+- [제안 활용 예시 (미래 계약 · 구단 협상 · 임대 · 트레이드)](05_offers/06_offer_recipes.md)
 
 ## 6. 국가 (Nations)
 - [국가 검색 · 기본 정보 · FIFA 랭킹 편집](06_nations/01_nation_search_and_info.md)
