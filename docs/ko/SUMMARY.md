@@ -1,6 +1,6 @@
 # Manager Save Editor (MSE) for FMM27 상세 사용설명서
 
-> Football Manager 27 Mobile(`.fms`) 세이브 에디터의 **모든 기능을 기능 단위(65개 문서)로 세분화**하여 실제 영어 앱·게임 스크린샷(138장)과 함께 상세히 안내합니다. 한국어 설명서에는 실제 영어 화면의 버튼·항목명을 함께 표기했습니다.
+> Football Manager 27 Mobile(`.fms`) 세이브 에디터의 **모든 기능을 기능 단위(64개 문서)로 세분화**하여 실제 영어 앱·게임 스크린샷(136장)과 함께 상세히 안내합니다. 한국어 설명서에는 실제 영어 화면의 버튼·항목명을 함께 표기했습니다.
 
 ## 0. 시작하기 (Getting Started)
 - [FMM27에서 세이브 내보내기](00_getting_started/01_export_fmm27.md)
