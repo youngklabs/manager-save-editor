@@ -41,12 +41,14 @@ REL = {
             ('새 기능 · 개선', [
                 ('제안 추가 2단계 · 저장대기 제안', '새 제안을 제안 정보 → 선수 계약 협상 두 단계로 입력합니다(구단 협의 중은 바로 추가). 저장 전 신규 제안은 [저장대기 제안 보기]로 모아 보고, 기존 제안 상세와 같은 3열(제안 정보·선수 계약 협상·협상 전망)에서 바로 수정하거나 추가를 취소할 수 있습니다.'),
                 ('합류 시점 필터', '제안 목록에 [합류 시점] 필터를 추가했습니다. 즉시·시즌 종료 시·다음 이적시장 개방일·지정일(미래)을 구분해 조회하며, 완전 이적 입력 때 합류 시점을 고를 수 있습니다.'),
-                ('영입명단 내보내기 폴더 선택', '영입명단(.lst)을 내보낼 때 파일 이름을 입력한 뒤 폴더 선택기가 열립니다. 게임의 shortlists 폴더에서 시작하고, 같은 이름은 덮어쓰기 확인 후 저장합니다.'),
+                ('구단 · 유니폼 색상 선택 팝업', '구단 6색과 유니폼 색상을 색상 선택 팝업에서 직접 골라 수정할 수 있습니다. 색을 코드로 입력하거나 원래 색으로 되돌릴 수 있습니다.'),
+                ('영입명단 내보내기 · 불러오기 오류 수정', '영입명단(.lst)을 내보낼 때 파일 이름을 입력한 뒤 폴더 선택기가 열리고 게임의 shortlists 폴더에서 시작합니다. 같은 이름은 덮어쓰기 확인 후 저장하며 저장 뒤 내용을 다시 대조합니다. 외부 명단은 현재 세이브에서 찾은 선수 수와 빠진 수를 다시 계산해 보여 줍니다. 게임에서 내보낸 명단을 불러오는 것까지 확인했습니다.'),
                 ('한국어 구단명 약칭화', '실명화 한국어 사전의 구단 정식명 5,329개를 FC 바르셀로나·레알 마드리드 CF·아틀레티코 데 마드리드처럼 자연스러운 약칭으로 정리했습니다.'),
             ]),
             ('오류 수정', [
                 ('대회 규칙 저장 후 게임에서 불러오지 못하던 문제', '대회 규칙을 수정해 저장한 세이브가 게임에서 불러오기 오류(Unable to load saved data)로 열리지 않던 문제를 고쳤습니다. 저장 시 대회 데이터 색인을 함께 갱신하고, 저장 전에 일치 여부를 검사해 어긋나면 저장을 막습니다. 게임 27.1.1에서 수정본 로드를 확인했습니다.'),
                 ('여러 대회 동시 수정 충돌 및 속도', '여러 대회의 진행 정보를 한꺼번에 수정할 때 충돌하던 문제를 고치고, 대회 규칙을 대량으로 저장할 때 걸리던 시간을 크게 줄였습니다.'),
+                ('저장 메모리 효율화', '세이브를 저장할 때 80MB급 파일을 메모리에 여러 벌 들고 있지 않고 임시 파일로 바로 기록해 내보냅니다. 저장 중 최대 메모리 사용량이 줄어 메모리가 적은 기기에서 저장 중 앱이 멈출 가능성을 낮췄습니다.'),
                 ('실명화 판정 · 원복 버튼', '한글 통칭이 몇 명 섞인 영문 세이브를 한글화 세이브로 잘못 판단하던 문제와, 되돌릴 내용이 없는데 [원복]이 보이던 문제를 고쳤습니다. 세이브 이력 없이 changes.txt에 에디터 줄만 남은 경우를 위한 [changes.txt 정리]를 추가했습니다.'),
                 ('전술 대형 좌표 미반영', '전술 대형을 편집해도 좌표가 세이브에 제대로 반영되지 않던 문제를 고쳤습니다.'),
             ]),
@@ -124,12 +126,14 @@ REL = {
             ('New & Improved', [
                 ('Two-step offer creation & pending offers', 'New offers are entered in two steps: offer info, then player contract negotiation (clubs-negotiating offers are added right away). Unsaved new offers are collected under [View pending offers], where you can edit them or cancel the addition in the same 3-column layout as existing offers (offer info, contract negotiation, negotiation outlook).'),
                 ('Join timing filter', 'Added a [Join timing] filter to the offers list: immediate, end of season, next window opening, or a specific future date. You can also choose the join timing when entering a permanent transfer.'),
-                ('Folder picker for shortlist export', 'Exporting a shortlist (.lst) now asks for a file name and then opens a folder picker that starts at the game’s shortlists folder. Same-name files are overwritten only after confirmation.'),
+                ('Club & kit color picker', 'Pick the 6 club colors and kit colors in a color picker popup. You can type a color code or revert to the original color.'),
+                ('Shortlist export & import fixes', 'Exporting a shortlist (.lst) now asks for a file name and then opens a folder picker starting at the game’s shortlists folder. Same-name files are overwritten only after confirmation, and the written file is checked after saving. External lists recount how many players were found or missing in the current save. Verified that a list exported from the app loads in the game.'),
                 ('Shorter Korean club names', 'Cleaned up 5,329 official club names in the Korean real-name dictionary into natural short forms (e.g. FC Barcelona, Real Madrid CF). English names are unchanged.'),
             ]),
             ('Fixes', [
                 ('Saves the game refused to load after editing competition rules', 'Fixed saves with edited competition rules failing to load in the game (“Unable to load saved data”). The competition data index is now updated together with the rules and checked before saving; a mismatch blocks the save. Verified loading an edited save on game 27.1.1.'),
                 ('Multi-competition edit conflicts & speed', 'Fixed conflicts when editing progress data of several competitions at once and made bulk rule saving much faster.'),
+                ('Saving uses less memory', 'When saving, MSE no longer keeps several copies of the ~80 MB save in memory and writes straight to a temporary file instead. Peak memory during saving is lower, reducing the chance of the app being stopped on low-memory devices.'),
                 ('Real-names detection & revert button', 'Fixed English saves with a few Korean common names being detected as Koreanized, and the [Revert] button showing when there was nothing to revert. Added [Clean up changes.txt] for when only editor lines remain without save history.'),
                 ('Tactics formation coordinates', 'Fixed formation coordinates not being written to the save after editing a tactic.'),
             ]),
