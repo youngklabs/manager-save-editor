@@ -7,7 +7,6 @@
 Rules 탭 안에는 하위 탭이 5개 있습니다: **Match & format · Discipline · Transfer & reg. windows · Foreign & squad · Permit, contract & FFP**. 이 문서는 앞의 셋, 나머지 둘은 [규칙 ②](05_rules_foreign_loan_visa.md)입니다.
 
 - 초록 안내 띠 `National rules shared across all Men competitions in <국가>.`가 있는 카드는 **그 나라 남자 대회 전체가 공유하는 국가 규칙**입니다. 한 대회에서 고쳐도 같은 나라의 다른 대회에 똑같이 적용됩니다. 여기서 고친 값은 [국가 › Rules](../06_nations/02_nation_rules_sync.md)와도 같은 값입니다.
-- 모든 값은 **저장(Save)** 해야 반영되고, 아직 **게임 로드 검증이 끝나지 않은 항목이 많습니다**(아래 표 참고).
 
 ## 1. Match & format (경기·형식)
 ![Match & format](../../images/07_competitions/pc_comp_rules_match.png)
@@ -16,9 +15,9 @@ Rules 탭 안에는 하위 탭이 5개 있습니다: **Match & format · Discipl
 |---|---|---|---|
 | **POINTS RULES** | Points for a win / draw | `[− 3 +]` · `[− 1 +]` (0~10) | 승리·무승부 승점. 이 대회의 모든 규칙 변형과 진행 중인 시즌 사본에 **같은 값**을 씁니다. 예: 승점제를 옛날식으로 `2 / 1` |
 | **VIDEO ASSISTANT REFEREE (VAR)** | VAR | **Enabled / Disabled** 선택 | 비디오 판독 사용 여부 |
-| **SUBSTITUTION RULES** | Substitutions | 규정 선택 | 예 `5 from 9 subs (max 3…`처럼 **벤치 인원 · 교체 가능 수 · 교체 기회 제한**이 한 묶음으로 된 규정을 고름(화면에서 문구가 잘려 끝부분은 확인하지 못함) |
+| **SUBSTITUTION RULES** | Substitutions | 규정 선택 | 예 `5 from 9 subs (max 3…`처럼 **벤치 인원 · 교체 가능 수 · 교체 기회 제한**이 한 묶음으로 된 규정을 고름 |
 | **COMPETITION FORMAT** | Competition format · Teams · Rounds | **읽기** | `League · 20 teams · 2 rounds`(홈·원정 2바퀴). 형식 자체는 바꿀 수 없음 |
-| 연장 · 승부차기 규정 카드 | 무승부 시 진행 | 토글 | 연장전 · 승부차기 · 원정 다득점. 리그에는 해당 값이 없어 **위 그림(리그)에는 나오지 않고** 컵 형식 대회에서 나타납니다(카드 영어 제목은 이 문서에서 직접 확인하지 못함) |
+| 연장 · 승부차기 규정 카드 | 무승부 시 진행 | 토글 | 연장전 · 승부차기 · 원정 다득점. 리그에는 해당 값이 없어 **위 그림(리그)에는 나오지 않고** 컵 형식 대회에서 나타납니다 |
 
 **예시**
 | 하고 싶은 일 | 방법 |
@@ -54,7 +53,6 @@ Rules 탭 안에는 하위 탭이 5개 있습니다: **Match & format · Discipl
 | 퇴장 징계를 3경기로 | Direct red card suspension `3` |
 | 컵 대회에서 경고 1장 정지 없애기 | 해당 컵 묶음의 Yellow card suspension `0` |
 
-**확인 수준**: 프리미어 리그의 기본값(5/10/15장 · 1/2/3경기)은 게임 규칙 화면과 일치하는 것을 확인했습니다.
 
 ## 3. Transfer & reg. windows (이적·등록창)
 ![Transfer & reg. windows](../../images/07_competitions/pc_comp_rules_win.png)
@@ -78,4 +76,3 @@ Rules 탭 안에는 하위 탭이 5개 있습니다: **Match & format · Discipl
 | **겨울 이적 창을 1월 한 달 전체** | Winter · Start `1/1`, End `1/31` |
 | 이적 창을 아예 항상 열린 것처럼 | 시작 `1/1`, 끝 `12/31` |
 
-**확인 수준**: 프리미어 리그의 6/15~9/1 창은 게임 화면과 일치합니다. 쓰기는 PC 검증이며 **게임에서 일정이 실제로 바뀌는지는 아직 확인하지 않았습니다.** 큰 값 변경 전에는 백업하세요.

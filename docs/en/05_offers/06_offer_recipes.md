@@ -5,13 +5,6 @@
 > Where the earlier documents explained "what each box means", this one covers **"how to enter things when you want to do X"**.
 
 ## 0. Before reading
-**Verification level marks**
-
-| Mark | Meaning |
-|---|---|
-| ✅ **Checked in game** | A combination where the saved file was loaded and played in the real game on a phone and the behavior was observed |
-| 🔧 **Verified on PC** | The saved save was re-read in the editor and the values were confirmed to have gone in exactly. No check of playing the date through to the end in the game yet |
-
 **Common preparation**
 1. Load the save and **back up the original**.
 2. The examples below are based on an FMM27 save (2026.09.01, managing Tottenham). Player and club names are only examples and you can follow the same steps in any save.
@@ -21,7 +14,6 @@
 ---
 
 ## Recipe 1. Future contract (reserved transfer) — "come to our team when the season ends"
-🔧 **Verified on PC**
 
 **Situation**: Not right now, but you want a prospect from another club to be agreed to join your team **on the day the season ends**.
 
@@ -59,7 +51,6 @@
 ---
 
 ## Recipe 2. Club negotiation — "have AI clubs negotiating over this player"
-🔧 **Verified on PC** (how AI-vs-AI processing ends in the game is not yet checked by advancing)
 
 **Situation**: You want to create a situation where another club is negotiating to buy your ace. Or you want to stage a rival club snatching a signing target.
 
@@ -95,7 +86,6 @@ When Tottenham offered **£120M** for Haaland (Manchester City, market value abo
 ---
 
 ## Recipe 3. Put my signing offer in as "club negotiation"
-✅ **Checked in game** (real game on a phone, 2026-11-26)
 
 **Situation**: You want to put your club's signing offer into the club negotiation state from the editor, with the same effect as making a transfer offer inside the game.
 
@@ -119,7 +109,6 @@ For offers involving my club the editor automatically turns on a **"my club offe
 ---
 
 ## Recipe 4. Put it in as "awaiting confirmation" (just before Finalize Deal) and finish the signing in a day
-✅ **Checked in game** (real game on a phone, 2026-11-26)
 
 **Situation**: You want to skip the club and player negotiations and reach the state where you only need to press the game's **Finalize Deal** button.
 
@@ -142,7 +131,6 @@ For offers involving my club the editor automatically turns on a **"my club offe
 ---
 
 ## Recipe 5. Start from player negotiation — "the clubs agreed, so just set the contract terms"
-🔧 **Verified on PC**; when my club is involved ✅ **Checked in game** (player agreement news and visa guidance confirmed)
 
 **Inputs**
 
@@ -159,7 +147,6 @@ For offers involving my club the editor automatically turns on a **"my club offe
 ---
 
 ## Recipe 6. Signing a free agent (FA)
-🔧 **Verified on PC**
 
 **Situation**: You want to bring a free agent whose contract ended to your club.
 
@@ -182,7 +169,6 @@ For offers involving my club the editor automatically turns on a **"my club offe
 ---
 
 ## Recipe 7. Loan offer
-🔧 **Verified on PC**
 
 **Situation**: You want to send your prospect on loan to another club, or bring another club's player in on loan.
 
@@ -206,7 +192,6 @@ For offers involving my club the editor automatically turns on a **"my club offe
 ---
 
 ## Recipe 8. Player exchange (trade)
-🔧 **Verified on PC**
 
 **Situation**: You want to give one of your players, instead of (or together with) a fee, and receive the other club's player.
 
@@ -221,7 +206,6 @@ For offers involving my club the editor automatically turns on a **"my club offe
 ---
 
 ## Recipe 9. Setting sell-on and buy-back clauses
-🔧 **Verified on PC**
 
 | What you want | Input |
 |---|---|
@@ -234,13 +218,12 @@ Enter all of them on page 1, or edit them in **column 1** of an existing offer's
 ---
 
 ## Recipe 10. Selling your own player at a high price — comparing offers
-🔧 **Verified on PC**
 
 1. In the list, filter `Selling club = my club`
 2. Sort the offers on your players by **Amount**
 3. Open each offer and compare **Max. offerable fee** and **Player interest**
 4. Raise the offer from the club with the highest ceiling to **Confirmed**, and **Discard offer** the rest
-5. Offers where another club wants to buy my player involve my club, so advancing one day in the game brings **acceptance processing news** ✅ **Checked in game**
+5. Offers where another club wants to buy my player involve my club, so advancing one day in the game brings **acceptance processing news**
 
 ---
 

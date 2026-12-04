@@ -23,7 +23,7 @@ Two kinds of rows are mixed.
 
 | Display | Meaning |
 |---|---|
-| Grey text + **Apply** | **Rule-present (condition) items.** A flag that the rule exists/applies with no number input; **the exact behavior of the Apply button was not confirmed in this page.** The title holds the condition, for example `Loan expiry date (Domestic · Tier 1 ~ Tier 4)`, `Emergency GK loan if no senior GK` (an emergency GK loan is allowed when there is no senior GK), `Long-term loans must expire inside window`, `Loanee can play for parent reserve team` |
+| Grey text + **Apply** | **Rule-present (condition) items.** A flag that the rule exists/applies with no number input; The title holds the condition, for example `Loan expiry date (Domestic · Tier 1 ~ Tier 4)`, `Emergency GK loan if no senior GK` (an emergency GK loan is allowed when there is no senior GK), `Long-term loans must expire inside window`, `Loanee can play for parent reserve team` |
 | Bold text + `[− n +]` | **Numeric limits.** For example `Long-term loans at once (Domestic players)` 2 · `Long-term loans per season (Domestic players)` 4 · `Long-term loans from one club per season` 1 · `Foreign U23 loans from higher division` 2 |
 | `No restriction` + **Set** | No limit. Press Set to impose one (for example `Total loan signings per season (Foreign players)`, `Loan players held at once (Foreign players)`) |
 | `0 (Forbidden)` + **Changed** | The current value 0 = forbidden. Press to change it (`Foreign U23 loans from same/lower division`) |
@@ -73,8 +73,3 @@ There are several **Financial rules (Tier n)** bundles, each with the items belo
 | Widen the deficit limit | Enter a large amount in Allowed deficit limit |
 | Pre-contract period 6 months → 1 year | Pre-contract period `365` |
 | **Make permit review immediate** | Review period `Immediate` |
-
-## 3. Verification level
-- Item names, bundle structure and reading values were **checked on PC**, and some Premier League values matched the game's rules screen.
-- Some fields (for example foreign-player limit details and some contract items) have **meanings not fully confirmed** in FMM27.
-- The same rule can show different rows depending on the competition or nation screen. If something looks odd, compare with the original instead of editing.

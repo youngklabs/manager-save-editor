@@ -52,4 +52,4 @@ Android 보안은 일반 앱이 `Android/data/com.netflix.NGP.FootballManagerMob
 폰을 다시 켜면 **Shizuku가 멈춥니다.** Wi-Fi에 연결하고 Shizuku 앱에서 **Start**만 누르면 됩니다. 페어링과 에디터 허용을 다시 할 필요는 없습니다. Shizuku가 한 번 시작된 뒤에는 무선 디버깅을 꺼도 계속 동작하지만, 다른 Wi-Fi로 바꾸면 무선 디버깅을 다시 켜야 할 수 있습니다.
 
 ## 7. 문제 해결
-[FAQ](../10_faq/01_common_errors.md)의 "Graphics linked가 안 떠요"를 보세요. 확인 수준: 폰 실기에서 연동 · 읽기 · 교체 · 삭제를 사용해 본 절차이며 기종에 따라 화면 문구가 다를 수 있습니다.
+[FAQ](../10_faq/01_common_errors.md)의 "Graphics linked가 안 떠요"를 보세요.

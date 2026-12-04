@@ -74,6 +74,3 @@
 ![국가 대회 탭](../../images/06_nations/pc_nation_comps.png)
 
 그 국가에 속한 대회 표(Competition · Kind · Clubs in this nation). 대회가 없으면 `No competitions`.
-
-## 8. 확인 수준
-조회와 FIFA 랭킹 점수 편집은 PC 검증입니다. 랭킹이 게임 내 대표팀 선발·대진에 미치는 영향은 확인하지 않았습니다.

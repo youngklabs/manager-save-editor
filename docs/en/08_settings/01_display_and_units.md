@@ -82,6 +82,3 @@ Ordinary technical, physical and mental attributes appear on the game-style `1~2
 ## 4. Notes
 - Settings are stored on the device (the app) and **not per save.**
 - When you change currency or wage basis and type a value, the app **converts it back to the original unit** to save. Rounding can differ by a tiny amount, so check in `£` when exact amounts matter.
-
-## 5. Verification level
-Checked against the PC screen and the options in code. It works on the phone too, but each option was not compared one by one on the phone.

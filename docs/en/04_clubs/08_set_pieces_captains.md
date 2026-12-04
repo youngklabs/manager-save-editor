@@ -31,7 +31,6 @@ The defending zones have **marking style · goalpost defending · players commit
 - **Up to 5** per zone. Table columns: Player name · **Foot** · **Set pieces** (ability) · **Crossing** (the abilities the zone needs). Remove with ✕ at the right of a row, add below the list.
 - Three auto-pick buttons: **Pick inverted foot** · **Pick natural foot** · **Pick by ability**. Direct free kicks and penalties have **only by ability**.
 - Four taker lists are supported (penalties · left · right · direct free kick). The national-team set and lists 4–10 are left untouched.
-- Verification level: verified on PC. The structure was checked one place at a time in 13 saves with settings.
 
 ## 2. Captain — all clubs
 ![Captain sub-tab](../../images/04_clubs/pc_club_tactics_cap.png)
@@ -59,6 +58,3 @@ A table showing starters and substitutes in score order.
 | Corners as **inswingers** | Attacking Left › Instructions › Delivery type |
 | Make a high-leadership player captain | Captain › pick the top score in the table, or Auto select |
 | Change captain and vice-captain | Swap the C 1 / V 2 slots |
-
-## 4. Verification level
-Verified on PC. Whether the game uses the taker order and instructions as they are has not been checked.

@@ -36,7 +36,6 @@
 | Create a **long-term injury** (out for the season) | The same way with Total days out `200` or more |
 | **Adjust only the remaining time** of an existing injury | Not the add popup but **Days remaining** in the [Status tab](12_status_and_recovery.md) |
 
-**Verification level**: adding and clearing injuries was confirmed by the user in the game.
 
 ## 2. Add complaint
 ![Add complaint popup](../../images/02_players/pc_dlg_unhappy_add.png)
@@ -56,7 +55,6 @@ You can choose **several at once** from a checkbox list, and the list scrolls. T
 | Stage a contract renewal negotiation | `Wants new contract` |
 | Stage unhappiness over competition for a place | `Wants playing time` + `Feels pushed out` |
 
-**Verification level**: a save with `Wants a transfer` (bit 0) added opened in the phone game, and the notice "considering leaving the team" was confirmed to appear. Other items are at the PC verification stage. The mood value (−50) was not directly reflected in the game's morale display.
 
 ## 3. Add suspension
 ![Add suspension popup](../../images/02_players/pc_dlg_ban_add.png)
@@ -78,7 +76,6 @@ You can choose **several at once** from a checkbox list, and the list scrolls. T
 | Suspended only in cup competitions | `★ cup`, games `1` |
 | Suspend in **all domestic competitions** of that country | `★ all domestic competitions`, games `5` |
 
-**Verification level**: adding Super Cup and league suspensions was confirmed by the user to be reflected on a phone. Continent and country level expansion is verified only on PC. Suspension removal was confirmed only up to load safety.
 
 ## 4. Add booking
 ![Add booking popup](../../images/02_players/pc_dlg_booking_add.png)
@@ -99,7 +96,6 @@ You can choose **several at once** from a checkbox list, and the list scrolls. T
 | Create a state where one more booking means suspension | Choose the league, with Starting cards one fewer than the league's suspension threshold |
 | Start accumulating Champions League bookings | Choose the continental competition, cards `2` |
 
-**Verification level**: the game screen does not show booking card counts, so **game verification is not possible**. It was confirmed up to the successful load of 2 added copies.
 
 ## 5. The flow after the popup
 1. **Add** in the popup → an "about to be added" row on the card.

@@ -57,11 +57,3 @@ Consistency · Big matches · Injury proneness · Versatility · Flair · Set pi
 | **Increase a prospect's PA** | Raise PA to 190, and raise CA along with the growth buttons |
 | **Turn a goalkeeper into an outfield player** | Lower the GK attributes and raise outfield attributes, then adjust position proficiency in the Positions tab ([Positions](09_position_and_ppm.md)) |
 | **Turn a demanding personality into a professional type** | Game personality magnifier → choose the type you want → check the changes in the confirm window and Apply |
-
-## 5. Verification level
-| Item | Status |
-|---|---|
-| CA · PA editing, attribute editing and displayed-value calculation | **Verified in the game** (the edited save was read in the game and displayed values compared) |
-| The 8 personality values and classification text | **Verified in the game** (text matched for 11 players) |
-| Personality type selection (reverse solving) | Verified on PC only. Match with the in-game editor not confirmed |
-| Engine growth buttons | Verified on PC (game load and screen matched for 2 players). Physical is approximate |

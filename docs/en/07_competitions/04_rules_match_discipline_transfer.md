@@ -18,7 +18,7 @@ Inside the Rules tab there are 5 sub-tabs: **Match & format · Discipline · Tra
 | **VIDEO ASSISTANT REFEREE (VAR)** | VAR | Choose **Enabled / Disabled** | Whether video review is used |
 | **SUBSTITUTION RULES** | Substitutions | Choose a rule | For example `5 from 9 subs (max 3…`: a rule that bundles **bench size · substitutions allowed · limit on substitution opportunities** (the text is cut on screen, so the ending could not be confirmed) |
 | **COMPETITION FORMAT** | Competition format · Teams · Rounds | **Read** | `League · 20 teams · 2 rounds` (home and away). The format itself cannot be changed |
-| Extra time / shootout card | What happens on a draw | Toggles | Extra time · penalty shootout · away goals. Leagues have no such value, so it **does not appear in the picture above (a league)** and shows in cup-format competitions (its English card title was not confirmed here) |
+| Extra time / shootout card | What happens on a draw | Toggles | Extra time · penalty shootout · away goals. Leagues have no such value, so it **does not appear in the picture above (a league)** and shows in cup-format competitions |
 
 **Examples**
 | Goal | How |
@@ -54,7 +54,6 @@ These are national rules shared by all of the nation's competitions, and the bun
 | A 3-match ban for red cards | Direct red card suspension `3` |
 | Remove the ban for a single yellow in a cup | Yellow card suspension `0` in that cup's bundle |
 
-**Verification level**: the Premier League defaults (5/10/15 cards · 1/2/3 matches) were confirmed to match the game's rules screen.
 
 ## 3. Transfer & reg. windows
 ![Transfer & reg. windows](../../images/07_competitions/pc_comp_rules_win.png)
@@ -78,4 +77,3 @@ Three cards, with rows **split by division tier (Tier).**
 | **The whole of January as the winter window** | Winter · Start `1/1`, End `1/31` |
 | Make the window effectively always open | Start `1/1`, End `12/31` |
 
-**Verification level**: the Premier League 6/15–9/1 window matches the game screen. Back up before large changes.

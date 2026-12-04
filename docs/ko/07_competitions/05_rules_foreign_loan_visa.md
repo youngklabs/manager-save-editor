@@ -23,7 +23,7 @@
 
 | 표시 | 뜻 |
 |---|---|
-| 흐린 글씨 + **Apply** | **규칙 유무(조건) 항목**. 숫자 입력 없이 규칙이 있다/적용된다는 표시로, **Apply 버튼의 정확한 동작은 이 문서에서 확인하지 못했습니다**. 제목에 조건이 들어 있음 예: `Loan expiry date (Domestic · Tier 1 ~ Tier 4)`, `Emergency GK loan if no senior GK`(1군 GK가 없을 때 비상 GK 임대 허용), `Long-term loans must expire inside window`, `Loanee can play for parent reserve team` |
+| 흐린 글씨 + **Apply** | **규칙 유무(조건) 항목**. 숫자 입력 없이 규칙이 있다/적용된다는 표시로, 제목에 조건이 들어 있음 예: `Loan expiry date (Domestic · Tier 1 ~ Tier 4)`, `Emergency GK loan if no senior GK`(1군 GK가 없을 때 비상 GK 임대 허용), `Long-term loans must expire inside window`, `Loanee can play for parent reserve team` |
 | 진한 글씨 + `[− n +]` | **숫자 한도**. 예: `Long-term loans at once (Domestic players)` 2 · `Long-term loans per season (Domestic players)` 4 · `Long-term loans from one club per season` 1 · `Foreign U23 loans from higher division` 2 |
 | `No restriction` + **Set** | 제한 없음. Set을 눌러 한도를 새로 둠(예 `Total loan signings per season (Foreign players)`, `Loan players held at once (Foreign players)`) |
 | `0 (Forbidden)` + **Changed** | 지금 값이 0=금지. 눌러 값을 바꿈(`Foreign U23 loans from same/lower division`) |
@@ -73,8 +73,3 @@
 | 적자 한도를 넓히기 | Allowed deficit limit에 큰 금액 입력 |
 | 사전 계약 기간을 6개월 → 1년 | Pre-contract period `365` |
 | **비자 심사를 즉시로** | Review period `Immediate` |
-
-## 3. 확인 수준
-- 항목 이름·묶음 구조·값 읽기는 **PC에서 확인**했고, 프리미어 리그 값 일부는 게임 규칙 화면과 일치했습니다.
-- 필드 일부(예: 외국인 한도 세부, 일부 계약 항목)는 FMM27에서 **뜻을 완전히 확정하지 못했습니다.**
-- 같은 규칙이라도 대회·국가 화면에 따라 표시 줄이 다릅니다. 이상하면 값을 고치지 말고 원본으로 비교하세요.

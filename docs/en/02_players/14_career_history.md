@@ -48,4 +48,3 @@ See the player's **per-season appearances and goals and fee history** in a table
 
 ## 5. Good to know
 - Career rows are high-risk items to edit (several records are linked). Back up important saves before editing.
-- The values in this tab are at the **PC verification stage, without comparison against the game screen**.

@@ -38,6 +38,3 @@ Android's file picker (SAF) works most safely by **updating the file you opened 
 
 ## 5. When saving is blocked
 For a save the editor cannot judge as a normal format, existing values that differ from what was expected, writes outside the range and so on, **saving itself is blocked and the reason is shown.** The file is left as it was. If the reason is unclear, retry from your backup.
-
-## 6. Verification level
-The SHA-256 equality of unchanged saves and re-parsing of edited files are covered by automated tests. **Automated tests do not replace loading the file in the game**; the verification level of each feature is written at the bottom of that feature's page.

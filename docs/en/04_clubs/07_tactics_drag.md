@@ -31,7 +31,6 @@ You can **drag** a player chip on the pitch with a finger or mouse to any of the
 - Pressing near a chip starts a drag instead of scrolling the screen; pressing on empty grass keeps scrolling.
 - Note: `You can drag a player to any of the 5 cells (left/right wing, 3 central cells with automatic spacing).`
 - For the front-line left and right (`FL`·`FR`) the role list differs from ST (Inside forward · Advanced forward · Pressing forward). Recommended starters also follow: FL → ST/AML slot players, FR → ST/AMR slot players.
-- **Verification level**: verified on PC.
 
 ## 2. Shape
 ![Shape sub-tab](../../images/04_clubs/pc_club_tactics_shape.png)
@@ -69,7 +68,6 @@ Left picture: passing focus · type (direction and length of yellow arrows) · g
 ## 5. How team instructions are stored
 - Items like mentality, passing style, and pressing are **mutually exclusive groups**, so only one inside a group is on.
 - For individual player instructions, the only item you change on the game screen is **goalkeeper distribution**, so that is the only one edited.
-- Some meanings of the per-slot role and marking bytes are hypotheses and have not been checked in the game.
 - Saved tactic slots (several stored tactics) are not decoded and not supported.
 - The team instruction display for AI clubs is the game's calculation formula ported (matched against the original machine code; the squad-strength input was not compared).
 
@@ -82,6 +80,3 @@ Left picture: passing focus · type (direction and length of yellow arrows) · g
 | High defensive line | Defending › Defensive line `High` + Offside trap `Yes` |
 | Unify the formation of all AI clubs | The formation item in [club bulk edit](01_search_filter_bulk.md) |
 | Cancel only the tactic changes | Tactic reset (undoes only tactic changes) or the top **Reset** |
-
-## 7. Verification level
-Viewing and editing are verified on PC (the structure is a port of REA-based decoding). Tactical effects and AI reactions in the game have not been checked.

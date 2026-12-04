@@ -49,7 +49,7 @@ A small card right under basic info. It shows, one line each, **which role recor
 - **A coach always has a manager record too.** So "Add coach" also creates a manager record if there is none, and while a coach exists the manager alone cannot be removed.
 - **The last role cannot be removed.** For people who are not players, the button to remove the last remaining role does not appear at all (because how the game would read a person with neither a role nor player qualification is unknown).
 - **If the name is listed in a club or national team slot, the remove and convert buttons are disabled** and a note "In a club/national team slot, so first remove from the post" is attached. First release it in [staff moves](../03_staff/05_contract_transfer_nt.md).
-- In saves where the link table verification failed, instead of the scout buttons only "Scouts cannot be added or removed in this save" is shown.
+- In saves where the link table cannot be read, instead of the scout buttons only "Scouts cannot be added or removed in this save" is shown.
 - Pressing a button piles **one "Role" line** on the change list (undoable until saved), and **when you save** the role record is actually created or removed. **The ability of a newly created role is random**; after saving, reopen it and edit it in the Staff tab. Coach aptitude is decided by the manager PA (a rule the game observes).
 - For player-staff, the header area has the `Also staff` chip and the `[Player | Staff]` toggle button, and this card lists the roles held, one per line.
 
@@ -59,7 +59,6 @@ A small card right under basic info. It shows, one line each, **which role recor
 | Give a veteran near retirement a **coaching qualification** | Player › Personal › **Add manager + coach** → Save → after saving, reopen and check/adjust abilities in the Staff tab → assign to my club's coach slot with [staff moves](../03_staff/05_contract_transfer_nt.md) |
 | Turn a former coach into **medical staff** | Staff detail Personal › **Change to medical staff** (must be removed from the post first) |
 
-> **Verification level in the game**: for the added-scout copy (a copy with a scout added to a coach), the game's **load succeeded** and the scout role showing on the staff profile was confirmed on a phone. Removing a scout, long-term play, and the operation of scouting functions were not checked. Adding/converting manager and coach is at the PC verification (re-parse) stage.
 
 ## 3. Column 2
 

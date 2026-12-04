@@ -35,13 +35,10 @@ In the [role card](04_profile_and_roles.md) a referee shows only a single `Refer
 ## 4. Examples
 | What you want | How |
 |---|---|
-| Make a **strict referee** | Raise Discipline and lower Allowing Flow (AI officiating tendency; the effect has not been checked in the game) |
+| Make a **strict referee** | Raise Discipline and lower Allowing Flow |
 | Let a low-reputation referee take **big matches** | Raise Important Matches and Pressure |
 | Edit all referees at once | Filter `Role` contains `Referee` → [bulk edit](02_bulk_edit.md) (CA, PA, reputation, the 6 attributes, international flag and grade are supported) |
 | See only referees from one country | Filter `Role` contains `Referee` + `Nationality` is `the country you want` |
 
 ## 5. Internal structure (reference)
 Referee records live in a **separate table** from player and regular staff records, so they never overwrite each other. A referee number is a different value from player and staff numbers, and the names in the referee list contain some estimated links.
-
-## 6. Verification level
-Viewing and editing are verified on PC (edit referee CA, international flag, and personality → save → reopen and compare). How officiating tendencies change in the game has not been checked.

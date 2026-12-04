@@ -26,6 +26,3 @@ This tab has nothing to edit. It is for **checking** how the competition's seaso
 | Check that **points changed** | After changing points in [Rules › Match & format](04_rules_match_discipline_transfer.md), advance the game, export again, and compare the points in this tab |
 | See upcoming matches | The date column of Upcoming fixtures |
 | See the length of the season | Season span in Season format |
-
-## 4. Verification level
-The standings and fixtures of the 20 Premier League teams **matched the game screen** (a September 2026 case). Scores and cup brackets are not decoded, and there is no feature to edit the standings directly.

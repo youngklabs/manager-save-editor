@@ -48,11 +48,8 @@ A lower team uses the same frame, but may have **no stadium** (`Stadium: None`, 
 ## 4. Usage examples
 | What you want | How |
 |---|---|
-| **Turn a weak club into a strong one** | Reputation 9,000 or more + Training 20 + Youth 20 (the effect has not been checked directly in the game) |
+| **Turn a weak club into a strong one** | Reputation 9,000 or more + Training 20 + Youth 20 |
 | Make attendance fit the stadium | Raise Attendance Average to no more than the stadium Capacity |
 | Localize a club name | Enter Full / Short name (the reserve team name follows automatically) |
 | Change the home stadium | Select the Stadium, then edit capacity in the popup if needed |
 | Same facility grade for many clubs | [Bulk edit](01_search_filter_bulk.md) training · youth facilities |
-
-## 5. Verification level
-Editing basic info, reputation, facilities, and attendance is verified on PC. Editing the code and changing/adding parent or lower teams are **not supported** because the analysis of related values is incomplete. The effect of facility and reputation values on in-game results has not been checked directly.

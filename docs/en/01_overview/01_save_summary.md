@@ -39,6 +39,3 @@ These numbers show **whether the save was read completely.** If a value is 0 or 
 | Jump to my club | Tap the My club card |
 | Edit my manager | [My manager profile](02_my_manager_profile.md) |
 | Doubt that the save loaded | Check that People and Clubs are in the tens of thousands / thousands |
-
-## 5. Verification level
-Checked on PC; the values are read from the loaded save (the examples above are from a test save).

@@ -99,6 +99,3 @@ For numeric items you can set the method, value, **lower limit and upper limit**
 | Peak condition for everyone in my club's family | Filter `Parent team` includes `My club` → Peak condition |
 | **Assign rivals to all league clubs** | Add rival clubs (watch the 10-club limit) |
 | Raise facilities of lower-league clubs | Filter + set Training · Youth facilities `15` |
-
-## 5. Verification level
-Verified on PC (planning for 5,333 clubs about 1.9 s · apply about 0.6 s; save time not measured). Club swapping is not done in the list but in the **Competition › Clubs** screen ([Competition club swap](../07_competitions/02_club_swap.md)).

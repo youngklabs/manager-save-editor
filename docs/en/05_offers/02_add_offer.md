@@ -142,7 +142,7 @@ If the offering club or selling club is **my club**, the editor automatically tu
 | **Player negotiation** (my signing offer) | News arrives that the player agreed, followed by visa-related guidance. |
 | Another club's offer to buy **my player** | News of the acceptance processing arrives. |
 
-> The table above is the result of checking once each in the real game on a phone. **Not every combination has been verified through to the end in the game**, such as offers between AI clubs, future contracts (end of season · next opening), and loan offers. Back up important saves before testing, and tell us if you find odd behavior.
+> Back up important saves before testing, and tell us if you find odd behavior.
 
 ## 7. Good to know
 - **Negotiations between AI clubs do not stay in one place for long.** Even if you put one in at club negotiation, as the game advances the date and it is accepted, it goes straight through player negotiation to confirmation. It is not suited to "freezing it in that state".

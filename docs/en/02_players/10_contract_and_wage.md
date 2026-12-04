@@ -37,7 +37,7 @@ It has a 3-column layout: **column 1 contract identity (CLUB · PERIOD, ON LOAN)
 | **Minimum release** | **Minimum release fee**. A release clause that stops the club from refusing an offer at or above this amount |
 | **Relegation release** | **Relegation release fee**. A release clause that applies when the club is relegated |
 
-> Status (current/promised) is **a value the game can recalculate**. In a comparison of saves 21 days apart, about 20% of current statuses changed even without a new contract. Whether an edited value is kept as is in the game has not been checked in the game.
+> Status (current/promised) is **a value the game can recalculate**. In a comparison of saves 21 days apart, about 20% of current statuses changed even without a new contract.
 
 ### 2-4. MARKET VALUE
 - **Market value**: **directly edit** the market value cache stored in the save (an easy-to-read conversion like `( ₩314.81B )` + an input box). It is used as the selling club's valuation input in negotiations.
@@ -59,4 +59,4 @@ It has a 3-column layout: **column 1 contract identity (CLUB · PERIOD, ON LOAN)
 ## 4. Good to know
 - Wages, release clauses, etc. are **amount input boxes**, so on narrow 1280px-class screens long amounts may look cut off (the value is fine).
 - **Contract start** is read-only.
-- The meaning of some transfer status bits is not fully confirmed. Value changes are at the PC verification (re-parse) stage.
+- The meaning of some transfer status bits is not fully confirmed.

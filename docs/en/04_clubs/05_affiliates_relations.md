@@ -38,6 +38,3 @@ Add or remove (×) one club per row. With `+ Add rival club`, search and choose 
 | Create a **B-team partner club** | In AFFILIATES, `Add lower club` for a lower-reputation club |
 | Assign the same rival to many clubs at once | The rival clubs item in [club bulk edit](01_search_filter_bulk.md) |
 | Clear sister clubs in bulk | Bulk edit sister clubs `Clear all` (the other clubs are cleaned up too) |
-
-## 5. Verification level
-Verified on PC.

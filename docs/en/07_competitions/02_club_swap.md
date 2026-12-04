@@ -42,4 +42,3 @@ Check the changed clubs and leagues in the sheet, add them to the change list, t
 ## 5. Notes
 - A large swap between leagues with different season systems (autumn–spring vs spring–autumn) can misalign the schedule. **Back up the original save before working.**
 - The club's players, finances and facilities stay as they are; **only the league membership** changes. League sizes (for example 20 teams) are kept because the clubs are swapped.
-- Verification level: PC verified.

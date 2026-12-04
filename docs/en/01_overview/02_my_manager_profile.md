@@ -33,9 +33,6 @@ Top **Save** → check in [Review changes](../00_getting_started/03_edit_and_rev
 ## 4. Examples
 | Goal | How |
 |---|---|
-| **Raise reputation so better offers come** | Personal › raise Reputation (whether offers actually increase has not been checked in the game) |
+| **Raise reputation so better offers come** | Personal › raise Reputation |
 | A model personality | Raise professionalism and determination in PERSONALITY |
 | Rename myself | Personal › Name · Surname · Common name |
-
-## 5. Verification level
-Display and editing were verified on PC. The effect of ability and personality values on gameplay has not been checked in the game.

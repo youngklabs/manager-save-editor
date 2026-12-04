@@ -39,6 +39,3 @@
 | 라커룸 분위기 갈등 선수 간 연계 개선 | Relations › 연계 점수 `+`, 또는 `Make shown links good or better` |
 | **유망주에게 베테랑 멘토** | Mentoring › Add mentoring › 멘토·후배 선택 |
 | 팀 리더 지정 | Hierarchy › Team leaders로 이동 |
-
-## 6. 확인 수준
-PC 검증입니다(구조는 REA 기반). 게임이 편집 내용을 그대로 유지하는지는 확인하지 않았습니다.

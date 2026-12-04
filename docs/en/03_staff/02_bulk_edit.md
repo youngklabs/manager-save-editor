@@ -57,4 +57,3 @@ Items have a **role they belong to** (for example `CA (Manager)` → the manager
 ## 6. Good to know
 - In the preview, a value outside its range (1–20, 0–10,000 etc.) is an error. When an adjusted result exceeds the range, some people may be clamped to the same value by the upper/lower limit, so check the preview examples.
 - The age item **moves the birth date.** Values other than the chosen items are not changed.
-- Verification level: PC verified (manager CA and current reputation, coach badge, referee CA, international referee and personality were planned → saved → reopened and compared). **There is no game-load verification.**

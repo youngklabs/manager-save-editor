@@ -45,4 +45,3 @@ Without linking, the rest of the editor (values, contracts, transfers, tactics â
 - **Fully close the game app** before applying (swipe it away in recent apps). If it is running, cache cleanup and `.fmf` writes can conflict.
 - **Regen players** use faces the game generates, so replacing a `.fmf` face does not apply to them.
 - Non-standard packs with a different structure are not modified, for safety.
-- Verification level: reading, replacing, deleting and cache cleanup were confirmed in some cases on a phone; not verified on every pack or device.

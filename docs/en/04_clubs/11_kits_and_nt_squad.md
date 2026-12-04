@@ -35,7 +35,6 @@ Tap a color square for a picker: **saturation/brightness area · hue bar · HEX 
 | **Home and away are the same color and hard to tell apart** | Change the away color to a different family |
 | Register kit graphics | Add (after FMF linking, see [Shizuku setup](../00_getting_started/06_shizuku_setup.md)) |
 
-Verification level: color editing verified on PC. Basis: the `fmm27_club_kit_colors` analysis. Comparison against the game screen was done only in part.
 
 ## 2. National team: Squad swap · Staff assignment
 National team details have **Squad swap** in place of Finances · Dynamics · Transfers · Board.
@@ -69,6 +68,3 @@ The national team Squad tab shows the senior, U21, and U19 teams of the same cou
 |---|---|
 | **Call up your ace just before the World Cup** | Squad swap › an empty slot or a weak player's slot › pick a same-nationality ace |
 | Replace the national team manager | Staff assignment › manager slot |
-
-## 3. Verification level
-Verified on PC. Whether national team squad changes are exactly the same as the game's call-up rules has not been checked.

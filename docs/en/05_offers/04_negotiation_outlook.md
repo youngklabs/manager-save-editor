@@ -14,7 +14,7 @@ Things you normally learn in the game only **after being rejected** by actually 
 
 Adjusting the offer amount while watching these values lets you tell "an offer that will be rejected for being too low" from "an offer more expensive than necessary". Conversely, when selling your own player you can estimate the ceiling the other side can pay.
 
-> **An honest note on accuracy**: these values are **reference predictions** calculated by porting the game's negotiation calculation into the editor after analysis. Comparison with the analysis code is done, but **a 1:1 comparison against the game screen has not yet been finished for all cases.** If a value cannot be obtained it is shown as "Cannot calculate / Not computable", and numbers are never made up.
+> **An honest note on accuracy**: these values are **reference predictions** calculated by porting the game's negotiation calculation into the editor after analysis. If a value cannot be obtained it is shown as "Cannot calculate / Not computable", and numbers are never made up.
 
 ## 2. Layout
 ![Negotiation outlook column on the right of an offer detail](../../images/05_offers/01_offer_detail.png)

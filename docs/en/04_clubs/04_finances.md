@@ -47,6 +47,3 @@ There are three cards. Amounts are shown in the currency and wage period from Se
 ## 6. Good to know
 - Even if you raise the budget a lot, **other values (club balance, regulated spending) are not adjusted automatically.** If regulated spending exceeds the limit the game may restrict transfers, so check both values together.
 - This season's profit and loss and the regulation record of the last 4 seasons are neither shown nor edited because their meaning is not yet confirmed.
-
-## 7. Verification level
-Editing Transfer budget and Spending limit is verified on PC (re-parse). The effect of these values on in-game transfer behavior has not been checked on a device for every case.

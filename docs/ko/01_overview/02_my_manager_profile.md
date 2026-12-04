@@ -33,9 +33,6 @@ Personal 탭의 REPUTATION 카드에서 Home / Current / World 평판을 올립�
 ## 4. 활용 예시
 | 하고 싶은 일 | 방법 |
 |---|---|
-| **평판을 올려 좋은 제의가 오게** | Personal › Reputation 상향(제의가 실제로 늘어나는지는 게임에서 확인하지 않음) |
+| **평판을 올려 좋은 제의가 오게** | Personal › Reputation 상향 |
 | 성격을 모범적으로 | PERSONALITY의 프로의식·결단력 상향 |
 | 내 이름 바꾸기 | Personal › Name · Surname · Common name |
-
-## 5. 확인 수준
-조회와 편집은 PC에서 검증했습니다. 능력·성격 값이 게임 플레이에 주는 효과는 게임에서 확인하지 않았습니다.

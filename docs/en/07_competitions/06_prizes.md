@@ -26,10 +26,3 @@ The first three cards in the table were confirmed on the Premier League screen; 
 | **A bigger title prize** | Raise Position 1 in POSITION PRIZE MONEY |
 | **Help lower clubs' finances** | Raise the lower Positions and Base season TV revenue |
 | Rescue relegated clubs | Raise Parachute payment |
-
-## 4. Verification level and limits (important)
-- Verified on PC. **Whether the actual in-game payout changes has not been checked.**
-- A season in progress uses a **compressed copy** inside the save, so editing only the table **may not apply to the current season.** The converted TV amount is matched at the same ratio as an estimate.
-- Some leagues pay prizes through **dedicated calculation code**, so editing here may not apply to them.
-- The match-TV item (`MtTv`) is **excluded** because no code that reads it was found.
-- Not every prize item of every competition has been fully interpreted (interpretation is ongoing).

@@ -64,6 +64,3 @@ Referees have no contract. Club and national team are `Free agent`, dates are `-
 | **Renew** a coach | Set Contract expiry to a date 3 years ahead, and raise Weekly if needed |
 | Clean up staff with a **wage of 0** | Enter Weekly and Contract expiry **together** |
 | Make a staff member with an expired contract behave like a free agent | Put the expiry in the past (the contract may be treated as expired when the game advances) |
-
-## 6. Verification level
-Viewing and editing the wage and expiry date are verified on PC. Staff moves and national-team assignment follow the verification level of the club documents. Check case by case whether values hold in the game.

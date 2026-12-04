@@ -74,6 +74,3 @@ The nation's clubs table (Club · Type · League · Reputation · Players · Sta
 ![Nation competitions tab](../../images/06_nations/pc_nation_comps.png)
 
 A table of competitions belonging to the nation (Competition · Kind · Clubs in this nation). With none, it says `No competitions`.
-
-## 8. Verification level
-Display and FIFA ranking point editing were verified on PC. The effect of the ranking on national-team selection or draws in the game has not been checked.

@@ -61,6 +61,3 @@ A progress display runs (`Reading the save` → `Writing names` → `Saving to t
 | Keep names I edited | Keep Skip names that were already changed on (default) |
 | Real competition names too | Link graphics, then turn on Competition |
 | English real names | Language **English** |
-
-## 8. Verification level
-Applying to clubs, stadiums and people, and writing `changes.txt`, were tried on a phone. **The game sometimes reverts competition and award names** (including Milan and Inter), and the transliteration accuracy of the dictionary is not 100%. Not verified on every device or game version.

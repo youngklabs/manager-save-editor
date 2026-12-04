@@ -98,6 +98,3 @@ Switching to `Sign a player` turns the column 1 list into **Free agents · other
 | Extend contracts for the whole team | Squad › Extend contracts |
 | Strengthen the coaching staff | Staff moves › pick a free-agent coach › assign a slot |
 | Replace the manager | Staff moves › Role Manager, assign a slot (the current manager is dismissed) |
-
-## 5. Verification level
-Transfers, loans, releases, and staff assignment are verified on PC, and some have a game-load check (free-agent release, staff assignment load). Check case by case whether loan and signing terms are exactly the same as the in-game transfer system.

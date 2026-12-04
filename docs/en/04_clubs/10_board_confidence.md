@@ -14,7 +14,6 @@ Two cards.
 | **Board rating (−20 to 20)** | `[− 0 +]` | The value with which the board rates the manager. **−20 to 20**. Stored in one slot of the finance record |
 
 - It exists for AI clubs as well as your own club. There is no explanatory note.
-- A higher value is used to mean higher confidence in the manager, but in-game effects such as dismissal criteria have not been checked.
 
 ### BOARD REQUESTS (n) — my club only
 ![Edit board requests](../../images/04_clubs/pc_club_board_edit.png)
@@ -39,6 +38,3 @@ One row is one request (picture: `Expand stadium`, `Improve training facilities`
 | Make a facilities request look **accepted by the board** | Add a request row and change its status |
 | Clean up piled-up requests | Remove with ✕ on the row |
 | Many clubs' ratings at once | [Club bulk edit](01_search_filter_bulk.md) `Board's manager rating` |
-
-## 3. Verification level
-Verified on PC. The in-game result of each request type, and whether resignation requests are supported, have not been checked.

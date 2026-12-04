@@ -62,4 +62,3 @@ Game screens truncate long names. A full name can be cut like `케빈 더 브라
 - It is a **bulk patch** of tens of thousands of names. **Back up the original `.fms` before running.**
 - The menu is hidden in the English UI. Switch to Korean temporarily to use it.
 - Conversion follows a **dictionary and rules**, and not every name is exact (names missing from the dictionary are made by pronunciation rules and may contain errors).
-- Verification level: method choice, options and restore were tried on PC and phone, and Korean names showing in the game was confirmed. Errors in rule-based conversion can remain.

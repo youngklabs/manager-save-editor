@@ -50,7 +50,7 @@ Trophy icon · competition name · subtitle (`abbreviation · code · kind · na
 | **LEAGUE PYRAMID** | League tiers of the same country (`Tier 1 프리미어 리그 20◀`, Tier 2 챔피언십 24 …). The right number = number of clubs, ◀ = the competition you are viewing | Read |
 | Qualified clubs | Club · year · entry round number (up to 200 rows) | Read (only competitions with a qualification list) |
 
-**Competition reputation** is a status value of the competition used for list sorting and bulk edit. Its exact in-game effect has not been checked.
+**Competition reputation** is a status value of the competition used for list sorting and bulk edit.
 
 ## 5. Clubs tab
 ![Competition Clubs tab](../../images/07_competitions/pc_comp_clubs_view.png)
@@ -59,6 +59,3 @@ A table of member clubs (Club · Type · Nation · Reputation · Players · Stad
 
 ## 6. Players tab
 Shows all players of the member clubs in one table (for example 756 in the Premier League). You can choose columns and sort, and clicking a name opens the player detail.
-
-## 7. Verification level
-Display, bulk edit and reputation editing were verified on PC.

@@ -61,6 +61,3 @@
 | 내가 고친 이름 유지 | Skip names that were already changed 켬(기본) |
 | 대회 이름도 실명화 | Graphics link 연동 후 Competition 켬 |
 | 영어 실명으로 | Language **English** |
-
-## 8. 확인 수준
-구단·경기장·인물 적용과 `changes.txt` 기록은 폰에서 시험했습니다. **게임이 대회·수상 이름을 되돌리는 경우가 있으며**(밀란·인테르 포함), 사전 음역의 정확도는 100%가 아닙니다. 모든 기종·게임 버전에서 검증한 것은 아닙니다.

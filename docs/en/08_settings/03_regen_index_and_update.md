@@ -36,7 +36,6 @@ In app versions with a work folder, Settings shows a **Career data files › Res
 ## 5. App updates
 - The Google Play version shows an immediate-update prompt **on the start screen** when a new version exists (only when there are no changes).
 - Cancelling that prompt can close the app. If the update check fails, it is ignored silently.
-- Verification level: the Google Play immediate update was confirmed in code and build; **it was not verified on Play itself.**
 
 ## 6. Contact
 Mail the **Contact** in ABOUT, or open the website with the **Manager Save Editor website** link on the right.

@@ -31,6 +31,3 @@ Several competitions of a nation (league, cups, lower leagues) **share part of t
 | Make permit review easier | Permit, contract & FFP › Assessment type / Review period |
 
 > **Scope warning**: national rules apply to **several competitions of that nation at once.** If you want to change only one competition, first check in the competition screen whether it is a "competition that uses the shared rules" from its note.
-
-## 4. Verification level
-Verified on PC (re-parsing confirmed that the same value is read whichever of competition or nation you edit). **The in-game effect has not been verified yet.** Rules and prizes mix interpreted and not-yet-interpreted items, so also see the verification level in the [competition rules pages](../07_competitions/04_rules_match_discipline_transfer.md).

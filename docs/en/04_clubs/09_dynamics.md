@@ -39,6 +39,3 @@ Three rows: **TEAM LEADERS · INFLUENTIAL PLAYERS · OTHER**. Operation is the s
 | Improve links between players in conflict | Relations › link score `+`, or `Make shown links good or better` |
 | **A veteran mentor for a prospect** | Mentoring › Add mentoring › choose mentor and mentee |
 | Designate a team leader | Hierarchy › move to Team leaders |
-
-## 6. Verification level
-Verified on PC (the structure is REA-based). Whether the game keeps the edits as they are has not been checked.

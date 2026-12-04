@@ -52,4 +52,4 @@ The **Graphics analysis / Graphics packs found** area analyzes the `.fmf` files 
 Restarting the phone **stops Shizuku.** Connect to Wi-Fi and just tap **Start** in the Shizuku app; you do not need to pair or allow the editor again. Once started, Shizuku keeps working even if you turn Wireless debugging off, but if you switch to a different Wi-Fi network you may need to turn Wireless debugging on again.
 
 ## 7. Troubleshooting
-See "Graphics linked does not turn on" in the [FAQ](../10_faq/01_common_errors.md). Verification level: a procedure used on a real phone for linking, reading, replacing and deleting; screen wording differs by device.
+See "Graphics linked does not turn on" in the [FAQ](../10_faq/01_common_errors.md).

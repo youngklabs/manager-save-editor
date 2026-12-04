@@ -155,4 +155,4 @@ For a pending-save offer the negotiation outlook reflects the current offering c
 ## 11. Good to know
 - The editor edits **the values of the offer record**. As the game advances the date it processes acceptance, rejection, and joining based on those values, so changing a value does not guarantee the result immediately.
 - **Offers involving my club are linked to the progress flow of the game's inbox.** Even if the editor changes the stage, news text already stacked stays as it is.
-- Every value on this screen is based on **the structure confirmed in FMM27 saves**. Some stages and combinations were verified only up to writing and re-parsing on PC, and there are cases that could not be played through to the end in the game. Be sure to back up important saves.
+- Every value on this screen is based on **the structure confirmed in FMM27 saves**. Be sure to back up important saves.

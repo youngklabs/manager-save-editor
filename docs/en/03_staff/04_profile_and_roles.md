@@ -51,10 +51,3 @@ Rules and limits:
 | **Use a manager as a coach too** | Personal › role card **Add coach** |
 | Turn an unused medical staff member into a **manager candidate** | **Change to manager** (only when they hold no post) |
 | Give a coach a **scout's eye** | **Add scout** |
-
-## 4. Verification level
-| Feature | Status |
-|---|---|
-| Personal info and reputation editing | Verified on PC |
-| Role conversion (add/remove coach, medical staff ↔ manager) | Verified on PC |
-| Adding a scout | On a phone, the **edited save loaded in the game** and the staff profile role showed "Scout" (coach case). **Removal is not verified** |

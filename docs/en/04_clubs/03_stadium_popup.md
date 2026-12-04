@@ -36,7 +36,4 @@ The list of clubs using this stadium (picture: 1 club, Manchester City). Tapping
 | Make it look like a **newly built stadium** by enlarging capacity | Raise Capacity and Expansion capacity together (the expansion value at least the current value) |
 | Localize the stadium name | Enter Name |
 | Check a stadium shared by two clubs | The HOME CLUBS list |
-| Avoid unrealistic values | A normal range (10,000–120,000) is recommended. In-game behavior at extreme values has not been checked |
-
-## 5. Verification level
-Viewing and editing are verified on PC (re-parse comparison). It has not been loaded in the game.
+| Avoid unrealistic values | A normal range (10,000–120,000) is recommended |

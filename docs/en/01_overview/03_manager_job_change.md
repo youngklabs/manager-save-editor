@@ -48,6 +48,3 @@ Import the edited file and load the **newly created slot** ([Import](../00_getti
 - The **existing manager** of the club I take becomes unemployed.
 - My own manager is excluded from the People choice of the ordinary Staff moves screen. **My job is changed only with this button.**
 - Contract values such as wage and expiry are edited separately on the [Contract tab](../03_staff/05_contract_transfer_nt.md).
-
-## 6. Verification level
-This feature was built after analyzing why saves failed to load, and **some transitions were loaded in the game on a phone.** Not every combination (for example every dual-post case) was verified in the game.

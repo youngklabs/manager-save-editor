@@ -94,7 +94,7 @@ It is **all succeed or none applied**. It is checked again just before applying,
 
 ## 8. Things to watch
 - **Back up before saving** is recommended (apply = save, no undo). If you need to preserve the original, first follow the editor's [Save and backup](../00_getting_started/04_save_and_backup.md) guide.
-- In the actual re-parse verification on the sample save (re-reading after applying and comparing values) 0 mismatches were found, but **no case of a bulk-edited file loaded in the game is on record yet.** At first, try it on a small target (shortlist).
+- At first, try it on a small target (shortlist).
 - The **physical increase** of the growth quick buttons is **approximate**. It may differ from the result when the game actually grows the player.
 - There is **no deletion of past injury history** (the save has no per-injury history). Only clearing the current injury is supported.
 - Offers [bulk edit](../05_offers/05_bulk_offer_edit.md) uses an "apply then Save" method, so **it behaves differently.** Do not mix them up.

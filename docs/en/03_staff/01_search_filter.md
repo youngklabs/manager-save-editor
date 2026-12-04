@@ -83,6 +83,3 @@ Typing in **Search staff** at the top left filters instantly by partial match of
 ## 6. Features that continue from the list
 - [Staff bulk edit](02_bulk_edit.md): edit the whole current list at once.
 - Seating a new staff member at a club is done in [Club › Transfer tab](../04_clubs/06_squad_and_staff.md).
-
-## 7. Verification level
-List, filters and column settings were verified on PC, and some screens (club/national-team logos, flags) were also checked on a phone. These are display features, not subject to game verification.

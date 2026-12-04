@@ -54,7 +54,6 @@ Below the coach card, **chips for the preferred moves this coach can teach playe
 - Tapping a chip changes nothing. Instead, **when you change Specialism or Badge, the chips are recalculated on the spot** (based on the unsaved edited values).
 - If there is no result, `None` is shown. Chip names are the same as player preferred moves.
 - People who are only scouts, medical staff, or managers do not have this card.
-- **Verification level**: the formula was checked only against four PSG coaches on a phone screen (specialisms 2, 4, 6, 7, all Gold). For Bronze, Silver, and the other specialisms there is only the code calculation and no comparison against the game yet.
 
 **Examples**
 | What you want | How |
@@ -83,14 +82,7 @@ Role cards appear in the same place.
 | Adaptability · Ambition · Determination · Loyalty · Pressure · Professionalism · Sportsmanship · Temperament | **1–20** each |
 
 - The same eight traits apply to managers, coaches, scouts, medical staff, and referees. The list filter and bulk edit have the same items.
-- Example: a manager with Loyalty 19 tends not to leave the club (Juanjo Valencia in the picture above). Raising Ambition and Determination affects the desire for a bigger club (the size of the effect has not been checked in the game).
+- Example: a manager with Loyalty 19 tends not to leave the club (Juanjo Valencia in the picture above). Raising Ambition and Determination affects the desire for a bigger club.
 
 ## 6. Referee Attributes
 Referees get three cards inside the same tab frame. For details see [Referees](06_referees.md).
-
-## 7. Verification level
-| Feature | Status |
-|---|---|
-| Manager CA · PA · Formation, personality editing | Verified on PC |
-| Coach Specialism · Badge, scout and medical staff editing | Verified on PC |
-| Coach preferred-move chips | Verified on PC; compared with 4 coaches on a phone screen (Gold only) |

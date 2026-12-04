@@ -38,10 +38,9 @@
 1. If you made big changes (job change, club swap, bulk edit) in one go, **split them up** and retry.
 2. Check you did not set **CA > PA** or exceed ranges (the exact effect of the CA/PA rule is not confirmed, so keep CA ≤ PA to be safe).
 3. Go back to your backup and apply the changes in smaller pieces.
-- The editor runs automatic checks, but **loading in the game cannot be verified automatically**; see the "Verification level" at the bottom of each feature page ([Step 4](../00_getting_started/04_save_and_backup.md)).
 
 ### Q8. I changed a value but nothing happens in the game
-- Many features of this app were verified on PC only and their in-game effect was not checked (see "Verification level" at the bottom of each page). The game may recompute the value (for example attribute total → CA recalculation) or may not read that field.
+- The game may recompute the value (for example attribute total → CA recalculation) or may not read that field.
 - Competition rules and prizes of a season in progress use a separate **current-season copy**, so editing only the table may not affect this season ([Prize money](../07_competitions/06_prizes.md)).
 
 ### Q9. The game reverts competition and club names

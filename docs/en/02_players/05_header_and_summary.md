@@ -67,7 +67,7 @@ A small chip attached with a divider line **under the Physical column**. It show
 - For Difficult and Will refuse, one more **blocking reason** that the main phrase has not already stated is attached.
 - When refused because of transfer restrictions or special club conditions, only the main phrase appears with no supporting phrase.
 
-> **An honest note on accuracy**: this chip is **a reference estimate the editor calculates, not a value stored in the save.** The game's verdict branches were analyzed and ported, but some inputs such as the transferable amount, club appeal, and player value are obtained from the save as **approximations**. **It has not been verified 1:1 against actual acceptance or refusal when an offer is really made in the game.** Use it only as "roughly this mood", and for a precise negotiation judgment read it together with the values in [Offer negotiation outlook](../05_offers/04_negotiation_outlook.md). It calculates just one player, so it does not slow things down.
+> **An honest note on accuracy**: this chip is **a reference estimate the editor calculates, not a value stored in the save.** The game's verdict branches were analyzed and ported, but some inputs such as the transferable amount, club appeal, and player value are obtained from the save as **approximations**. Use it only as "roughly this mood", and for a precise negotiation judgment read it together with the values in [Offer negotiation outlook](../05_offers/04_negotiation_outlook.md). It calculates just one player, so it does not slow things down.
 
 ## 3. Usage examples
 | Situation | How to use it |

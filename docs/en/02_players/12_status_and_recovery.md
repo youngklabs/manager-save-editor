@@ -99,12 +99,3 @@ In saves that lack the relevant values, the buttons are disabled.
 | **Withdraw a veteran's retirement** | Retiring › **Cancel retirement** |
 | **Create transfer rumors for this player** | Interested clubs › **Add club** |
 | **Fully recover the whole team** | The **Full recovery** quick button in [player bulk edit](04_bulk_edit.md) |
-
-## 10. Verification level
-| Feature | Status |
-|---|---|
-| Clear/add injury | **Verified in the game** (user's game check) |
-| Add complaint (`Transfer wish` etc.) | Game load and display confirmed for a copy with bit 0 added (phone). Other bits and removal not verified |
-| Add suspension (Super Cup · league suspension) | Reflection confirmed on a phone (user's check). For suspension removal and serving, up to load safety |
-| Booking card count | The game screen does not show the card count, so **cannot be verified** (up to the successful load of 2 added copies) |
-| Condition · fatigue · morale, retirement, interested clubs, quick reset | PC verification stage (some implementation confirmed) |
