@@ -130,7 +130,7 @@
 | **Confirmed** | Rejected by bidding club(제안 구단에서 거부) · Selling club reverses · Player reverses confirmation(선수 확정 번복) · Player refuses to join(합류 거부 · 번복 판정) · Just discard |
 
 - **임대**는 선수 관련 사유가 빠지고, **무소속**은 판매 구단 관련 사유가 빠지며, **계약 만료(사전 계약)** 는 판매 구단 번복이 빠집니다.
-- 사유에 따라 게임이 다음 진행일에 처리하는 방식이 다릅니다(게임 코드 분석 기준이며 모든 경우를 게임에서 직접 확인한 것은 아닙니다). 예) **Player refuses to join**는 게임이 "번복 판정"을 돌려 거래가 다시 이어질 수도 있고, **Player reverses confirmation**은 곧바로 선수 거부 확정으로 끝납니다. 확실히 끝내고 싶다면 **Just discard** 또는 **Selling club rejects**류의 사유를 고르세요.
+- 예) **Player refuses to join**는 게임이 "번복 판정"을 돌려 거래가 다시 이어질 수도 있고, **Player reverses confirmation**은 곧바로 선수 거부 확정으로 끝납니다. 확실히 끝내고 싶다면 **Just discard** 또는 **Selling club rejects**류의 사유를 고르세요.
 
 ## 9. 저장 대기 제안의 상세
 새로 추가한 제안(저장 전)은 같은 화면이지만 머리에 **Pending save**가 표시되고, 아래 두 버튼이 있습니다.

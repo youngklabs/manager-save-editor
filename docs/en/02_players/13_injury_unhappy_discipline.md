@@ -21,7 +21,7 @@
 | Item | Description |
 |---|---|
 | **Body part** | The body part list. The picture above is `Foot / Ankle` |
-| **Kind** | The injury kind belonging to the chosen body part. The picture above is `twisted ankle`. There are about 83 kinds, and the names are estimated translations |
+| **Kind** | The injury kind belonging to the chosen body part. The picture above is `twisted ankle`. There are about 83 kinds, and the names are translations |
 | **Start date** | Injury start date. The default is the game's current date (picture: 2026-08-22). Change it with the calendar icon |
 | **Total days out** | Total days out. Adjust with `[− 15 +]` |
 | Note line | Shows the default days out for this kind and a **deviation of up to +25 days** (picture: default 15 days) |

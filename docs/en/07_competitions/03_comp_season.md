@@ -12,7 +12,7 @@ This tab has nothing to edit. It is for **checking** how the competition's seaso
 |---|---|
 | **Season format** | Number of teams · rounds · season span (first to last day of the schedule) · match times |
 | **Upcoming fixtures** | Up to 20 upcoming matches (date · home · away) |
-| **Past fixtures** | Pairings of up to 20 past matches. **Scores are not shown** (the score location has not been decoded) |
+| **Past fixtures** | Pairings of up to 20 past matches. **Scores are not shown** |
 | **Current standings** | Position · club · played · won · drawn · lost · goals for · against · points |
 
 ## 2. When it shows

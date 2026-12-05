@@ -68,7 +68,6 @@ Left picture: passing focus · type (direction and length of yellow arrows) · g
 ## 5. How team instructions are stored
 - Items like mentality, passing style, and pressing are **mutually exclusive groups**, so only one inside a group is on.
 - For individual player instructions, the only item you change on the game screen is **goalkeeper distribution**, so that is the only one edited.
-- Saved tactic slots (several stored tactics) are not decoded and not supported.
 - The team instruction display for AI clubs is the game's calculation formula ported (matched against the original machine code; the squad-strength input was not compared).
 
 ## 6. Usage examples

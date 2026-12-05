@@ -16,11 +16,10 @@
 | **ABILITY (CA · PA · REPUTATION)** | Current ability (CA) · Potential ability (PA) · Reputation (0–10,000) | `[− 80 +]`, 평판은 0~10,000 |
 | **ATTRIBUTES (1–20)** | Allowing Flow · Discipline · Important Matches · Pressure · Refereeing · Running The Line | 각 1~20 |
 | **PERSONALITY** | 성격 8종 | 각 1~20 (감독·코치와 같은 항목) |
-| **INTERNATIONAL · GRADE** | 국제 심판 표시(추정) · 등급(추정) | 예/아니오 · 코드 6종 |
+| **INTERNATIONAL · GRADE** | 국제 심판 표시 · 등급 | 예/아니오 · 코드 6종 |
 | **COMPETITIONS OFFICIATED** | 담당 대회 | **읽기 전용** 목록(그림: Novira 컵 남부) |
 
 - 심판의 **CA·PA·평판은 감독의 CA·PA·평판과 별개 값**입니다. 평판 범위도 심판은 0~10,000입니다.
-- 능력치 6종의 이름은 게임 문구에 근거한 번역이며 일부는 추정입니다. 국제 심판 표시와 등급의 정확한 의미는 확정하지 못해 표에 `(추정)`이 붙습니다.
 - 심판의 **담당 대회**는 보기만 하고 바꿀 수 없습니다.
 
 ## 3. 다른 탭
@@ -41,4 +40,4 @@
 | 특정 국가의 심판만 보기 | 필터 `Role` 포함 `Referee` + `Nationality` 같음 `원하는 나라` |
 
 ## 5. 내부 구조 (참고)
-심판 레코드는 선수·일반 스탭 레코드와 **분리된 별도 표**에 있어 서로 덮어쓰지 않습니다. 심판 번호는 선수 · 스탭 번호와 다른 값이며, 심판 목록 이름은 추정 연결이 섞여 있습니다.
+심판 레코드는 선수·일반 스탭 레코드와 **분리된 별도 표**에 있어 서로 덮어쓰지 않습니다.

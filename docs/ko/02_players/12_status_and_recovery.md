@@ -39,7 +39,7 @@
 
 | 행 | 설명 |
 |---|---|
-| **Injury type** | 부상 종류(예: damaged shoulder, sprained ankle). 약 83종. 이름표는 추정 |
+| **Injury type** | 부상 종류(예: damaged shoulder, sprained ankle). 약 83종 |
 | **Body part** | 부위 |
 | **Start date** | 시작일 |
 | **Total days out** | 총 결장일(예: 27 day(s)) |
@@ -50,13 +50,11 @@
 
 - "재활 중에는 체력이 최대 90%로 제한됩니다" 안내가 붙고, 이때 `Game status text`가 "Unfit" 등으로 나타납니다.
 - 과거 부상이 있을 때만 "최근 부상 종류" 행이 추가로 보입니다.
-- **부상 중 CA 하락**은 의미를 확정하지 못해 표시·편집하지 않습니다.
 
 ## 4. COMPLAINTS (불만)
 - 불만이 없으면 `Complaint flags  None`과 **Add complaint** 버튼.
-- 불만이 있으면 **불만 항목별 이름 행**(예: "Mindful of media/fans  On  [Cleared]")이 나타납니다. 이름이 있는 항목은 행마다 **Cleared(해소)** 버튼이 있고, 이름이 아직 해독되지 않은 항목은 `Complaint bit #번호  On (read-only)`로 읽기 전용입니다.
+- 불만이 있으면 **불만 항목별 이름 행**(예: "Mindful of media/fans  On  [Cleared]")이 나타납니다.
 - 아래 **Clear complaints**(모두 해소)와 **Add complaint**가 있습니다. 계약이 없는 선수는 **Add complaint**가 비활성입니다.
-- 이름은 게임 문구에 기반한 설명이며(43종), 일부는 추정이 섞여 있습니다.
 
 ![불만이 있는 선수](../../images/02_players/pc_status_unhappy.png)
 

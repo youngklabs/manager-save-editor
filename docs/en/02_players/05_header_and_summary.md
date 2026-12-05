@@ -1,7 +1,7 @@
 # How to Read the Player Detail Header Area (the Fixed Screen)
 
 > **Where**: **Players** › click a player row → the very top of the screen  
-> **Supported versions**: FMM26 / FMM27 (the our-team transfer outlook chip is a calculated value; be sure to read the accuracy note below)
+> **Supported versions**: FMM26 / FMM27
 
 ## 1. What this area is
 The player detail has 8 tabs (Attributes · Personal · Contract · Career · Positions & Preferred Moves · Status · Relations · Rating). This **header area stays fixed at the top as you move between tabs**. Whatever you edit in whichever tab, you can see right at the top how the player's current appearance (CA/PA, attribute summary, positions) changed.
@@ -66,8 +66,6 @@ A small chip attached with a divider line **under the Physical column**. It show
 - For Likely to accept, a helpful circumstance (plenty of playing time at our team / a move to a bigger club / contract expiry near) is attached first, and if there is none, one caution (an ongoing loan or agreement / heavy competition for a place at our team / lower level than the competition the player played in / fee burden / the player's club has higher standing) is attached.
 - For Difficult and Will refuse, one more **blocking reason** that the main phrase has not already stated is attached.
 - When refused because of transfer restrictions or special club conditions, only the main phrase appears with no supporting phrase.
-
-> **An honest note on accuracy**: this chip is **a reference estimate the editor calculates, not a value stored in the save.** The game's verdict branches were analyzed and ported, but some inputs such as the transferable amount, club appeal, and player value are obtained from the save as **approximations**. Use it only as "roughly this mood", and for a precise negotiation judgment read it together with the values in [Offer negotiation outlook](../05_offers/04_negotiation_outlook.md). It calculates just one player, so it does not slow things down.
 
 ## 3. Usage examples
 | Situation | How to use it |

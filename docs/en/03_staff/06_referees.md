@@ -16,11 +16,10 @@ The header has a neutral-color band, a `[Referee]` chip, and **CA · PA boxes** 
 | **ABILITY (CA · PA · REPUTATION)** | Current ability (CA) · Potential ability (PA) · Reputation (0–10,000) | `[− 80 +]`; reputation 0–10,000 |
 | **ATTRIBUTES (1–20)** | Allowing Flow · Discipline · Important Matches · Pressure · Refereeing · Running The Line | 1–20 each |
 | **PERSONALITY** | 8 personality traits | 1–20 each (same items as managers and coaches) |
-| **INTERNATIONAL · GRADE** | International referee flag (estimated) · Grade (estimated) | Yes/No · 6 codes |
+| **INTERNATIONAL · GRADE** | International referee flag · Grade | Yes/No · 6 codes |
 | **COMPETITIONS OFFICIATED** | Assigned competitions | **Read-only** list (picture: Novira Cup South) |
 
 - A referee's **CA, PA, and reputation are separate from a manager's CA, PA, and reputation**. A referee's reputation range is also 0–10,000.
-- The names of the six attributes are translations based on in-game wording and some are estimates. The exact meaning of the international flag and the grade is not confirmed, so the table marks them `(estimated)`.
 - A referee's **assigned competitions** can be viewed but not changed.
 
 ## 3. Other tabs
@@ -41,4 +40,4 @@ In the [role card](04_profile_and_roles.md) a referee shows only a single `Refer
 | See only referees from one country | Filter `Role` contains `Referee` + `Nationality` is `the country you want` |
 
 ## 5. Internal structure (reference)
-Referee records live in a **separate table** from player and regular staff records, so they never overwrite each other. A referee number is a different value from player and staff numbers, and the names in the referee list contain some estimated links.
+Referee records live in a **separate table** from player and regular staff records, so they never overwrite each other. A referee number is a different value from player and staff numbers.

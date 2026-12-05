@@ -44,7 +44,7 @@ Turn on the **Max growth** button in the header area to **preview only the resul
 - Below it a green note line: "Predicted result if the player develops ideally from their current age · Rating 94.0 → 96.3" — the **predicted rating change** if they grow ideally from the current age.
 - Turn it off to return to the original values. **This preview does not change the save.** To actually reflect it, use the ENGINE GROWTH buttons.
 
-## 4. Good to know and limits
-- **The growth amount of physical attributes is approximate.** The game's internal physical growth speed is not fully reproduced, so it is calculated with correction coefficients fitted to measured values, which is why the card carries a note. The technical and mental side is implemented close to the game's rules.
+## 4. Good to know
+- The technical and mental side is implemented close to the game's rules.
 - The growth buttons are **in the direction of raising CA** (no decrease function). To lower CA, edit the CA box directly or use bulk edit.
 - The **Growth +5/+10/+20/Full potential** quick buttons in bulk edit apply the same rules as this card to **the whole list** ([Bulk edit](04_bulk_edit.md)). Note, though, that bulk edit saves immediately when applied.

@@ -36,7 +36,6 @@
 
 ### Q7. The game will not open the edited save / shows an error
 1. If you made big changes (job change, club swap, bulk edit) in one go, **split them up** and retry.
-2. Check you did not set **CA > PA** or exceed ranges (the exact effect of the CA/PA rule is not confirmed, so keep CA ≤ PA to be safe).
 3. Go back to your backup and apply the changes in smaller pieces.
 
 ### Q8. I changed a value but nothing happens in the game

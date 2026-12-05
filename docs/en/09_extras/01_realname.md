@@ -33,7 +33,7 @@ It replaces **fictional names** (for example `Casciavit Milano`) of clubs, peopl
 
 ## 5. Walkthrough
 ### Step 1. Back up
-**Running this applies directly to the save file.** Copy the original `.fms` first. The window warns that names transliterated by rules may be less accurate.
+**Running this applies directly to the save file.** Copy the original `.fms` first.
 
 ### Step 2. Open → choose targets and options → Preview
 **Settings › ADD-ONS › Real names › Open**. Decide the target toggles and check the names that will change in **Preview**. Changing an option recalculates the preview (a few seconds).

@@ -31,7 +31,7 @@ There are three cards. Amounts are shown in the currency and wage period from Se
 | Item | Editable | Description |
 |---|---|---|
 | **Spending limit** | Edit | Regulation limit (picture: 65,656,500,000) |
-| **Current rule spending** | Read-only | Current regulated spending (picture: −₩661.4B). **Its meaning is not fully confirmed** |
+| **Current rule spending** | Read-only | Current regulated spending (picture: −₩661.4B). |
 | **Remaining limit** | Read-only | Remaining limit |
 | **Rule status** | Read-only | Regulation status (picture: `Fully compliant`) |
 | **Revenue share** | Select | Revenue reflection rate `50%` / `100%` |

@@ -15,15 +15,15 @@ See the player's **per-season appearances and goals and fee history** in a table
 | **Season** | Season (e.g. 2022) |
 | **Club** | The club (club logo + name). `No club info` if there is no club information |
 | **Apps** | Appearances |
-| **Goals** | Goals. **For goalkeepers this column becomes "Goals conceded (estimated)"** |
-| **Assists `guess`** | Assists — the meaning of the stored field is **estimated**, so a `guess` tag |
-| **Red cards `guess`** / **Yellow cards `guess`** | Red cards / yellow cards (estimated) |
-| **Rating `guess`** | Rating (estimated, `—` if none) |
+| **Goals** | Goals. **For goalkeepers this column becomes "Goals conceded"** |
+| **Assists** | Assists |
+| **Red cards** / **Yellow cards** | Red cards / yellow cards |
+| **Rating** | Rating |
 | **Fee** | Transfer fee. `No move` if no transfer, otherwise the amount (in the picture above row 4 ₩163.2M, row 11 ₩95.67B, etc.) |
 | Icons on the right | ✎ edit · **+** add a row below · **×** delete · ↶ undo (changed rows only) |
 
 - Tap a column title to sort.
-- **Columns with a "guess" tag** mean the value's meaning is not fully confirmed. When you edit such a column, check how it looks in the game.
+- When you edit such a column, check how it looks in the game.
 
 ## 3. Editing, adding, and deleting rows
 1. **✎**: edit boxes unfold under that row (season · club · appearances · goals · fee, etc.). When you change a value it is reflected in the table right away and **piles up on the change list**.

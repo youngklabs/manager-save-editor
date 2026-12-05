@@ -73,7 +73,6 @@
 ![임대 영입](../../images/04_clubs/pc_club_transfer_loanin.png)
 - **Loan in**: **Parent club**(원 소속) · **Borrowing club**(이 구단) · Loan start · Loan end · **Wage share (this club)** %(급여 부담) · `Stays with the parent club`.
 - 이 구단 선수단이 가득(40명)이면 `The squad is full` 경고가 뜨고 **Add to changes**가 비활성입니다. 한 명을 먼저 내보내세요.
-- 임대 슬롯 한계 안내가 나올 수 있습니다.
 
 ## 3-2. Staff moves (스탭 이적)
 ![스탭 이적](../../images/04_clubs/pc_club_transfer_staff.png)

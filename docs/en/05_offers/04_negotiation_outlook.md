@@ -14,7 +14,6 @@ Things you normally learn in the game only **after being rejected** by actually 
 
 Adjusting the offer amount while watching these values lets you tell "an offer that will be rejected for being too low" from "an offer more expensive than necessary". Conversely, when selling your own player you can estimate the ceiling the other side can pay.
 
-> **An honest note on accuracy**: these values are **reference predictions** calculated by porting the game's negotiation calculation into the editor after analysis. If a value cannot be obtained it is shown as "Cannot calculate / Not computable", and numbers are never made up.
 
 ## 2. Layout
 ![Negotiation outlook column on the right of an offer detail](../../images/05_offers/01_offer_detail.png)
@@ -93,6 +92,5 @@ Press the **Competing bidders (N)** button to see a table of **other offers in p
 
 ## 5. Good to know
 - It is **read-only**. You cannot edit values in this column directly; if you edit column 1 (offer terms) or column 2 (player contract), **the result is recalculated immediately**.
-- Some inputs, such as the selling club's reputation, club finances, and market valuation, are **obtained as approximations** from the save, so they **may differ** from game screen values. Treat them as "roughly this level".
 - A **pre-arranged transfer** in the starting save (a confirmed offer the game already agreed) was agreed regardless of this calculation, so it does not show a "passes" mark.
 - For squad limits (e.g. 40/40) there is no confirmed rule, so only the head count is shown.

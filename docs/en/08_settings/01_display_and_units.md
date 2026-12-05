@@ -68,7 +68,7 @@ Decides in which currency and period money (wages, transfer fees, budgets, prize
 | **1~20** (default) | **Internal values** such as personality (adaptability, ambition) are converted to the game's `1~20` scale for display and input |
 | **Stored value (−128–127)** | Shows and takes the **raw integer** stored in the save |
 
-Ordinary technical, physical and mental attributes appear on the game-style `1~20` scale regardless of this setting. Use this setting when you want to see **internal-value items** whose conversion to the game is not fully confirmed as raw values.
+Ordinary technical, physical and mental attributes appear on the game-style `1~20` scale regardless of this setting.
 
 ## 3. Examples
 | Goal | Setting |

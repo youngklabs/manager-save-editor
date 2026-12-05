@@ -74,7 +74,6 @@ Role cards appear in the same place.
 ![Medical staff role](../../images/03_staff/pc_staff_medical_role.png)
 
 - For scouts and medical staff, **Aptitude can be chosen directly** (only coaches have it calculated automatically from PA).
-- The concrete meaning of scout ability is only partly decoded (the game's internal tables), so it is not converted to numbers.
 
 ## 5. PERSONALITY — common to all staff
 | Item | Range |

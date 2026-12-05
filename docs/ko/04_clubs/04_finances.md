@@ -31,7 +31,7 @@
 | 항목 | 편집 | 설명 |
 |---|---|---|
 | **Spending limit** | 편집 | 규제 한도(그림: 65,656,500,000) |
-| **Current rule spending** | 읽기 | 현재 규제 지출(그림: −₩661.4B). **의미는 완전히 확정되지 않은 값** |
+| **Current rule spending** | 읽기 | 현재 규제 지출(그림: −₩661.4B). |
 | **Remaining limit** | 읽기 | 잔여 한도 |
 | **Rule status** | 읽기 | 규제 상태(그림: `Fully compliant` = 규정 완전 준수) |
 | **Revenue share** | 선택 | 수익 반영률 `50%` / `100%` |

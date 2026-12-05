@@ -59,4 +59,3 @@ It has a 3-column layout: **column 1 contract identity (CLUB · PERIOD, ON LOAN)
 ## 4. Good to know
 - Wages, release clauses, etc. are **amount input boxes**, so on narrow 1280px-class screens long amounts may look cut off (the value is fine).
 - **Contract start** is read-only.
-- The meaning of some transfer status bits is not fully confirmed.

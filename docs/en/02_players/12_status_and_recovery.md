@@ -39,7 +39,7 @@ It has a 3-column layout: **column 1 CONDITION & MORALE + INJURY / column 2 COMP
 
 | Row | Description |
 |---|---|
-| **Injury type** | Injury type (e.g. damaged shoulder, sprained ankle). About 83 kinds. The labels are estimates |
+| **Injury type** | Injury type (e.g. damaged shoulder, sprained ankle). About 83 kinds |
 | **Body part** | Body part |
 | **Start date** | Start date |
 | **Total days out** | Total days out (e.g. 27 day(s)) |
@@ -50,13 +50,11 @@ It has a 3-column layout: **column 1 CONDITION & MORALE + INJURY / column 2 COMP
 
 - A note "During rehab, stamina is limited to a maximum of 90%" is attached, and `Game status text` then shows "Unfit" etc.
 - A "recent injury type" row is added only when there is a past injury.
-- **CA drop during injury** is neither shown nor edited because its meaning is not confirmed.
 
 ## 4. COMPLAINTS
 - If there is no unhappiness: `Complaint flags  None` and an **Add complaint** button.
-- If there is, **a named row per complaint item** appears (e.g. "Mindful of media/fans  On  [Cleared]"). Items with a name have a **Cleared** button on each row, and items whose name is not yet decoded are read-only as `Complaint bit #number  On (read-only)`.
+- If there is, **a named row per complaint item** appears (e.g. "Mindful of media/fans  On  [Cleared]").
 - Below are **Clear complaints** (clear all) and **Add complaint**. For a player with no contract, **Add complaint** is disabled.
-- The names are descriptions based on game text (43 kinds), and some include estimates.
 
 ![A player with complaints](../../images/02_players/pc_status_unhappy.png)
 

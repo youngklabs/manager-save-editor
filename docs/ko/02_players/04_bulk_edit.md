@@ -37,7 +37,7 @@
 | | **Clear injury** | 현재 부상 해소 |
 | | **Clear complaints** | 불만 해소 |
 | | **Full recovery** | 컨디션·사기·부상·불만 등 회복 관련을 한 번에 (내부 6개 연산, 미리보기에서 항목별 결과 확인) |
-| Growth | **+5 / +10 / +20 / Full potential** | 게임식 성장 모델로 CA를 올리고 능력치를 재분배. 피지컬은 근사값이며 안내문이 붙습니다. |
+| Growth | **+5 / +10 / +20 / Full potential** | 게임식 성장 모델로 CA를 올리고 능력치를 재분배. |
 | Other | **Cancel international retirement** | 대표팀 은퇴 취소 |
 | | **Cancel retirement schedule** | 은퇴 예정 취소 |
 | | **Clear all interested clubs** | 관심 구단 모두 지움 |
@@ -95,6 +95,5 @@
 ## 8. 주의할 점
 - **저장 전 백업**을 권합니다(적용=저장, 되돌리기 없음). 원본 보존이 필요하면 에디터의 [저장·백업](../00_getting_started/04_save_and_backup.md) 안내를 먼저 따르세요.
 - 처음에는 소수 대상(영입명단)으로 시험해 보세요.
-- 성장 빠른 버튼의 **피지컬 증가는 근사**입니다. 게임이 실제로 성장시킨 결과와 다를 수 있습니다.
 - **과거 부상 이력 삭제**는 없습니다(세이브에 건별 이력이 없음). 현재 부상 해소만 지원합니다.
 - 제안(Offers)의 [다중수정](../05_offers/05_bulk_offer_edit.md)은 "적용 후 Save" 방식이라 **동작이 다릅니다.** 헷갈리지 마세요.

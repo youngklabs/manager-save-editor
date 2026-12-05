@@ -28,7 +28,6 @@ Top note: "The number on the right is the relationship level (0–100, favourite
   | Make the player **like our club** to ease negotiation | Add our club to FAVOURED CLUBS, level 80 or higher |
   | Make the player **dislike** a move to a rival club | Add that club to DISLIKED CLUBS |
   | Set up brother players | Add the other player to FAVOURED PEOPLE → type Relative, level 100 |
-- Limits: the meaning of some club relation codes and negative (type 2) text is not fully decoded, so only readable types are shown on screen.
 - To add or remove for many players at once, use the four **Relations** items of [bulk edit](04_bulk_edit.md).
 
 ## 2. Rating tab — fit by position and role (read-only)

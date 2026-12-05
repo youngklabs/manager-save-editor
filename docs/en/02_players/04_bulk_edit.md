@@ -37,7 +37,7 @@ Pressing one adds that edit and **the preview is calculated right away** (applyi
 | | **Clear injury** | Clear the current injury |
 | | **Clear complaints** | Clear unhappiness |
 | | **Full recovery** | Recovery items such as condition, morale, injury, and unhappiness at once (6 internal operations; check per-item results in the preview) |
-| Growth | **+5 / +10 / +20 / Full potential** | Raise CA with the game-style growth model and redistribute attributes. Physical is approximate and a note is attached. |
+| Growth | **+5 / +10 / +20 / Full potential** | Raise CA with the game-style growth model and redistribute attributes. |
 | Other | **Cancel international retirement** | Cancel international retirement |
 | | **Cancel retirement schedule** | Cancel the planned retirement |
 | | **Clear all interested clubs** | Clear all interested clubs |
@@ -95,6 +95,5 @@ It is **all succeed or none applied**. It is checked again just before applying,
 ## 8. Things to watch
 - **Back up before saving** is recommended (apply = save, no undo). If you need to preserve the original, first follow the editor's [Save and backup](../00_getting_started/04_save_and_backup.md) guide.
 - At first, try it on a small target (shortlist).
-- The **physical increase** of the growth quick buttons is **approximate**. It may differ from the result when the game actually grows the player.
 - There is **no deletion of past injury history** (the save has no per-injury history). Only clearing the current injury is supported.
 - Offers [bulk edit](../05_offers/05_bulk_offer_edit.md) uses an "apply then Save" method, so **it behaves differently.** Do not mix them up.

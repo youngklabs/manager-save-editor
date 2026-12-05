@@ -252,4 +252,4 @@ For the game to treat my club's offer as a real negotiation, the editor must tur
 The editor does not block budget, squad limits, or transfer restrictions. Instead the **negotiation outlook** shows the transfer budget left, squad, and transfer restriction information, so first check whether the deal can go through under the rules.
 
 **Q. The negotiation outlook numbers differ from the game screen.**  
-The editor's values are **predictions** that port the game's calculation, and some inputs are approximations. Use them as a reference for direction (pass / fall short).
+Use them as a reference for direction (pass / fall short).
