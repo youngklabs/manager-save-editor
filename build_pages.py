@@ -7,7 +7,7 @@ root = Path(__file__).resolve().parent
 
 T = {
     'ko': {
-        'nav': ['MSE 소개', '주요 사용법', '업데이트 정보', '개인정보처리방침'],
+        'nav': ['MSE 소개', '주요 사용법', '업데이트 정보', '공지사항', '개인정보처리방침'],
         'guide': '사용법 보기',
         'download': 'Google Play에서 다운로드',
         'qr': 'QR 스캔으로 설치',
@@ -16,9 +16,17 @@ T = {
         'updates_sub': '새 버전이 배포될 때마다 변경사항을 이곳에 기록합니다.',
         'footer': '비공식 앱입니다. 게임 제작사 및 배급사와 관계가 없습니다.',
         'contact': '문의',
+        'notices_sub': '서비스 소식과 업데이트 안내를 전합니다. 앱 시작 화면의 공지도 이곳과 같은 내용입니다.',
+        'notices_empty': '등록된 공지가 없습니다.',
+        'notices_error': '공지를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.',
+        'notices_loading': '공지를 불러오는 중입니다…',
+        'notices_no': '번호',
+        'notices_title': '제목',
+        'notices_date': '게시일',
+        'notices_page': '페이지',
     },
     'en': {
-        'nav': ['About MSE', 'User guide', 'Updates', 'Privacy policy'],
+        'nav': ['About MSE', 'User guide', 'Updates', 'Notices', 'Privacy policy'],
         'guide': 'View the guide',
         'download': 'Get it on Google Play',
         'qr': 'Scan to install',
@@ -27,6 +35,14 @@ T = {
         'updates_sub': 'Changes for each new release will be recorded here.',
         'footer': 'An unofficial app, not affiliated with the game’s developer or publisher.',
         'contact': 'Contact',
+        'notices_sub': 'News and update announcements. The notices shown when the app starts are the same as these.',
+        'notices_empty': 'There are no notices yet.',
+        'notices_error': 'Could not load the notices. Please try again later.',
+        'notices_loading': 'Loading notices…',
+        'notices_no': 'No.',
+        'notices_title': 'Title',
+        'notices_date': 'Posted',
+        'notices_page': 'Page',
     },
 }
 
@@ -202,7 +218,7 @@ REL = {
 def page(lang, section, content, extra_head=''):
     t = T[lang]
     other = 'en' if lang == 'ko' else 'ko'
-    paths = ['index.html', 'guide.html', 'updates.html', '../privacy/' + lang + '.html']
+    paths = ['index.html', 'guide.html', 'updates.html', 'notices.html', '../privacy/' + lang + '.html']
     nav = ''.join(
         f'<a {"aria-current=page" if i == section else ""} href="{p}">{escape(x)}</a>'
         for i, (x, p) in enumerate(zip(t['nav'], paths))
@@ -222,7 +238,7 @@ def page(lang, section, content, extra_head=''):
         f'<img src="../assets/icon.png" alt=""><span>MSE <small>MANAGER SAVE EDITOR</small></span></a>'
         f'<nav id="nav" aria-label="Navigation">{nav}</nav>'
         f'<div class="controls">'
-        f'<a class="language" href="../{other}/{["index.html", "guide.html", "updates.html"][section]}" '
+        f'<a class="language" href="../{other}/{["index.html", "guide.html", "updates.html", "notices.html"][section]}" '
         f'aria-label="{"Switch to English" if lang == "ko" else "한국어로 변경"}">{"EN" if lang == "ko" else "한국어"}</a>'
         f'<button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" '
         f'aria-label="{"메뉴" if lang == "ko" else "Menu"}"><span></span><span></span></button>'
@@ -230,7 +246,7 @@ def page(lang, section, content, extra_head=''):
         f'<footer><a class="brand" href="index.html"><img src="../assets/icon.png" alt="">'
         f'<span>MSE <small>MANAGER SAVE EDITOR</small></span></a>'
         f'<p>{t["footer"]}</p><div>'
-        f'<a href="../privacy/{lang}.html">{t["nav"][3]}</a>'
+        f'<a href="../privacy/{lang}.html">{t["nav"][4]}</a>'
         f'<a href="mailto:young.k.labs@gmail.com">{t["contact"]}: young.k.labs@gmail.com</a>'
         f'</div><small>© MANAGER SAVE EDITOR</small></footer></body></html>'
     )
@@ -585,4 +601,19 @@ for lang, t in T.items():
     )
     (d / 'updates.html').write_text(page(lang, 2, updates), encoding='utf-8')
 
-print('build_pages.py DONE (ko & en: index, guide, updates)')
+    # 공지사항(게시판): 같은 notices.json 을 notices.js 가 읽어 그린다(앱 시작 팝업과 같은 파일).
+    notices = (
+        f'<main class="updates-wrap notices-wrap"><h1>{t["nav"][3]}</h1>'
+        f'<p class="updates-lead">{t["notices_sub"]}</p>'
+        f'<div id="notices" class="notice-board" data-json="../notices.json" '
+        f'data-empty="{escape(t["notices_empty"])}" data-error="{escape(t["notices_error"])}" '
+        f'data-page-label="{escape(t["notices_page"])}">'
+        f'<div class="notice-head"><span>{t["notices_no"]}</span><span>{t["notices_title"]}</span><span>{t["notices_date"]}</span></div>'
+        f'<p class="notice-state">{t["notices_loading"]}</p></div>'
+        f'<noscript><p class="notice-state">{t["notices_error"]}</p></noscript>'
+        f'</main>'
+    )
+    notices_head = '<link rel="stylesheet" href="../notices.css?v=1"><script src="../notices.js?v=1" defer></script>'
+    (d / 'notices.html').write_text(page(lang, 3, notices, extra_head=notices_head), encoding='utf-8')
+
+print('build_pages.py DONE (ko & en: index, guide, updates, notices)')
